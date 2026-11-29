@@ -168,3 +168,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-11-29 07:16:10+05:30,Gunmaaster G9,24_hours,75.64K,75.64K tickets booked in last 24 hours,2026-11-29 06:21:09+05:30,change,2026-11-29 07:16:10+05:30
 2026-11-29 08:12:45+05:30,Gunmaaster G9,24_hours,75.56K,75.56K tickets booked in last 24 hours,2026-11-29 07:16:10+05:30,change,2026-11-29 08:12:45+05:30
 2026-11-29 09:08:56+05:30,Gunmaaster G9,24_hours,75.35K,75.35K tickets booked in last 24 hours,2026-11-29 08:12:45+05:30,change,2026-11-29 09:08:56+05:30
+2026-11-29 10:04:44+05:30,Gunmaaster G9,1_hour,1.86K,1.86K tickets booked in last 1 hour,2026-11-29 09:08:56+05:30,change,2026-11-29 10:04:44+05:30
