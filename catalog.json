@@ -364,7 +364,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -499,7 +499,7 @@
  },
  "ET00325459": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "The Lost City",
   "page_slug": "the-lost-city",
   "last_checked": null,
@@ -1060,7 +1060,7 @@
   "page_slug": "spirit",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-26",
+  "upcoming": "2026-11-29",
   "group": "EG00449868",
   "languages": [
    "Hindi",
@@ -1509,7 +1509,7 @@
   "page_slug": "raaka",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-26",
+  "upcoming": "2026-11-29",
   "group": "EG00491817",
   "languages": [
    "Telugu"
@@ -2508,7 +2508,7 @@
   "page_slug": "dada",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-18"
+  "upcoming": "2026-11-29"
  },
  "ET00519986": {
   "first_seen": "2026-11-27",
@@ -3699,7 +3699,13 @@
   "page_slug": "hail-mary",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-20"
+  "upcoming": "2026-11-20",
+  "group": "EG00525059",
+  "languages": [
+   "Malayalam"
+  ],
+  "release": "Nov 26, 2026",
+  "book": true
  },
  "ET00526363": {
   "first_seen": "2026-11-19",
@@ -3748,7 +3754,13 @@
   "name": "Danger Boys",
   "page_slug": "danger-boys",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00525781",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526413": {
   "first_seen": "2026-11-27",
@@ -3756,7 +3768,13 @@
   "name": "Aloochana",
   "page_slug": "aloochana",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00525906",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526414": {
   "first_seen": "2026-11-25",
@@ -3780,7 +3798,13 @@
   "page_slug": "nanna-kutty",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-28"
+  "upcoming": "2026-11-28",
+  "group": "EG00525995",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526418": {
   "first_seen": "2026-11-27",
@@ -3789,7 +3813,13 @@
   "page_slug": "hey-kannamma",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-27"
+  "upcoming": "2026-11-27",
+  "group": "EG00526035",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526419": {
   "first_seen": "2026-11-26",
@@ -3824,7 +3854,13 @@
   "name": "Phule (Telugu)",
   "page_slug": "phule-telugu",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00526195",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526442": {
   "first_seen": "2026-11-27",
@@ -3832,7 +3868,13 @@
   "name": "I Hate Marriage",
   "page_slug": "i-hate-marriage",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00526249",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526449": {
   "first_seen": "2026-11-27",

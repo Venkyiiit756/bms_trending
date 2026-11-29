@@ -6,6 +6,9 @@ Written automatically by update_movies.py (daily).
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-11-29
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-11-29
 - added **Patriot Games** (ET00087951), polled hourly
 - added **The Phantom** (ET00311320), polled hourly
 - note: still above the 80 requests/hour budget after demotions
