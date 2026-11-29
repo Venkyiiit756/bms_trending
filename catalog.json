@@ -147,7 +147,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -224,7 +224,7 @@
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Kursk",
   "page_slug": "kursk",
   "last_checked": null,
@@ -242,7 +242,13 @@
   "name": "Patriot Games",
   "page_slug": "patriot-games",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00066543",
+  "languages": [
+   "English"
+  ],
+  "release": "Jun 05, 1992",
+  "book": false
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
@@ -274,7 +280,7 @@
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -344,7 +350,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -390,7 +396,14 @@
   "name": "The Phantom",
   "page_slug": "the-phantom",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00311217",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "release": "Jun 07, 1996",
+  "book": false
  },
  "ET00311712": {
   "first_seen": "2026-11-27",
@@ -1302,7 +1315,13 @@
   "name": "Turbulence",
   "page_slug": "turbulence",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00474040",
+  "languages": [
+   "English"
+  ],
+  "release": "Dec 31, 2026",
+  "book": false
  },
  "ET00477243": {
   "name": "Digger",
@@ -1819,7 +1838,13 @@
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00504563",
+  "languages": [
+   "English"
+  ],
+  "release": "Sep 19, 2025",
+  "book": false
  },
  "ET00507738": {
   "name": "Hanuman Ansh",
@@ -2425,7 +2450,13 @@
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00516653",
+  "languages": [
+   "English"
+  ],
+  "release": "Oct 01, 2026",
+  "book": false
  },
  "ET00519781": {
   "name": "Dorothy (Telugu)",
@@ -2796,7 +2827,13 @@
   "name": "Paper Tiger",
   "page_slug": "paper-tiger",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00519775",
+  "languages": [
+   "English"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00522401": {
   "first_seen": "2026-11-03",
@@ -2899,7 +2936,14 @@
   "name": "Zip Wire",
   "page_slug": "zip-wire",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00520576",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "release": "Dec 31, 2026",
+  "book": false
  },
  "ET00523155": {
   "first_seen": "2026-10-23",
@@ -3257,7 +3301,13 @@
   "page_slug": "cosmic-samson",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-25"
+  "upcoming": "2026-11-25",
+  "group": "EG00522852",
+  "languages": [
+   "Malayalam"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00525223": {
   "first_seen": "2026-11-06",
@@ -3502,10 +3552,16 @@
  "ET00526279": {
   "first_seen": "2026-11-27",
   "last_listed": "2026-11-29",
-  "name": "Bala 369 Atajani Kanche",
+  "name": "Bala 369 (Atajani Kanche)",
   "page_slug": "bala-369-atajani-kanche",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00524213",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526281": {
   "first_seen": "2026-11-20",
