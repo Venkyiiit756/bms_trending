@@ -427,3 +427,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-11-30 02:43:36+05:30,ENE Repeat,24_hours,27.75K,27.75K tickets booked in last 24 hours,2026-11-30 01:48:20+05:30,change,2026-11-30 02:43:36+05:30
 2026-11-30 03:36:51+05:30,ENE Repeat,24_hours,27.72K,27.72K tickets booked in last 24 hours,2026-11-30 02:43:36+05:30,change,2026-11-30 03:36:51+05:30
 2026-11-30 03:55:30+05:30,ENE Repeat,24_hours,27.72K,27.72K tickets booked in last 24 hours,,heartbeat,
+2026-11-30 04:50:30+05:30,ENE Repeat,24_hours,27.7K,27.7K tickets booked in last 24 hours,2026-11-30 03:55:30+05:30,change,2026-11-30 04:50:30+05:30
