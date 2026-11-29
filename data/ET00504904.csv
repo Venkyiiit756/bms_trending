@@ -509,3 +509,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-11-29 20:30:55+05:30,Om Operation Mole (Telugu),1_hour,2.05K,2.05K tickets booked in last 1 hour,2026-11-29 19:35:55+05:30,change,2026-11-29 20:30:55+05:30
 2026-11-29 21:26:03+05:30,Om Operation Mole (Telugu),1_hour,2K,2K tickets booked in last 1 hour,2026-11-29 20:30:55+05:30,change,2026-11-29 21:26:03+05:30
 2026-11-29 22:21:03+05:30,Om Operation Mole (Telugu),1_hour,1.7K,1.7K tickets booked in last 1 hour,2026-11-29 21:26:03+05:30,change,2026-11-29 22:21:03+05:30
+2026-11-29 23:16:03+05:30,Om Operation Mole (Telugu),24_hours,58.72K,58.72K tickets booked in last 24 hours,2026-11-29 22:21:03+05:30,change,2026-11-29 23:16:03+05:30
