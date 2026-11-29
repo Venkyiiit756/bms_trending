@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-11-29
+- added **Patriot Games** (ET00087951), polled hourly
+- added **The Phantom** (ET00311320), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-11-29
 - added **Spider Man Far From Home** (ET00078437), polled hourly
 - added **1992** (ET00419574), polled hourly
 - **Haindava** (ET00428393): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)

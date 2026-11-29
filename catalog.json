@@ -36,7 +36,7 @@
   "page_slug": "desamuduru",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-23",
+  "upcoming": "2026-11-29",
   "group": "EG00004900",
   "languages": [
    "Telugu"
@@ -208,10 +208,19 @@
  "ET00078437": {
   "first_seen": "2026-11-29",
   "last_listed": "2026-11-29",
-  "name": "Spider Man Far From Home",
+  "name": "Spider-Man: Far From Home",
   "page_slug": "spider-man-far-from-home",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00058105",
+  "languages": [
+   "Hindi",
+   "English",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Jul 04, 2019",
+  "book": false
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
@@ -226,6 +235,14 @@
   ],
   "release": "Jun 21, 2019",
   "book": false
+ },
+ "ET00087951": {
+  "first_seen": "2026-11-29",
+  "last_listed": "2026-11-29",
+  "name": "Patriot Games",
+  "page_slug": "patriot-games",
+  "last_checked": null,
+  "figure": null
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
@@ -367,9 +384,17 @@
   "release": "Oct 11, 1996",
   "book": false
  },
+ "ET00311320": {
+  "first_seen": "2026-11-29",
+  "last_listed": "2026-11-29",
+  "name": "The Phantom",
+  "page_slug": "the-phantom",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00311712": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Uncharted",
   "page_slug": "uncharted",
   "last_checked": null,
@@ -651,7 +676,7 @@
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "The Good The Bad The Weird",
   "page_slug": "the-good-the-bad-the-weird",
   "last_checked": null,
@@ -751,7 +776,13 @@
   "name": "1992",
   "page_slug": "1992",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00417766",
+  "languages": [
+   "English"
+  ],
+  "release": "Aug 30, 2024",
+  "book": false
  },
  "ET00421831": {
   "first_seen": "2026-10-18",
@@ -773,10 +804,19 @@
  "ET00424768": {
   "first_seen": "2026-11-27",
   "last_listed": "2026-11-29",
-  "name": "Butchers Crossing",
+  "name": "Butcher`s Crossing",
   "page_slug": "butchers-crossing",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00422892",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Jan 24, 2025",
+  "book": false
  },
  "ET00428393": {
   "first_seen": "2026-11-26",
@@ -815,7 +855,16 @@
   "name": "The Monkey",
   "page_slug": "the-monkey",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00428405",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Mar 07, 2025",
+  "book": false
  },
  "ET00436621": {
   "name": "The Paradise",
@@ -879,7 +928,13 @@
   "name": "A Meek One",
   "page_slug": "a-meek-one",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00437744",
+  "languages": [
+   "English"
+  ],
+  "release": "Apr 04, 2025",
+  "book": false
  },
  "ET00447840": {
   "name": "Spider-Man: Brand New Day",
@@ -907,7 +962,13 @@
   "name": "Together",
   "page_slug": "together",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00446102",
+  "languages": [
+   "English"
+  ],
+  "release": "Aug 08, 2025",
+  "book": false
  },
  "ET00449281": {
   "first_seen": "2026-11-27",
@@ -915,7 +976,14 @@
   "name": "Whiteout",
   "page_slug": "whiteout",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00447069",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "release": "Jul 25, 2025",
+  "book": false
  },
  "ET00451881": {
   "first_seen": "2026-10-31",
@@ -952,7 +1020,7 @@
   "release": "Nov 05, 2026",
   "book": true,
   "book_opened": "2026-10-23",
-  "upcoming": "2026-11-28"
+  "upcoming": "2026-11-29"
  },
  "ET00452034": {
   "first_seen": "2026-11-19",
@@ -1040,7 +1108,13 @@
   "name": "Splitsville",
   "page_slug": "splitsville",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00454001",
+  "languages": [
+   "English"
+  ],
+  "release": "Oct 24, 2025",
+  "book": false
  },
  "ET00460536": {
   "first_seen": "2026-11-01",
@@ -1224,7 +1298,7 @@
  },
  "ET00476556": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Turbulence",
   "page_slug": "turbulence",
   "last_checked": null,
@@ -1281,7 +1355,13 @@
   "name": "Rogue Agent",
   "page_slug": "rogue-agent",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00479188",
+  "languages": [
+   "English"
+  ],
+  "release": "Dec 08, 2022",
+  "book": false
  },
  "ET00482388": {
   "first_seen": "2026-11-13",
@@ -1735,7 +1815,7 @@
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,
@@ -2341,7 +2421,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-29",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -2828,7 +2908,7 @@
   "page_slug": "namit-malhotras-ramayana-3dtelugu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-28",
+  "upcoming": "2026-11-29",
   "group": "EG00449671",
   "languages": [
    "Hindi",

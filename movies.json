@@ -3087,7 +3087,7 @@
   },
   {
     "key": "et00424768",
-    "name": "Butchers Crossing",
+    "name": "Butcher`s Crossing",
     "eventcode": "ET00424768",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3471,7 +3471,7 @@
   },
   {
     "key": "et00078437",
-    "name": "Spider Man Far From Home",
+    "name": "Spider-Man: Far From Home",
     "eventcode": "ET00078437",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3490,6 +3490,30 @@
     "page_slug": "1992",
     "csv": "data/ET00419574.csv",
     "headers_csv": "data/ET00419574_headers.csv",
+    "every": 3600,
+    "added": "2026-11-29"
+  },
+  {
+    "key": "et00087951",
+    "name": "Patriot Games",
+    "eventcode": "ET00087951",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "patriot-games",
+    "csv": "data/ET00087951.csv",
+    "headers_csv": "data/ET00087951_headers.csv",
+    "every": 3600,
+    "added": "2026-11-29"
+  },
+  {
+    "key": "et00311320",
+    "name": "The Phantom",
+    "eventcode": "ET00311320",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-phantom",
+    "csv": "data/ET00311320.csv",
+    "headers_csv": "data/ET00311320_headers.csv",
     "every": 3600,
     "added": "2026-11-29"
   }
