@@ -2,6 +2,15 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-11-29
+- added **Spider Man Far From Home** (ET00078437), polled hourly
+- added **1992** (ET00419574), polled hourly
+- **Haindava** (ET00428393): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Nanna Kutty** (ET00526417): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Hexed 3d** (ET00526419): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Nellai Boys** (ET00526455): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-11-28
 - added **Charlies Angels Full Throttle** (ET00302318), polled hourly
 - added **Last Action Hero** (ET00309788), polled hourly

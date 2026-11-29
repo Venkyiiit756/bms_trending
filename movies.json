@@ -2674,7 +2674,7 @@
     "page_slug": "haindava",
     "csv": "data/ET00428393.csv",
     "headers_csv": "data/ET00428393_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-26"
   },
   {
@@ -2686,7 +2686,7 @@
     "page_slug": "nanna-kutty",
     "csv": "data/ET00526417.csv",
     "headers_csv": "data/ET00526417_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-26"
   },
   {
@@ -2698,7 +2698,7 @@
     "page_slug": "hexed-3d",
     "csv": "data/ET00526419.csv",
     "headers_csv": "data/ET00526419_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-26"
   },
   {
@@ -2710,7 +2710,7 @@
     "page_slug": "nellai-boys",
     "csv": "data/ET00526455.csv",
     "headers_csv": "data/ET00526455_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-26"
   },
   {
@@ -3063,7 +3063,7 @@
   },
   {
     "key": "et00398909",
-    "name": "Ghostbusters Past Present And Future",
+    "name": "Ghostbusters: Past, Present and Future",
     "eventcode": "ET00398909",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3075,7 +3075,7 @@
   },
   {
     "key": "et00419530",
-    "name": "Mission Impossible The Final Reckoning",
+    "name": "Mission: Impossible - The Final Reckoning",
     "eventcode": "ET00419530",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3303,7 +3303,7 @@
   },
   {
     "key": "et00413205",
-    "name": "Ramayana The Legend Of Prince Rama",
+    "name": "Ramayana: The Legend of Prince Rama",
     "eventcode": "ET00413205",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3435,7 +3435,7 @@
   },
   {
     "key": "et00302318",
-    "name": "Charlies Angels Full Throttle",
+    "name": "Charlie`s Angels: Full Throttle",
     "eventcode": "ET00302318",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3459,7 +3459,7 @@
   },
   {
     "key": "et00413291",
-    "name": "Gladiator Ii",
+    "name": "Gladiator II",
     "eventcode": "ET00413291",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3468,5 +3468,29 @@
     "headers_csv": "data/ET00413291_headers.csv",
     "every": 3600,
     "added": "2026-11-28"
+  },
+  {
+    "key": "et00078437",
+    "name": "Spider Man Far From Home",
+    "eventcode": "ET00078437",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "spider-man-far-from-home",
+    "csv": "data/ET00078437.csv",
+    "headers_csv": "data/ET00078437_headers.csv",
+    "every": 3600,
+    "added": "2026-11-29"
+  },
+  {
+    "key": "et00419574",
+    "name": "1992",
+    "eventcode": "ET00419574",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "1992",
+    "csv": "data/ET00419574.csv",
+    "headers_csv": "data/ET00419574_headers.csv",
+    "every": 3600,
+    "added": "2026-11-29"
   }
 ]
