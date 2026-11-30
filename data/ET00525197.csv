@@ -72,3 +72,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-11-30 15:31:57+05:30,Cosmic Samson,24_hours,13.32K,13.32K tickets booked in last 24 hours,2026-11-30 14:36:40+05:30,change,2026-11-30 15:31:57+05:30
 2026-11-30 16:27:32+05:30,Cosmic Samson,24_hours,12.42K,12.42K tickets booked in last 24 hours,2026-11-30 15:31:57+05:30,change,2026-11-30 16:27:32+05:30
 2026-11-30 17:22:32+05:30,Cosmic Samson,24_hours,11.45K,11.45K tickets booked in last 24 hours,2026-11-30 16:27:32+05:30,change,2026-11-30 17:22:32+05:30
+2026-11-30 18:17:47+05:30,Cosmic Samson,24_hours,10.68K,10.68K tickets booked in last 24 hours,2026-11-30 17:22:32+05:30,change,2026-11-30 18:17:47+05:30
