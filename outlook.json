@@ -1,10 +1,16 @@
 {
- "generated_at": "2026-11-30T03:25+05:30",
- "as_of": "Mon 30 Nov 3:00 AM",
+ "generated_at": "2026-11-30T11:13+05:30",
+ "as_of": "Mon 30 Nov 11:00 AM",
  "mode": "template",
  "model": null,
- "headline": "No hourly forecast is available right now.",
- "bullets": [],
- "watch": [],
+ "headline": "Ramayana: busiest hour still ahead is 11 AM–12 PM, about 5.1K expected (range 4.5K to 5.7K).",
+ "bullets": [
+  "Ramayana: 5.1K expected in 11 AM–12 PM, about 74.2K for the whole day (range 60.3K to 85K).",
+  "AOT - Aakasamlo Oka Tara: 1.6K expected in 11 AM–12 PM."
+ ],
+ "watch": [
+  "Tomorrow is weekday.",
+  "Review and word-of-mouth information is only collected for films switched on, not this one."
+ ],
  "usage": null
 }
