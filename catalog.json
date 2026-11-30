@@ -46,7 +46,7 @@
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-11-30",
   "name": "Charlie`s Angels",
   "page_slug": "charlies-angels",
   "last_checked": null,
@@ -224,7 +224,7 @@
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "Kursk",
   "page_slug": "kursk",
   "last_checked": null,
@@ -252,7 +252,7 @@
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "Dora And The Lost City Of Gold",
   "page_slug": "dora-and-the-lost-city-of-gold",
   "last_checked": null,
@@ -280,7 +280,7 @@
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -350,7 +350,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -689,7 +689,7 @@
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "The Good The Bad The Weird",
   "page_slug": "the-good-the-bad-the-weird",
   "last_checked": null,
@@ -985,7 +985,7 @@
  },
  "ET00449281": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "Whiteout",
   "page_slug": "whiteout",
   "last_checked": null,
@@ -1258,7 +1258,7 @@
  },
  "ET00472260": {
   "first_seen": "2026-11-24",
-  "last_listed": null,
+  "last_listed": "2026-11-30",
   "name": "Vrushakarma",
   "page_slug": "vrushakarma",
   "last_checked": null,
@@ -1267,14 +1267,15 @@
   "group": "EG00469786",
   "languages": [
    "Telugu",
-   "Tamil",
    "Malayalam",
    "Kannada",
+   "Tamil",
    "Hindi"
   ],
   "release": "Dec 04, 2026",
-  "book": false,
-  "listed_alert": "2026-11-24"
+  "book": true,
+  "listed_alert": "2026-11-24",
+  "book_opened": "2026-11-30"
  },
  "ET00475942": {
   "first_seen": "2026-10-23",
@@ -1730,7 +1731,8 @@
    "English"
   ],
   "release": "Sep 25, 2026",
-  "book": false
+  "book": false,
+  "upcoming": "2026-11-30"
  },
  "ET00506502": {
   "first_seen": "2026-10-18",
@@ -2446,7 +2448,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -2679,7 +2681,7 @@
   "page_slug": "3-monkeys",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-28"
+  "upcoming": "2026-11-30"
  },
  "ET00521457": {
   "first_seen": "2026-10-25",

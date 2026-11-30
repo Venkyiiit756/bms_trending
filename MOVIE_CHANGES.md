@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-11-30
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-11-30
 - **Cosmic Samson** (ET00525197): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
 - **Bokshi** (ET00514204): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Devi Mahathme** (ET00518679): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
