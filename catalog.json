@@ -147,7 +147,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -392,7 +392,7 @@
  },
  "ET00311320": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "The Phantom",
   "page_slug": "the-phantom",
   "last_checked": null,
@@ -922,7 +922,7 @@
   "page_slug": "avengers-doomsday",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-29",
+  "upcoming": "2026-11-30",
   "group": "EG00437704",
   "languages": [
    "English",
@@ -1033,7 +1033,7 @@
   "release": "Nov 05, 2026",
   "book": true,
   "book_opened": "2026-10-23",
-  "upcoming": "2026-11-29"
+  "upcoming": "2026-11-30"
  },
  "ET00452034": {
   "first_seen": "2026-11-19",
@@ -1422,10 +1422,18 @@
  "ET00487900": {
   "first_seen": "2026-11-30",
   "last_listed": "2026-11-30",
-  "name": "Around The World In 80 Days 2004",
+  "name": "Around the World in 80 Days (2004)",
   "page_slug": "around-the-world-in-80-days-2004",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00485257",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil"
+  ],
+  "release": "Jul 09, 2004",
+  "book": false
  },
  "ET00487903": {
   "first_seen": "2026-10-30",
@@ -1466,7 +1474,7 @@
   "page_slug": "dune-part-three",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-28",
+  "upcoming": "2026-11-30",
   "group": "EG00489079",
   "languages": [
    "English",
@@ -1483,7 +1491,7 @@
   "page_slug": "namit-malhotras-ramayana-3dhindi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-29",
+  "upcoming": "2026-11-30",
   "group": "EG00449671",
   "languages": [
    "Hindi",
@@ -1844,7 +1852,7 @@
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-11-30",
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,
@@ -3908,5 +3916,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-11-26"
+ },
+ "ET00526488": {
+  "first_seen": "2026-11-30",
+  "last_listed": null,
+  "name": "Pedh Chalta Hai",
+  "page_slug": "pedh-chalta-hai",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-11-30"
  }
 }

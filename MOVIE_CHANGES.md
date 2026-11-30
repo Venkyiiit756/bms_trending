@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-11-30
+- added **Pedh Chalta Hai** (ET00526488), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-11-30
 - added **Around The World In 80 Days 2004** (ET00487900), polled hourly
 - note: still above the 80 requests/hour budget after demotions
 
