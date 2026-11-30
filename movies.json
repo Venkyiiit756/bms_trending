@@ -2482,7 +2482,7 @@
     "page_slug": "cosmic-samson",
     "csv": "data/ET00525197.csv",
     "headers_csv": "data/ET00525197_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-11-21"
   },
   {
@@ -2722,7 +2722,7 @@
     "page_slug": "bokshi",
     "csv": "data/ET00514204.csv",
     "headers_csv": "data/ET00514204_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2734,7 +2734,7 @@
     "page_slug": "devi-mahathme",
     "csv": "data/ET00518679.csv",
     "headers_csv": "data/ET00518679_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2746,7 +2746,7 @@
     "page_slug": "makkal-kaavalan",
     "csv": "data/ET00519986.csv",
     "headers_csv": "data/ET00519986_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2758,7 +2758,7 @@
     "page_slug": "3-monkeys",
     "csv": "data/ET00521250.csv",
     "headers_csv": "data/ET00521250_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2770,7 +2770,7 @@
     "page_slug": "sidhu",
     "csv": "data/ET00522784.csv",
     "headers_csv": "data/ET00522784_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2782,7 +2782,7 @@
     "page_slug": "exam-the-biggest-scam",
     "csv": "data/ET00525335.csv",
     "headers_csv": "data/ET00525335_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2794,7 +2794,7 @@
     "page_slug": "mr-jack",
     "csv": "data/ET00525655.csv",
     "headers_csv": "data/ET00525655_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2806,7 +2806,7 @@
     "page_slug": "merri-boys",
     "csv": "data/ET00526275.csv",
     "headers_csv": "data/ET00526275_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2818,7 +2818,7 @@
     "page_slug": "hey-kannamma",
     "csv": "data/ET00526418.csv",
     "headers_csv": "data/ET00526418_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2830,7 +2830,7 @@
     "page_slug": "robin-hood",
     "csv": "data/ET00004832.csv",
     "headers_csv": "data/ET00004832_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2842,7 +2842,7 @@
     "page_slug": "the-expendables",
     "csv": "data/ET00005079.csv",
     "headers_csv": "data/ET00005079_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2854,7 +2854,7 @@
     "page_slug": "men-in-black-3",
     "csv": "data/ET00009835.csv",
     "headers_csv": "data/ET00009835_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2866,7 +2866,7 @@
     "page_slug": "poseidon-rex",
     "csv": "data/ET00038221.csv",
     "headers_csv": "data/ET00038221_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2878,7 +2878,7 @@
     "page_slug": "kursk",
     "csv": "data/ET00087702.csv",
     "headers_csv": "data/ET00087702_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2890,7 +2890,7 @@
     "page_slug": "gatecrash",
     "csv": "data/ET00302706.csv",
     "headers_csv": "data/ET00302706_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2902,7 +2902,7 @@
     "page_slug": "trash",
     "csv": "data/ET00306876.csv",
     "headers_csv": "data/ET00306876_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2914,7 +2914,7 @@
     "page_slug": "the-sum-of-all-fears",
     "csv": "data/ET00306953.csv",
     "headers_csv": "data/ET00306953_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2926,7 +2926,7 @@
     "page_slug": "jaws-2",
     "csv": "data/ET00306985.csv",
     "headers_csv": "data/ET00306985_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2938,7 +2938,7 @@
     "page_slug": "vertical-limit",
     "csv": "data/ET00311114.csv",
     "headers_csv": "data/ET00311114_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2950,7 +2950,7 @@
     "page_slug": "uncharted",
     "csv": "data/ET00311712.csv",
     "headers_csv": "data/ET00311712_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2962,7 +2962,7 @@
     "page_slug": "night-drive",
     "csv": "data/ET00314240.csv",
     "headers_csv": "data/ET00314240_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2974,7 +2974,7 @@
     "page_slug": "the-sister-season-1",
     "csv": "data/ET00316141.csv",
     "headers_csv": "data/ET00316141_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2986,7 +2986,7 @@
     "page_slug": "the-lost-city",
     "csv": "data/ET00325459.csv",
     "headers_csv": "data/ET00325459_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -2998,7 +2998,7 @@
     "page_slug": "vivo",
     "csv": "data/ET00335492.csv",
     "headers_csv": "data/ET00335492_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3010,7 +3010,7 @@
     "page_slug": "the-swan-princess-a-fairytale-is-born",
     "csv": "data/ET00360023.csv",
     "headers_csv": "data/ET00360023_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3022,7 +3022,7 @@
     "page_slug": "lost-and-found",
     "csv": "data/ET00363558.csv",
     "headers_csv": "data/ET00363558_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3034,7 +3034,7 @@
     "page_slug": "stories-not-to-be-told",
     "csv": "data/ET00365790.csv",
     "headers_csv": "data/ET00365790_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3046,7 +3046,7 @@
     "page_slug": "wrong-place",
     "csv": "data/ET00375433.csv",
     "headers_csv": "data/ET00375433_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3058,7 +3058,7 @@
     "page_slug": "immaculate",
     "csv": "data/ET00386198.csv",
     "headers_csv": "data/ET00386198_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3070,7 +3070,7 @@
     "page_slug": "ghostbusters-past-present-and-future",
     "csv": "data/ET00398909.csv",
     "headers_csv": "data/ET00398909_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3082,7 +3082,7 @@
     "page_slug": "mission-impossible-the-final-reckoning",
     "csv": "data/ET00419530.csv",
     "headers_csv": "data/ET00419530_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3094,7 +3094,7 @@
     "page_slug": "butchers-crossing",
     "csv": "data/ET00424768.csv",
     "headers_csv": "data/ET00424768_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3106,7 +3106,7 @@
     "page_slug": "the-monkey",
     "csv": "data/ET00430332.csv",
     "headers_csv": "data/ET00430332_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3118,7 +3118,7 @@
     "page_slug": "a-meek-one",
     "csv": "data/ET00439747.csv",
     "headers_csv": "data/ET00439747_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3130,7 +3130,7 @@
     "page_slug": "together",
     "csv": "data/ET00448295.csv",
     "headers_csv": "data/ET00448295_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3142,7 +3142,7 @@
     "page_slug": "whiteout",
     "csv": "data/ET00449281.csv",
     "headers_csv": "data/ET00449281_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3154,7 +3154,7 @@
     "page_slug": "splitsville",
     "csv": "data/ET00456314.csv",
     "headers_csv": "data/ET00456314_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3166,7 +3166,7 @@
     "page_slug": "turbulence",
     "csv": "data/ET00476556.csv",
     "headers_csv": "data/ET00476556_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3178,7 +3178,7 @@
     "page_slug": "rogue-agent",
     "csv": "data/ET00481740.csv",
     "headers_csv": "data/ET00481740_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3190,7 +3190,7 @@
     "page_slug": "paper-tiger",
     "csv": "data/ET00522380.csv",
     "headers_csv": "data/ET00522380_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3202,7 +3202,7 @@
     "page_slug": "zip-wire",
     "csv": "data/ET00523105.csv",
     "headers_csv": "data/ET00523105_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3214,7 +3214,7 @@
     "page_slug": "bala-369-atajani-kanche",
     "csv": "data/ET00526279.csv",
     "headers_csv": "data/ET00526279_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3226,7 +3226,7 @@
     "page_slug": "danger-boys",
     "csv": "data/ET00526412.csv",
     "headers_csv": "data/ET00526412_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3238,7 +3238,7 @@
     "page_slug": "aloochana",
     "csv": "data/ET00526413.csv",
     "headers_csv": "data/ET00526413_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3250,7 +3250,7 @@
     "page_slug": "phule-telugu",
     "csv": "data/ET00526431.csv",
     "headers_csv": "data/ET00526431_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3262,7 +3262,7 @@
     "page_slug": "i-hate-marriage",
     "csv": "data/ET00526442.csv",
     "headers_csv": "data/ET00526442_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -3274,7 +3274,7 @@
     "page_slug": "sidhu-gadi-love-story",
     "csv": "data/ET00526449.csv",
     "headers_csv": "data/ET00526449_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
