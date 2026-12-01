@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-01
+- added **Dune** (ET00122526), polled hourly
+- **Gunmaaster G9** (ET00452908): every 30 min -> hourly (best hourly figure in 24 h: 3.0K)
+
+## 2026-12-01
 - added **Santiranis Yeknabi 2** (ET00526487), polled hourly
 
 ## 2026-12-01

@@ -2554,7 +2554,7 @@
     "page_slug": "gunmaaster-g9",
     "csv": "data/ET00452908.csv",
     "headers_csv": "data/ET00452908_headers.csv",
-    "every": 1800,
+    "every": 3600,
     "added": "2026-11-24"
   },
   {
@@ -3550,6 +3550,18 @@
     "page_slug": "santiranis-yeknabi-2",
     "csv": "data/ET00526487.csv",
     "headers_csv": "data/ET00526487_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00122526",
+    "name": "Dune",
+    "eventcode": "ET00122526",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "dune",
+    "csv": "data/ET00122526.csv",
+    "headers_csv": "data/ET00122526_headers.csv",
     "every": 3600,
     "added": "2026-12-01"
   }

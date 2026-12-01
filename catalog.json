@@ -238,7 +238,7 @@
  },
  "ET00087951": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-11-29",
+  "last_listed": "2026-12-01",
   "name": "Patriot Games",
   "page_slug": "patriot-games",
   "last_checked": null,
@@ -277,6 +277,15 @@
   ],
   "release": "Oct 23, 2026",
   "book": true
+ },
+ "ET00122526": {
+  "first_seen": "2026-12-01",
+  "last_listed": null,
+  "name": "Dune",
+  "page_slug": "dune",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-01"
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
@@ -336,7 +345,7 @@
  },
  "ET00306985": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Jaws 2",
   "page_slug": "jaws-2",
   "last_checked": null,
@@ -785,7 +794,7 @@
  },
  "ET00419574": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "1992",
   "page_slug": "1992",
   "last_checked": null,
@@ -838,7 +847,7 @@
   "page_slug": "haindava",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-29",
+  "upcoming": "2026-12-01",
   "group": "EG00426488",
   "languages": [
    "Telugu"
@@ -1071,7 +1080,7 @@
  },
  "ET00452351": {
   "first_seen": "2026-11-07",
-  "last_listed": null,
+  "last_listed": "2026-12-01",
   "name": "MaatruBhumi: May War Rest in Peace",
   "page_slug": "maatrubhumi-may-war-rest-in-peace",
   "last_checked": null,
@@ -1082,7 +1091,8 @@
    "Hindi"
   ],
   "release": "Dec 04, 2026",
-  "book": false
+  "book": true,
+  "book_opened": "2026-12-01"
  },
  "ET00452908": {
   "first_seen": "2026-11-24",
@@ -1201,7 +1211,7 @@
   "page_slug": "fauzi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-29",
+  "upcoming": "2026-12-01",
   "group": "EG00465477",
   "languages": [
    "Telugu"
@@ -2464,7 +2474,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -2727,7 +2737,7 @@
  },
  "ET00521603": {
   "first_seen": "2026-11-19",
-  "last_listed": null,
+  "last_listed": "2026-12-01",
   "name": "Alias Rukmini",
   "page_slug": "alias-rukmini",
   "last_checked": null,
