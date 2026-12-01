@@ -2,6 +2,27 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-01
+- **Ramayana** (ET00451914): hourly -> every 30 min (best hourly figure in 24 h: 7.2K)
+- **Avengers Doomsday Msinfinity Vsn 3d** (ET00526306): hourly -> every 30 min (best hourly figure in 24 h: 5.8K)
+- **Gunmaaster G9** (ET00452908): hourly -> every 30 min (best hourly figure in 24 h: 3.2K)
+- **Charlie`s Angels** (ET00003005): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Ghost and the Darkness** (ET00311119): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Ramayana: The Legend of Prince Rama** (ET00413205): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **One Last Shot** (ET00519574): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Johnny English Reborn** (ET00006471): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Hanna** (ET00006899): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Snitch** (ET00013821): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Jack Ryan: Shadow Recruit** (ET00015663): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Mission: Impossible - Fallout** (ET00040397): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Dora And The Lost City Of Gold** (ET00099589): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Balkan Line** (ET00312484): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Good The Bad The Weird** (ET00405822): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Hunting Jessica Brok** (ET00507639): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Charlie`s Angels: Full Throttle** (ET00302318): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Last Action Hero** (ET00309788): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Gladiator II** (ET00413291): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+
 ## 2026-11-30
 - added **Pedh Chalta Hai** (ET00526488), polled hourly
 - note: still above the 80 requests/hour budget after demotions

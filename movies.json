@@ -466,7 +466,7 @@
     "page_slug": "namit-malhotras-ramayana",
     "csv": "data/ET00451914.csv",
     "headers_csv": "data/ET00451914_headers.csv",
-    "every": 3600,
+    "every": 1800,
     "added": "2026-10-22"
   },
   {
@@ -2065,7 +2065,7 @@
     "page_slug": "avengers-doomsday-msinfinity-vsn-3d",
     "csv": "data/ET00526306.csv",
     "headers_csv": "data/ET00526306_headers.csv",
-    "every": 3600,
+    "every": 1800,
     "added": "2026-11-17"
   },
   {
@@ -2554,7 +2554,7 @@
     "page_slug": "gunmaaster-g9",
     "csv": "data/ET00452908.csv",
     "headers_csv": "data/ET00452908_headers.csv",
-    "every": 3600,
+    "every": 1800,
     "added": "2026-11-24"
   },
   {
@@ -3286,7 +3286,7 @@
     "page_slug": "charlies-angels",
     "csv": "data/ET00003005.csv",
     "headers_csv": "data/ET00003005_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3298,7 +3298,7 @@
     "page_slug": "the-ghost-and-the-darkness",
     "csv": "data/ET00311119.csv",
     "headers_csv": "data/ET00311119_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3310,7 +3310,7 @@
     "page_slug": "ramayana-the-legend-of-prince-rama",
     "csv": "data/ET00413205.csv",
     "headers_csv": "data/ET00413205_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3322,7 +3322,7 @@
     "page_slug": "one-last-shot",
     "csv": "data/ET00519574.csv",
     "headers_csv": "data/ET00519574_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3334,7 +3334,7 @@
     "page_slug": "johnny-english-reborn",
     "csv": "data/ET00006471.csv",
     "headers_csv": "data/ET00006471_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3346,7 +3346,7 @@
     "page_slug": "hanna",
     "csv": "data/ET00006899.csv",
     "headers_csv": "data/ET00006899_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3358,7 +3358,7 @@
     "page_slug": "snitch",
     "csv": "data/ET00013821.csv",
     "headers_csv": "data/ET00013821_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3370,7 +3370,7 @@
     "page_slug": "jack-ryan-shadow-recruit",
     "csv": "data/ET00015663.csv",
     "headers_csv": "data/ET00015663_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3382,7 +3382,7 @@
     "page_slug": "mission-impossible-fallout",
     "csv": "data/ET00040397.csv",
     "headers_csv": "data/ET00040397_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3394,7 +3394,7 @@
     "page_slug": "dora-and-the-lost-city-of-gold",
     "csv": "data/ET00099589.csv",
     "headers_csv": "data/ET00099589_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3406,7 +3406,7 @@
     "page_slug": "the-balkan-line",
     "csv": "data/ET00312484.csv",
     "headers_csv": "data/ET00312484_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3418,7 +3418,7 @@
     "page_slug": "the-good-the-bad-the-weird",
     "csv": "data/ET00405822.csv",
     "headers_csv": "data/ET00405822_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3430,7 +3430,7 @@
     "page_slug": "hunting-jessica-brok",
     "csv": "data/ET00507639.csv",
     "headers_csv": "data/ET00507639_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3442,7 +3442,7 @@
     "page_slug": "charlies-angels-full-throttle",
     "csv": "data/ET00302318.csv",
     "headers_csv": "data/ET00302318_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3454,7 +3454,7 @@
     "page_slug": "last-action-hero",
     "csv": "data/ET00309788.csv",
     "headers_csv": "data/ET00309788_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
@@ -3466,7 +3466,7 @@
     "page_slug": "gladiator-ii",
     "csv": "data/ET00413291.csv",
     "headers_csv": "data/ET00413291_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-28"
   },
   {
