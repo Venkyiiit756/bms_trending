@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-01
+- added **Santiranis Yeknabi 2** (ET00526487), polled hourly
+
+## 2026-12-01
 - **Ramayana** (ET00451914): hourly -> every 30 min (best hourly figure in 24 h: 7.2K)
 - **Avengers Doomsday Msinfinity Vsn 3d** (ET00526306): hourly -> every 30 min (best hourly figure in 24 h: 5.8K)
 - **Gunmaaster G9** (ET00452908): hourly -> every 30 min (best hourly figure in 24 h: 3.2K)

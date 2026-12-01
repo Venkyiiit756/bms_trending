@@ -3540,5 +3540,17 @@
     "headers_csv": "data/ET00526488_headers.csv",
     "every": 3600,
     "added": "2026-11-30"
+  },
+  {
+    "key": "et00526487",
+    "name": "Santiranis Yeknabi 2",
+    "eventcode": "ET00526487",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "santiranis-yeknabi-2",
+    "csv": "data/ET00526487.csv",
+    "headers_csv": "data/ET00526487_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
   }
 ]

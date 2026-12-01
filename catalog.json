@@ -46,7 +46,7 @@
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Charlie`s Angels",
   "page_slug": "charlies-angels",
   "last_checked": null,
@@ -60,7 +60,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -105,7 +105,7 @@
  },
  "ET00006899": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Hanna",
   "page_slug": "hanna",
   "last_checked": null,
@@ -133,7 +133,7 @@
  },
  "ET00013821": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-12-01",
   "name": "Snitch",
   "page_slug": "snitch",
   "last_checked": null,
@@ -176,7 +176,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -350,7 +350,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -513,7 +513,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -527,7 +527,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -689,7 +689,7 @@
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "The Good The Bad The Weird",
   "page_slug": "the-good-the-bad-the-weird",
   "last_checked": null,
@@ -736,7 +736,7 @@
  },
  "ET00413291": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Gladiator II",
   "page_slug": "gladiator-ii",
   "last_checked": null,
@@ -3916,6 +3916,15 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-11-26"
+ },
+ "ET00526487": {
+  "first_seen": "2026-12-01",
+  "last_listed": null,
+  "name": "Santiranis Yeknabi 2",
+  "page_slug": "santiranis-yeknabi-2",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-01"
  },
  "ET00526488": {
   "first_seen": "2026-11-30",
