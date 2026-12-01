@@ -91,7 +91,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -205,6 +205,14 @@
   "release": "Jul 27, 2018",
   "book": false
  },
+ "ET00053343": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "It Comes At Night",
+  "page_slug": "it-comes-at-night",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00078437": {
   "first_seen": "2026-11-29",
   "last_listed": "2026-12-01",
@@ -252,7 +260,7 @@
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Dora And The Lost City Of Gold",
   "page_slug": "dora-and-the-lost-city-of-gold",
   "last_checked": null,
@@ -285,11 +293,18 @@
   "page_slug": "dune",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-01"
+  "upcoming": "2026-12-01",
+  "group": "EG00098114",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "release": "Oct 22, 2021",
+  "book": true
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-01",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -331,7 +346,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-28",
+  "last_listed": "2026-12-01",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -431,13 +446,21 @@
   "release": "Feb 18, 2022",
   "book": false
  },
+ "ET00311715": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Old",
+  "page_slug": "old",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00312314": {
   "name": "Varsham (Telugu)",
   "page_slug": "varsham-telugu",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": null,
-  "figure": null,
+  "last_checked": "2026-12-01",
+  "figure": "none",
   "group": "EG00312207",
   "languages": [
    "Telugu"
@@ -491,6 +514,14 @@
   "release": "Oct 26, 2020",
   "book": false
  },
+ "ET00321654": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Scream 2022",
+  "page_slug": "scream-2022",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00322950": {
   "first_seen": "2026-10-24",
   "last_listed": null,
@@ -534,6 +565,14 @@
   "release": "Aug 06, 2021",
   "book": false
  },
+ "ET00342623": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Bodies Bodies Bodies",
+  "page_slug": "bodies-bodies-bodies",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00360023": {
   "first_seen": "2026-11-27",
   "last_listed": "2026-12-01",
@@ -566,6 +605,14 @@
   ],
   "release": "Sep 30, 2022",
   "book": false
+ },
+ "ET00363638": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Talk To Me",
+  "page_slug": "talk-to-me",
+  "last_checked": null,
+  "figure": null
  },
  "ET00365790": {
   "first_seen": "2026-11-27",
@@ -616,6 +663,14 @@
   ],
   "release": "Jul 19, 2024",
   "book": false
+ },
+ "ET00392657": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Tarot",
+  "page_slug": "tarot",
+  "last_checked": null,
+  "figure": null
  },
  "ET00395765": {
   "first_seen": "2026-10-24",
@@ -806,6 +861,14 @@
   "release": "Aug 30, 2024",
   "book": false
  },
+ "ET00421026": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "The Witch Revenge",
+  "page_slug": "the-witch-revenge",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00421831": {
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
@@ -870,6 +933,14 @@
   "release": "Oct 15, 2026",
   "book": true,
   "upcoming": "2026-11-11"
+ },
+ "ET00429656": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Until Dawn",
+  "page_slug": "until-dawn",
+  "last_checked": null,
+  "figure": null
  },
  "ET00430332": {
   "first_seen": "2026-11-27",
@@ -1362,6 +1433,14 @@
   "release": "Oct 02, 2026",
   "book": true
  },
+ "ET00480914": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Obsession",
+  "page_slug": "obsession",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00481645": {
   "name": "Street Fighter",
   "page_slug": "street-fighter",
@@ -1494,6 +1573,14 @@
   "book": true,
   "book_opened": "2026-11-21"
  },
+ "ET00492368": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Hokum",
+  "page_slug": "hokum",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00493076": {
   "first_seen": "2026-10-24",
   "last_listed": null,
@@ -1612,8 +1699,8 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-01",
-  "last_checked": null,
-  "figure": null,
+  "last_checked": "2026-12-01",
+  "figure": "none",
   "group": "EG00494473",
   "languages": [
    "English"
@@ -1719,6 +1806,14 @@
   "book": true,
   "book_opened": "2026-11-25"
  },
+ "ET00504811": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Focker In Law",
+  "page_slug": "focker-in-law",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00504901": {
   "first_seen": "2026-11-04",
   "last_listed": "2026-12-01",
@@ -1803,8 +1898,8 @@
   "page_slug": "other-mommy",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-22",
-  "last_checked": null,
-  "figure": null,
+  "last_checked": "2026-12-01",
+  "figure": "none",
   "group": "EG00503889",
   "languages": [
    "English"
@@ -2742,7 +2837,14 @@
   "page_slug": "alias-rukmini",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-01"
+  "upcoming": "2026-12-01",
+  "group": "EG00518912",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true,
+  "book_opened": "2026-12-01"
  },
  "ET00521605": {
   "first_seen": "2026-10-23",
@@ -3514,7 +3616,7 @@
  },
  "ET00526232": {
   "first_seen": "2026-11-20",
-  "last_listed": null,
+  "last_listed": "2026-12-01",
   "name": "You Can See Everything",
   "page_slug": "you-can-see-everything",
   "last_checked": null,
@@ -3866,6 +3968,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-11-25"
+ },
+ "ET00526426": {
+  "first_seen": "2026-12-01",
+  "last_listed": "2026-12-01",
+  "name": "Victorian Psycho",
+  "page_slug": "victorian-psycho",
+  "last_checked": null,
+  "figure": null
  },
  "ET00526429": {
   "first_seen": "2026-11-25",

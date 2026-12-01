@@ -3,6 +3,23 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-01
+- added **It Comes At Night** (ET00053343), polled hourly
+- added **Old** (ET00311715), polled hourly
+- added **Scream 2022** (ET00321654), polled hourly
+- added **Bodies Bodies Bodies** (ET00342623), polled hourly
+- added **Talk To Me** (ET00363638), polled hourly
+- added **Tarot** (ET00392657), polled hourly
+- added **The Witch Revenge** (ET00421026), polled hourly
+- added **Until Dawn** (ET00429656), polled hourly
+- added **Obsession** (ET00480914), polled hourly
+- added **Hokum** (ET00492368), polled hourly
+- added **Focker In Law** (ET00504811), polled hourly
+- added **Victorian Psycho** (ET00526426), polled hourly
+- **Ramayana** (ET00451914): every 30 min -> hourly (best hourly figure in 24 h: 6.4K)
+- **Avengers Doomsday Msinfinity Vsn 3d** (ET00526306): every 30 min -> hourly (best hourly figure in 24 h: 5.1K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-01
 - added **Dune** (ET00122526), polled hourly
 - **Gunmaaster G9** (ET00452908): every 30 min -> hourly (best hourly figure in 24 h: 3.0K)
 

@@ -466,7 +466,7 @@
     "page_slug": "namit-malhotras-ramayana",
     "csv": "data/ET00451914.csv",
     "headers_csv": "data/ET00451914_headers.csv",
-    "every": 1800,
+    "every": 3600,
     "added": "2026-10-22"
   },
   {
@@ -2065,7 +2065,7 @@
     "page_slug": "avengers-doomsday-msinfinity-vsn-3d",
     "csv": "data/ET00526306.csv",
     "headers_csv": "data/ET00526306_headers.csv",
-    "every": 1800,
+    "every": 3600,
     "added": "2026-11-17"
   },
   {
@@ -3562,6 +3562,150 @@
     "page_slug": "dune",
     "csv": "data/ET00122526.csv",
     "headers_csv": "data/ET00122526_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00053343",
+    "name": "It Comes At Night",
+    "eventcode": "ET00053343",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "it-comes-at-night",
+    "csv": "data/ET00053343.csv",
+    "headers_csv": "data/ET00053343_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00311715",
+    "name": "Old",
+    "eventcode": "ET00311715",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "old",
+    "csv": "data/ET00311715.csv",
+    "headers_csv": "data/ET00311715_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00321654",
+    "name": "Scream 2022",
+    "eventcode": "ET00321654",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "scream-2022",
+    "csv": "data/ET00321654.csv",
+    "headers_csv": "data/ET00321654_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00342623",
+    "name": "Bodies Bodies Bodies",
+    "eventcode": "ET00342623",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "bodies-bodies-bodies",
+    "csv": "data/ET00342623.csv",
+    "headers_csv": "data/ET00342623_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00363638",
+    "name": "Talk To Me",
+    "eventcode": "ET00363638",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "talk-to-me",
+    "csv": "data/ET00363638.csv",
+    "headers_csv": "data/ET00363638_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00392657",
+    "name": "Tarot",
+    "eventcode": "ET00392657",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "tarot",
+    "csv": "data/ET00392657.csv",
+    "headers_csv": "data/ET00392657_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00421026",
+    "name": "The Witch Revenge",
+    "eventcode": "ET00421026",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-witch-revenge",
+    "csv": "data/ET00421026.csv",
+    "headers_csv": "data/ET00421026_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00429656",
+    "name": "Until Dawn",
+    "eventcode": "ET00429656",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "until-dawn",
+    "csv": "data/ET00429656.csv",
+    "headers_csv": "data/ET00429656_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00480914",
+    "name": "Obsession",
+    "eventcode": "ET00480914",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "obsession",
+    "csv": "data/ET00480914.csv",
+    "headers_csv": "data/ET00480914_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00492368",
+    "name": "Hokum",
+    "eventcode": "ET00492368",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "hokum",
+    "csv": "data/ET00492368.csv",
+    "headers_csv": "data/ET00492368_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00504811",
+    "name": "Focker In Law",
+    "eventcode": "ET00504811",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "focker-in-law",
+    "csv": "data/ET00504811.csv",
+    "headers_csv": "data/ET00504811_headers.csv",
+    "every": 3600,
+    "added": "2026-12-01"
+  },
+  {
+    "key": "et00526426",
+    "name": "Victorian Psycho",
+    "eventcode": "ET00526426",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "victorian-psycho",
+    "csv": "data/ET00526426.csv",
+    "headers_csv": "data/ET00526426_headers.csv",
     "every": 3600,
     "added": "2026-12-01"
   }
