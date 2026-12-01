@@ -5658,5 +5658,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-01 12:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 11 AM–12 PM (Tue 01 Dec)\n\n1. Ramayana: 5.65K\n2. Gunmaaster G9: 2.04K\n3. AOT - Aakasamlo Oka Tara: 1.92K\n4. Yeh Prem Mol Liya: 1.92K\n5. Avengers Doomsday Msinfinity Vsn 3d: 1.75K\n\n#Ramayana #GunmaasterG9 #BoxOffice",
+  "images": [
+   "posts/2026-12-01/1200/1.png",
+   "posts/2026-12-01/1200/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (11 AM–12 PM, Tue 01 Dec), with change against the same hour yesterday: Ramayana 5.65K; Gunmaaster G9 2.04K; AOT - Aakasamlo Oka Tara 1.92K; Yeh Prem Mol Liya 1.92K; Avengers Doomsday Msinfinity Vsn 3d 1.75K",
+   "Table of tickets booked in the hour 11 AM–12 PM on each of the last four days: Ramayana Sat 16.97K, Sun —, Mon —, Tue 5.65K; Gunmaaster G9 Sat 3.03K, Sun —, Mon —, Tue 2.04K; AOT - Aakasamlo… Sat 7K, Sun —, Mon —, Tue 1.92K; Yeh Prem Mol Liya Sat 4.08K, Sun —, Mon —, Tue 1.92K; Avengers Doomsday… Sat 1.05K, Sun —, Mon —, Tue 1.75K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
