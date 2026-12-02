@@ -3696,7 +3696,7 @@
   },
   {
     "key": "et00504811",
-    "name": "Focker In Law",
+    "name": "Focker-In-Law",
     "eventcode": "ET00504811",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3717,5 +3717,41 @@
     "headers_csv": "data/ET00526426_headers.csv",
     "every": 3600,
     "added": "2026-12-01"
+  },
+  {
+    "key": "et00506950",
+    "name": "Violent Night 2",
+    "eventcode": "ET00506950",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "violent-night-2",
+    "csv": "data/ET00506950.csv",
+    "headers_csv": "data/ET00506950_headers.csv",
+    "every": 3600,
+    "added": "2026-12-02"
+  },
+  {
+    "key": "et00525664",
+    "name": "Josephine",
+    "eventcode": "ET00525664",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "josephine",
+    "csv": "data/ET00525664.csv",
+    "headers_csv": "data/ET00525664_headers.csv",
+    "every": 3600,
+    "added": "2026-12-02"
+  },
+  {
+    "key": "et00526481",
+    "name": "Mayan Beyond The Shadows",
+    "eventcode": "ET00526481",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mayan-beyond-the-shadows",
+    "csv": "data/ET00526481.csv",
+    "headers_csv": "data/ET00526481_headers.csv",
+    "every": 3600,
+    "added": "2026-12-02"
   }
 ]

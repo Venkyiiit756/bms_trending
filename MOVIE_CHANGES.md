@@ -3,6 +3,12 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-02
+- added **Violent Night 2** (ET00506950), polled hourly
+- added **Josephine** (ET00525664), polled hourly
+- added **Mayan Beyond The Shadows** (ET00526481), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-02
 - **Hanuman Ansh** (ET00507738): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Itllu Arjuna** (ET00514068): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Eetha** (ET00502500): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)

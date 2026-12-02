@@ -46,7 +46,7 @@
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "Charlie`s Angels",
   "page_slug": "charlies-angels",
   "last_checked": null,
@@ -60,7 +60,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -176,7 +176,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -238,7 +238,7 @@
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-02",
   "name": "Kursk",
   "page_slug": "kursk",
   "last_checked": null,
@@ -366,7 +366,7 @@
  },
  "ET00306985": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "Jaws 2",
   "page_slug": "jaws-2",
   "last_checked": null,
@@ -394,7 +394,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -408,7 +408,7 @@
  },
  "ET00311119": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-02",
   "name": "The Ghost and the Darkness",
   "page_slug": "the-ghost-and-the-darkness",
   "last_checked": null,
@@ -573,7 +573,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -601,7 +601,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -795,7 +795,7 @@
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "The Good The Bad The Weird",
   "page_slug": "the-good-the-bad-the-weird",
   "last_checked": null,
@@ -1644,7 +1644,13 @@
   "name": "Hokum",
   "page_slug": "hokum",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00489667",
+  "languages": [
+   "English"
+  ],
+  "release": "May 15, 2026",
+  "book": false
  },
  "ET00493076": {
   "first_seen": "2026-10-24",
@@ -1807,7 +1813,7 @@
  },
  "ET00502500": {
   "first_seen": "2026-10-31",
-  "last_listed": null,
+  "last_listed": "2026-12-02",
   "name": "Eetha",
   "page_slug": "eetha",
   "last_checked": null,
@@ -1874,10 +1880,16 @@
  "ET00504811": {
   "first_seen": "2026-12-01",
   "last_listed": "2026-12-01",
-  "name": "Focker In Law",
+  "name": "Focker-In-Law",
   "page_slug": "focker-in-law",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00501812",
+  "languages": [
+   "English"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00504901": {
   "first_seen": "2026-11-04",
@@ -1957,6 +1969,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-11-18"
+ },
+ "ET00506950": {
+  "first_seen": "2026-12-02",
+  "last_listed": "2026-12-02",
+  "name": "Violent Night 2",
+  "page_slug": "violent-night-2",
+  "last_checked": null,
+  "figure": null
  },
  "ET00506964": {
   "name": "Other Mommy",
@@ -3147,7 +3167,7 @@
   "page_slug": "namit-malhotras-ramayana-3dtelugu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-30",
+  "upcoming": "2026-12-02",
   "group": "EG00449671",
   "languages": [
    "Hindi",
@@ -3608,6 +3628,15 @@
   "release": "Nov 13, 2026",
   "book": true
  },
+ "ET00525664": {
+  "first_seen": "2026-12-02",
+  "last_listed": null,
+  "name": "Josephine",
+  "page_slug": "josephine",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-02"
+ },
  "ET00525702": {
   "first_seen": "2026-11-12",
   "last_listed": "2026-11-16",
@@ -3686,7 +3715,13 @@
   "page_slug": "you-can-see-everything",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-24"
+  "upcoming": "2026-11-24",
+  "group": "EG00524004",
+  "languages": [
+   "English"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526256": {
   "first_seen": "2026-11-13",
@@ -4040,7 +4075,13 @@
   "name": "Victorian Psycho",
   "page_slug": "victorian-psycho",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00526132",
+  "languages": [
+   "English"
+  ],
+  "release": "Nov 27, 2026",
+  "book": true
  },
  "ET00526429": {
   "first_seen": "2026-11-25",
@@ -4101,6 +4142,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-11-26"
+ },
+ "ET00526481": {
+  "first_seen": "2026-12-02",
+  "last_listed": "2026-12-02",
+  "name": "Mayan Beyond The Shadows",
+  "page_slug": "mayan-beyond-the-shadows",
+  "last_checked": null,
+  "figure": null
  },
  "ET00526487": {
   "first_seen": "2026-12-01",
