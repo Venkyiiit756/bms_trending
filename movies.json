@@ -1263,7 +1263,7 @@
     "page_slug": "godzilla-minus-zero",
     "csv": "data/ET00524518.csv",
     "headers_csv": "data/ET00524518_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-10-30"
   },
   {
@@ -2796,7 +2796,7 @@
   },
   {
     "key": "et00525655",
-    "name": "Mr. Jack",
+    "name": "Mister Jack",
     "eventcode": "ET00525655",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3744,13 +3744,49 @@
   },
   {
     "key": "et00526481",
-    "name": "Mayan Beyond The Shadows",
+    "name": "Mayan - Beyond The Shadows",
     "eventcode": "ET00526481",
     "region_code": "HYD",
     "region_slug": "hyderabad",
     "page_slug": "mayan-beyond-the-shadows",
     "csv": "data/ET00526481.csv",
     "headers_csv": "data/ET00526481_headers.csv",
+    "every": 3600,
+    "added": "2026-12-02"
+  },
+  {
+    "key": "et00507515",
+    "name": "Tumbbad 2",
+    "eventcode": "ET00507515",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "tumbbad-2",
+    "csv": "data/ET00507515.csv",
+    "headers_csv": "data/ET00507515_headers.csv",
+    "every": 3600,
+    "added": "2026-12-02"
+  },
+  {
+    "key": "et00525283",
+    "name": "Many Many Happy Returns",
+    "eventcode": "ET00525283",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "many-many-happy-returns",
+    "csv": "data/ET00525283.csv",
+    "headers_csv": "data/ET00525283_headers.csv",
+    "every": 3600,
+    "added": "2026-12-02"
+  },
+  {
+    "key": "et00526519",
+    "name": "Love Lo Seetha",
+    "eventcode": "ET00526519",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "love-lo-seetha",
+    "csv": "data/ET00526519.csv",
+    "headers_csv": "data/ET00526519_headers.csv",
     "every": 3600,
     "added": "2026-12-02"
   }

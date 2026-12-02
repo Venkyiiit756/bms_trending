@@ -119,7 +119,7 @@
  },
  "ET00009835": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "Men In Black 3",
   "page_slug": "men-in-black-3",
   "last_checked": null,
@@ -1214,7 +1214,7 @@
   "page_slug": "maatrubhumi-may-war-rest-in-peace",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-30",
+  "upcoming": "2026-12-02",
   "group": "EG00450096",
   "languages": [
    "Hindi"
@@ -1824,7 +1824,8 @@
    "Hindi"
   ],
   "release": "Dec 04, 2026",
-  "book": false
+  "book": true,
+  "book_opened": "2026-12-02"
  },
  "ET00502504": {
   "name": "Prahaar",
@@ -1976,7 +1977,14 @@
   "name": "Violent Night 2",
   "page_slug": "violent-night-2",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00503874",
+  "languages": [
+   "English"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true,
+  "book_opened": "2026-12-02"
  },
  "ET00506964": {
   "name": "Other Mommy",
@@ -2039,6 +2047,15 @@
   ],
   "release": "Oct 02, 2026",
   "book": true
+ },
+ "ET00507515": {
+  "first_seen": "2026-12-02",
+  "last_listed": null,
+  "name": "Tumbbad 2",
+  "page_slug": "tumbbad-2",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-02"
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
@@ -2654,7 +2671,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-02",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -2716,7 +2733,7 @@
   "page_slug": "dada",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-30"
+  "upcoming": "2026-12-02"
  },
  "ET00519986": {
   "first_seen": "2026-11-27",
@@ -3533,6 +3550,14 @@
   "figure": null,
   "upcoming": "2026-11-12"
  },
+ "ET00525283": {
+  "first_seen": "2026-12-02",
+  "last_listed": "2026-12-02",
+  "name": "Many Many Happy Returns",
+  "page_slug": "many-many-happy-returns",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00525335": {
   "first_seen": "2026-11-27",
   "last_listed": null,
@@ -3608,7 +3633,7 @@
  "ET00525655": {
   "first_seen": "2026-11-27",
   "last_listed": null,
-  "name": "Mr. Jack",
+  "name": "Mister Jack",
   "page_slug": "mr-jack",
   "last_checked": null,
   "figure": null,
@@ -4146,10 +4171,17 @@
  "ET00526481": {
   "first_seen": "2026-12-02",
   "last_listed": "2026-12-02",
-  "name": "Mayan Beyond The Shadows",
+  "name": "Mayan - Beyond The Shadows",
   "page_slug": "mayan-beyond-the-shadows",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00526780",
+  "languages": [
+   "Malayalam"
+  ],
+  "release": "Dec 03, 2026",
+  "book": true,
+  "book_opened": "2026-12-02"
  },
  "ET00526487": {
   "first_seen": "2026-12-01",
@@ -4168,5 +4200,13 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-02"
+ },
+ "ET00526519": {
+  "first_seen": "2026-12-02",
+  "last_listed": "2026-12-02",
+  "name": "Love Lo Seetha",
+  "page_slug": "love-lo-seetha",
+  "last_checked": null,
+  "figure": null
  }
 }

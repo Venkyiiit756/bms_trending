@@ -3,6 +3,13 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-02
+- added **Tumbbad 2** (ET00507515), polled hourly
+- added **Many Many Happy Returns** (ET00525283), polled hourly
+- added **Love Lo Seetha** (ET00526519), polled hourly
+- **Godzilla Minus Zero** (ET00524518): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-02
 - added **Violent Night 2** (ET00506950), polled hourly
 - added **Josephine** (ET00525664), polled hourly
 - added **Mayan Beyond The Shadows** (ET00526481), polled hourly
