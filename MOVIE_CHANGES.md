@@ -2,6 +2,25 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-02
+- **Hanuman Ansh** (ET00507738): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Itllu Arjuna** (ET00514068): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Eetha** (ET00502500): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Pyre** (ET00519811): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **MaatruBhumi: May War Rest in Peace** (ET00452351): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **I Play Rocky** (ET00508520): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Gondhal** (ET00465382): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mana Doctor Babe** (ET00526333): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **How to Rob a Bank** (ET00501652): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Kerub** (ET00526074): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Himalayan Gold** (ET00526363): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Vrushakarma** (ET00472260): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Spider-Man: Far From Home** (ET00078437): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **1992** (ET00419574): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Patriot Games** (ET00087951): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Phantom** (ET00311320): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-01
 - added **It Comes At Night** (ET00053343), polled hourly
 - added **Old** (ET00311715), polled hourly

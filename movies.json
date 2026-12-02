@@ -99,7 +99,8 @@
     "page_slug": "hanuman-ansh",
     "csv": "data/ET00507738.csv",
     "headers_csv": "data/ET00507738_headers.csv",
-    "every": 21600
+    "every": 21600,
+    "paused": true
   },
   {
     "key": "et00520562",
@@ -1080,7 +1081,8 @@
     "csv": "data/ET00514068.csv",
     "headers_csv": "data/ET00514068_headers.csv",
     "every": 21600,
-    "added": "2026-10-28"
+    "added": "2026-10-28",
+    "paused": true
   },
   {
     "key": "et00524517",
@@ -1311,7 +1313,7 @@
     "page_slug": "eetha",
     "csv": "data/ET00502500.csv",
     "headers_csv": "data/ET00502500_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-10-31"
   },
   {
@@ -1413,7 +1415,8 @@
     "csv": "data/ET00519811.csv",
     "headers_csv": "data/ET00519811_headers.csv",
     "every": 21600,
-    "added": "2026-11-03"
+    "added": "2026-11-03",
+    "paused": true
   },
   {
     "key": "et00522401",
@@ -1710,7 +1713,7 @@
     "page_slug": "maatrubhumi-may-war-rest-in-peace",
     "csv": "data/ET00452351.csv",
     "headers_csv": "data/ET00452351_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-11-07"
   },
   {
@@ -1735,7 +1738,8 @@
     "csv": "data/ET00508520.csv",
     "headers_csv": "data/ET00508520_headers.csv",
     "every": 21600,
-    "added": "2026-11-08"
+    "added": "2026-11-08",
+    "paused": true
   },
   {
     "key": "et00469394",
@@ -1796,7 +1800,8 @@
     "csv": "data/ET00465382.csv",
     "headers_csv": "data/ET00465382_headers.csv",
     "every": 21600,
-    "added": "2026-11-12"
+    "added": "2026-11-12",
+    "paused": true
   },
   {
     "key": "et00525385",
@@ -2138,7 +2143,8 @@
     "csv": "data/ET00526333.csv",
     "headers_csv": "data/ET00526333_headers.csv",
     "every": 21600,
-    "added": "2026-11-17"
+    "added": "2026-11-17",
+    "paused": true
   },
   {
     "key": "et00519984",
@@ -2198,7 +2204,8 @@
     "csv": "data/ET00501652.csv",
     "headers_csv": "data/ET00501652_headers.csv",
     "every": 21600,
-    "added": "2026-11-19"
+    "added": "2026-11-19",
+    "paused": true
   },
   {
     "key": "et00518540",
@@ -2312,7 +2319,8 @@
     "csv": "data/ET00526074.csv",
     "headers_csv": "data/ET00526074_headers.csv",
     "every": 21600,
-    "added": "2026-11-19"
+    "added": "2026-11-19",
+    "paused": true
   },
   {
     "key": "et00526276",
@@ -2351,7 +2359,8 @@
     "csv": "data/ET00526363.csv",
     "headers_csv": "data/ET00526363_headers.csv",
     "every": 21600,
-    "added": "2026-11-19"
+    "added": "2026-11-19",
+    "paused": true
   },
   {
     "key": "et00526376",
@@ -2566,7 +2575,7 @@
     "page_slug": "vrushakarma",
     "csv": "data/ET00472260.csv",
     "headers_csv": "data/ET00472260_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-11-24"
   },
   {
@@ -3478,7 +3487,7 @@
     "page_slug": "spider-man-far-from-home",
     "csv": "data/ET00078437.csv",
     "headers_csv": "data/ET00078437_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-29"
   },
   {
@@ -3490,7 +3499,7 @@
     "page_slug": "1992",
     "csv": "data/ET00419574.csv",
     "headers_csv": "data/ET00419574_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-29"
   },
   {
@@ -3502,7 +3511,7 @@
     "page_slug": "patriot-games",
     "csv": "data/ET00087951.csv",
     "headers_csv": "data/ET00087951_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-29"
   },
   {
@@ -3514,7 +3523,7 @@
     "page_slug": "the-phantom",
     "csv": "data/ET00311320.csv",
     "headers_csv": "data/ET00311320_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-29"
   },
   {
@@ -3567,7 +3576,7 @@
   },
   {
     "key": "et00053343",
-    "name": "It Comes At Night",
+    "name": "It Comes at Night",
     "eventcode": "ET00053343",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3591,7 +3600,7 @@
   },
   {
     "key": "et00321654",
-    "name": "Scream 2022",
+    "name": "Scream (2022)",
     "eventcode": "ET00321654",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3663,7 +3672,7 @@
   },
   {
     "key": "et00480914",
-    "name": "Obsession",
+    "name": "Obsession ",
     "eventcode": "ET00480914",
     "region_code": "HYD",
     "region_slug": "hyderabad",
