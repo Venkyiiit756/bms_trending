@@ -268,3 +268,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-02 15:17:03+05:30,Gunmaaster G9,1_hour,1.68K,1.68K tickets booked in last 1 hour,,heartbeat,
 2026-12-02 16:12:03+05:30,Gunmaaster G9,1_hour,1.82K,1.82K tickets booked in last 1 hour,2026-12-02 15:17:03+05:30,change,2026-12-02 16:12:03+05:30
 2026-12-02 17:07:03+05:30,Gunmaaster G9,1_hour,1.74K,1.74K tickets booked in last 1 hour,2026-12-02 16:12:03+05:30,change,2026-12-02 17:07:03+05:30
+2026-12-02 18:02:03+05:30,Gunmaaster G9,1_hour,1.45K,1.45K tickets booked in last 1 hour,2026-12-02 17:07:03+05:30,change,2026-12-02 18:02:03+05:30
