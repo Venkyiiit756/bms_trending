@@ -3535,7 +3535,7 @@
     "page_slug": "around-the-world-in-80-days-2004",
     "csv": "data/ET00487900.csv",
     "headers_csv": "data/ET00487900_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-30"
   },
   {
@@ -3547,7 +3547,7 @@
     "page_slug": "pedh-chalta-hai",
     "csv": "data/ET00526488.csv",
     "headers_csv": "data/ET00526488_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-30"
   },
   {
@@ -3789,5 +3789,17 @@
     "headers_csv": "data/ET00526519_headers.csv",
     "every": 3600,
     "added": "2026-12-02"
+  },
+  {
+    "key": "et00524625",
+    "name": "Marriage Party",
+    "eventcode": "ET00524625",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "marriage-party",
+    "csv": "data/ET00524625.csv",
+    "headers_csv": "data/ET00524625_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
   }
 ]
