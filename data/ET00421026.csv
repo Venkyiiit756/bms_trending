@@ -16,3 +16,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-02 12:39:55+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-02 13:39:46+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-02 14:40:53+05:30,,error,200,no trending widget in response (failure 1),,error,
+2026-12-02 15:41:21+05:30,,error,200,no trending widget in response (failure 1),,error,
