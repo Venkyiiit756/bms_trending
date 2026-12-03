@@ -292,6 +292,14 @@
   "release": "Oct 23, 2026",
   "book": true
  },
+ "ET00122112": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "A Quiet Place Part 2",
+  "page_slug": "a-quiet-place-part-2",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00122526": {
   "first_seen": "2026-12-01",
   "last_listed": null,
@@ -308,9 +316,17 @@
   "release": "Oct 22, 2021",
   "book": true
  },
+ "ET00302176": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "The Birds",
+  "page_slug": "the-birds",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-03",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -352,7 +368,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-03",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -394,7 +410,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -408,7 +424,7 @@
  },
  "ET00311119": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "The Ghost and the Darkness",
   "page_slug": "the-ghost-and-the-darkness",
   "last_checked": null,
@@ -472,7 +488,7 @@
   "page_slug": "varsham-telugu",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-03",
   "figure": "none",
   "group": "EG00312207",
   "languages": [
@@ -599,6 +615,14 @@
   "release": "Nov 25, 2022",
   "book": false
  },
+ "ET00353346": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "The Popes Exorcist",
+  "page_slug": "the-popes-exorcist",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00360023": {
   "first_seen": "2026-11-27",
   "last_listed": "2026-12-03",
@@ -667,6 +691,14 @@
   "release": "Nov 25, 2022",
   "book": false
  },
+ "ET00373981": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "The Thief Collector",
+  "page_slug": "the-thief-collector",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00375433": {
   "first_seen": "2026-11-27",
   "last_listed": "2026-12-03",
@@ -699,6 +731,14 @@
   "release": "Jul 19, 2024",
   "book": false
  },
+ "ET00387410": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "Imaginary",
+  "page_slug": "imaginary",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00392657": {
   "first_seen": "2026-12-01",
   "last_listed": "2026-12-01",
@@ -713,6 +753,14 @@
   ],
   "release": "May 03, 2024",
   "book": false
+ },
+ "ET00395295": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "Out Of Darkness",
+  "page_slug": "out-of-darkness",
+  "last_checked": null,
+  "figure": null
  },
  "ET00395765": {
   "first_seen": "2026-10-24",
@@ -905,7 +953,7 @@
  },
  "ET00421026": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-03",
   "name": "The Witch Revenge",
   "page_slug": "the-witch-revenge",
   "last_checked": null,
@@ -1136,6 +1184,14 @@
   "release": "Jul 25, 2025",
   "book": false
  },
+ "ET00451085": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "Out Come The Wolves",
+  "page_slug": "out-come-the-wolves",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00451881": {
   "first_seen": "2026-10-31",
   "last_listed": "2026-11-16",
@@ -1284,6 +1340,14 @@
   "release": "Dec 31, 2025",
   "book": false
  },
+ "ET00461264": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "28 Years Later The Bone Temple",
+  "page_slug": "28-years-later-the-bone-temple",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00465242": {
   "name": "Baa Baa Black Sheep",
   "page_slug": "baa-baa-black-sheep",
@@ -1379,6 +1443,15 @@
   ],
   "release": "Nov 27, 2026",
   "book": false
+ },
+ "ET00471093": {
+  "first_seen": "2026-12-03",
+  "last_listed": null,
+  "name": "Awaara (2010)",
+  "page_slug": "awaara-2010",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-03"
  },
  "ET00471138": {
   "first_seen": "2026-10-25",
@@ -1525,7 +1598,7 @@
  },
  "ET00481740": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Rogue Agent",
   "page_slug": "rogue-agent",
   "last_checked": null,
@@ -1572,6 +1645,14 @@
   "release": "Oct 16, 2026",
   "book": true,
   "upcoming": "2026-11-05"
+ },
+ "ET00484973": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "The Strangers Chapter 3",
+  "page_slug": "the-strangers-chapter-3",
+  "last_checked": null,
+  "figure": null
  },
  "ET00487900": {
   "first_seen": "2026-11-30",
@@ -1623,7 +1704,7 @@
  },
  "ET00491771": {
   "first_seen": "2026-10-25",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Dune: Part Three",
   "page_slug": "dune-part-three",
   "last_checked": null,
@@ -1659,7 +1740,7 @@
   "page_slug": "namit-malhotras-ramayana-3dhindi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-02",
+  "upcoming": "2026-12-03",
   "group": "EG00449671",
   "languages": [
    "Hindi",
@@ -1770,7 +1851,7 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-03",
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-03",
   "figure": "none",
   "group": "EG00494473",
   "languages": [
@@ -1796,6 +1877,14 @@
   ],
   "release": "Sep 18, 2026",
   "book": true
+ },
+ "ET00501534": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "The Demoness Aka Seducer",
+  "page_slug": "the-demoness-aka-seducer",
+  "last_checked": null,
+  "figure": null
  },
  "ET00501652": {
   "first_seen": "2026-11-19",
@@ -1880,7 +1969,7 @@
  },
  "ET00504811": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-03",
   "name": "Focker-In-Law",
   "page_slug": "focker-in-law",
   "last_checked": null,
@@ -1977,7 +2066,13 @@
   "page_slug": "ebenezer-a-christmas-carol",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-18"
+  "upcoming": "2026-11-18",
+  "group": "EG00503863",
+  "languages": [
+   "English"
+  ],
+  "release": "Nov 20, 2026",
+  "book": false
  },
  "ET00506950": {
   "first_seen": "2026-12-02",
@@ -1999,7 +2094,7 @@
   "page_slug": "other-mommy",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-22",
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-03",
   "figure": "none",
   "group": "EG00503889",
   "languages": [
@@ -2224,6 +2319,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-11-05"
+ },
+ "ET00513763": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "Nightborn",
+  "page_slug": "nightborn",
+  "last_checked": null,
+  "figure": null
  },
  "ET00514068": {
   "first_seen": "2026-10-28",
@@ -2679,7 +2782,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -3018,6 +3121,14 @@
   "figure": null,
   "upcoming": "2026-11-19"
  },
+ "ET00522212": {
+  "first_seen": "2026-12-03",
+  "last_listed": "2026-12-03",
+  "name": "Hello Kadhal",
+  "page_slug": "hello-kadhal",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00522234": {
   "first_seen": "2026-10-23",
   "last_listed": null,
@@ -3063,7 +3174,7 @@
  },
  "ET00522380": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Paper Tiger",
   "page_slug": "paper-tiger",
   "last_checked": null,
@@ -3759,7 +3870,7 @@
  },
  "ET00526232": {
   "first_seen": "2026-11-20",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-03",
   "name": "You Can See Everything",
   "page_slug": "you-can-see-everything",
   "last_checked": null,
@@ -4120,7 +4231,7 @@
  },
  "ET00526426": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-03",
   "name": "Victorian Psycho",
   "page_slug": "victorian-psycho",
   "last_checked": null,

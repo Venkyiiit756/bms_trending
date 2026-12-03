@@ -3,6 +3,22 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-03
+- added **A Quiet Place Part 2** (ET00122112), polled hourly
+- added **The Birds** (ET00302176), polled hourly
+- added **The Popes Exorcist** (ET00353346), polled hourly
+- added **The Thief Collector** (ET00373981), polled hourly
+- added **Imaginary** (ET00387410), polled hourly
+- added **Out Of Darkness** (ET00395295), polled hourly
+- added **Out Come The Wolves** (ET00451085), polled hourly
+- added **28 Years Later The Bone Temple** (ET00461264), polled hourly
+- added **Awaara (2010)** (ET00471093), polled hourly
+- added **The Strangers Chapter 3** (ET00484973), polled hourly
+- added **The Demoness Aka Seducer** (ET00501534), polled hourly
+- added **Nightborn** (ET00513763), polled hourly
+- added **Hello Kadhal** (ET00522212), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-03
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-03
