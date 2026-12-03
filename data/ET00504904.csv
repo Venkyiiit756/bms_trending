@@ -617,3 +617,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-04 00:12:54+05:30,O.M Operation Mole,24_hours,9.6K,9.6K tickets booked in last 24 hours,2026-12-03 23:17:54+05:30,change,2026-12-04 00:12:54+05:30
 2026-12-04 01:07:54+05:30,O.M Operation Mole,24_hours,9.58K,9.58K tickets booked in last 24 hours,2026-12-04 00:12:54+05:30,change,2026-12-04 01:07:54+05:30
 2026-12-04 02:02:54+05:30,O.M Operation Mole,24_hours,9.57K,9.57K tickets booked in last 24 hours,2026-12-04 01:07:54+05:30,change,2026-12-04 02:02:54+05:30
+2026-12-04 02:57:54+05:30,O.M Operation Mole,24_hours,9.59K,9.59K tickets booked in last 24 hours,2026-12-04 02:02:54+05:30,change,2026-12-04 02:57:54+05:30
