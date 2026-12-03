@@ -3,6 +3,23 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-03
+- added **The Wolfman** (ET00004278), polled hourly
+- added **San75 Pachattar** (ET00042495), polled hourly
+- added **Night Swim** (ET00372010), polled hourly
+- added **The Home** (ET00452913), polled hourly
+- added **The Black Phone 2** (ET00458682), polled hourly
+- added **Primate** (ET00471500), polled hourly
+- added **Jumanji: Open World** (ET00493813), polled hourly
+- added **Train** (ET00522201), polled hourly
+- added **Mushroom** (ET00526397), polled hourly
+- added **Seethannapetagate** (ET00526451), polled hourly
+- added **Above The Below** (ET00526500), polled hourly
+- added **Madura Mosadi** (ET00526525), polled hourly
+- **Scene** (ET00516631): hourly -> paused (best hourly figure in 24 h: 0.0K)
+- **Bhogi** (ET00489093): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-03
 - added **A Quiet Place Part 2** (ET00122112), polled hourly
 - added **The Birds** (ET00302176), polled hourly
 - added **The Popes Exorcist** (ET00353346), polled hourly

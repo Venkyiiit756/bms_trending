@@ -846,7 +846,8 @@
     "csv": "data/ET00516631.csv",
     "headers_csv": "data/ET00516631_headers.csv",
     "every": 3600,
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "paused": true
   },
   {
     "key": "et00518675",
@@ -1440,7 +1441,7 @@
     "page_slug": "bhogi",
     "csv": "data/ET00489093.csv",
     "headers_csv": "data/ET00489093_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-03"
   },
   {
@@ -2796,7 +2797,7 @@
   },
   {
     "key": "et00525655",
-    "name": "Mister Jack",
+    "name": "MR JACK",
     "eventcode": "ET00525655",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3804,7 +3805,7 @@
   },
   {
     "key": "et00122112",
-    "name": "A Quiet Place Part 2",
+    "name": "A Quiet Place - Part 2",
     "eventcode": "ET00122112",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3828,7 +3829,7 @@
   },
   {
     "key": "et00353346",
-    "name": "The Popes Exorcist",
+    "name": "The Pope's Exorcist",
     "eventcode": "ET00353346",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3864,7 +3865,7 @@
   },
   {
     "key": "et00395295",
-    "name": "Out Of Darkness",
+    "name": "Out of Darkness",
     "eventcode": "ET00395295",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3876,7 +3877,7 @@
   },
   {
     "key": "et00451085",
-    "name": "Out Come The Wolves",
+    "name": "Out Come the Wolves",
     "eventcode": "ET00451085",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3888,7 +3889,7 @@
   },
   {
     "key": "et00461264",
-    "name": "28 Years Later The Bone Temple",
+    "name": "28 Years Later: The Bone Temple",
     "eventcode": "ET00461264",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -3955,6 +3956,150 @@
     "page_slug": "hello-kadhal",
     "csv": "data/ET00522212.csv",
     "headers_csv": "data/ET00522212_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00004278",
+    "name": "The Wolfman",
+    "eventcode": "ET00004278",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-wolfman",
+    "csv": "data/ET00004278.csv",
+    "headers_csv": "data/ET00004278_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00042495",
+    "name": "San75 Pachattar",
+    "eventcode": "ET00042495",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "san75-pachattar",
+    "csv": "data/ET00042495.csv",
+    "headers_csv": "data/ET00042495_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00372010",
+    "name": "Night Swim",
+    "eventcode": "ET00372010",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "night-swim",
+    "csv": "data/ET00372010.csv",
+    "headers_csv": "data/ET00372010_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00452913",
+    "name": "The Home",
+    "eventcode": "ET00452913",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-home",
+    "csv": "data/ET00452913.csv",
+    "headers_csv": "data/ET00452913_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00458682",
+    "name": "The Black Phone 2",
+    "eventcode": "ET00458682",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-black-phone-2",
+    "csv": "data/ET00458682.csv",
+    "headers_csv": "data/ET00458682_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00471500",
+    "name": "Primate",
+    "eventcode": "ET00471500",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "primate",
+    "csv": "data/ET00471500.csv",
+    "headers_csv": "data/ET00471500_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00493813",
+    "name": "Jumanji: Open World",
+    "eventcode": "ET00493813",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jumanji-open-world",
+    "csv": "data/ET00493813.csv",
+    "headers_csv": "data/ET00493813_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00522201",
+    "name": "Train",
+    "eventcode": "ET00522201",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "train",
+    "csv": "data/ET00522201.csv",
+    "headers_csv": "data/ET00522201_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00526397",
+    "name": "Mushroom",
+    "eventcode": "ET00526397",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mushroom",
+    "csv": "data/ET00526397.csv",
+    "headers_csv": "data/ET00526397_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00526451",
+    "name": "Seethannapetagate",
+    "eventcode": "ET00526451",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "seethannapetagate",
+    "csv": "data/ET00526451.csv",
+    "headers_csv": "data/ET00526451_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00526500",
+    "name": "Above The Below",
+    "eventcode": "ET00526500",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "above-the-below",
+    "csv": "data/ET00526500.csv",
+    "headers_csv": "data/ET00526500_headers.csv",
+    "every": 3600,
+    "added": "2026-12-03"
+  },
+  {
+    "key": "et00526525",
+    "name": "Madura Mosadi",
+    "eventcode": "ET00526525",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "madura-mosadi",
+    "csv": "data/ET00526525.csv",
+    "headers_csv": "data/ET00526525_headers.csv",
     "every": 3600,
     "added": "2026-12-03"
   }
