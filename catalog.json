@@ -46,7 +46,7 @@
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Charlie`s Angels",
   "page_slug": "charlies-angels",
   "last_checked": null,
@@ -74,7 +74,7 @@
  },
  "ET00005079": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "The Expendables",
   "page_slug": "the-expendables",
   "last_checked": null,
@@ -193,7 +193,7 @@
  },
  "ET00040397": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Mission: Impossible - Fallout",
   "page_slug": "mission-impossible-fallout",
   "last_checked": null,
@@ -221,7 +221,7 @@
  },
  "ET00078437": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Spider-Man: Far From Home",
   "page_slug": "spider-man-far-from-home",
   "last_checked": null,
@@ -366,7 +366,7 @@
  },
  "ET00306985": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "Jaws 2",
   "page_slug": "jaws-2",
   "last_checked": null,
@@ -601,7 +601,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -795,7 +795,7 @@
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-02",
+  "last_listed": "2026-12-03",
   "name": "The Good The Bad The Weird",
   "page_slug": "the-good-the-bad-the-weird",
   "last_checked": null,
@@ -1575,7 +1575,7 @@
  },
  "ET00487900": {
   "first_seen": "2026-11-30",
-  "last_listed": "2026-11-30",
+  "last_listed": "2026-12-03",
   "name": "Around the World in 80 Days (2004)",
   "page_slug": "around-the-world-in-80-days-2004",
   "last_checked": null,
@@ -1912,11 +1912,19 @@
  "ET00504904": {
   "first_seen": "2026-11-17",
   "last_listed": null,
-  "name": "Om Operation Mole (Telugu)",
+  "name": "O.M Operation Mole",
   "page_slug": "om-operation-mole-telugu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-02"
+  "upcoming": "2026-12-02",
+  "group": "EG00501898",
+  "languages": [
+   "Tamil",
+   "Telugu",
+   "Hindi"
+  ],
+  "release": "Nov 20, 2026",
+  "book": true
  },
  "ET00504928": {
   "name": "Heart of the Beast",

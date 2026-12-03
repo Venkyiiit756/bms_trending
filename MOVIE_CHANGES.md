@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-03
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-03
 - added **Marriage Party** (ET00524625), polled hourly
 - **Around the World in 80 Days (2004)** (ET00487900): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Pedh Chalta Hai** (ET00526488): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
