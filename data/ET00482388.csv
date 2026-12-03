@@ -634,3 +634,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-03 18:39:30+05:30,AOT - Aakasamlo Oka Tara,1_hour,2.08K,2.08K tickets booked in last 1 hour,2026-12-03 17:44:30+05:30,change,2026-12-03 18:39:30+05:30
 2026-12-03 19:34:41+05:30,AOT - Aakasamlo Oka Tara,1_hour,1.77K,1.77K tickets booked in last 1 hour,2026-12-03 18:39:30+05:30,change,2026-12-03 19:34:41+05:30
 2026-12-03 20:29:41+05:30,AOT - Aakasamlo Oka Tara,1_hour,1.41K,1.41K tickets booked in last 1 hour,2026-12-03 19:34:41+05:30,change,2026-12-03 20:29:41+05:30
+2026-12-03 21:26:15+05:30,AOT - Aakasamlo Oka Tara,1_hour,1.55K,1.55K tickets booked in last 1 hour,2026-12-03 20:29:41+05:30,change,2026-12-03 21:26:15+05:30
