@@ -5502,5 +5502,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-04 12:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 11 AM–12 PM (Fri 04 Dec)\n\n1. Mayan - Beyond The Shadows: 6.83K\n2. Alias Rukmini: 1.53K\n3. Avengers Doomsday Msinfinity Vsn 3d: 1.09K\n\n#MayanBeyondTheShadows #AliasRukmini #BoxOffice",
+  "images": [
+   "posts/2026-12-04/1200/1.png",
+   "posts/2026-12-04/1200/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (11 AM–12 PM, Fri 04 Dec), with change against the same hour yesterday: Mayan - Beyond The Shadows 6.83K; Alias Rukmini 1.53K; Avengers Doomsday Msinfinity Vsn 3d 1.09K",
+   "Table of tickets booked in the hour 11 AM–12 PM on each of the last four days: Mayan - Beyond The… Tue —, Wed —, Thu —, Fri 6.83K; Alias Rukmini Tue —, Wed —, Thu —, Fri 1.53K; Avengers Doomsday… Tue 1.75K, Wed 1.26K, Thu —, Fri 1.09K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
