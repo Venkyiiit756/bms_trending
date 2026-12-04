@@ -6,6 +6,9 @@ Written automatically by update_movies.py (daily).
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-04
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-04
 - added **Bhootham Praytham** (ET00479426), polled hourly
 - added **Pinnale** (ET00506864), polled hourly
 - added **Anchege Hogada Patra** (ET00521155), polled hourly

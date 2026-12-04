@@ -134,7 +134,7 @@
  },
  "ET00009835": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "name": "Men In Black 3",
   "page_slug": "men-in-black-3",
   "last_checked": null,
@@ -148,7 +148,7 @@
  },
  "ET00013821": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "name": "Snitch",
   "page_slug": "snitch",
   "last_checked": null,
@@ -261,7 +261,7 @@
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "name": "Kursk",
   "page_slug": "kursk",
   "last_checked": null,
@@ -672,7 +672,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -1258,7 +1258,7 @@
  },
  "ET00449281": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "name": "Whiteout",
   "page_slug": "whiteout",
   "last_checked": null,
@@ -1586,7 +1586,13 @@
   "page_slug": "awaara-2010",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-03"
+  "upcoming": "2026-12-03",
+  "group": "EG00468611",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Apr 02, 2010",
+  "book": false
  },
  "ET00471138": {
   "first_seen": "2026-10-25",
