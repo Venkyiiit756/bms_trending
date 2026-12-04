@@ -4222,5 +4222,29 @@
     "headers_csv": "data/ET00526530_headers.csv",
     "every": 3600,
     "added": "2026-12-04"
+  },
+  {
+    "key": "et00526528",
+    "name": "Idupu Kayitham",
+    "eventcode": "ET00526528",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "idupu-kayitham",
+    "csv": "data/ET00526528.csv",
+    "headers_csv": "data/ET00526528_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00526534",
+    "name": "Metro Lover",
+    "eventcode": "ET00526534",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "metro-lover",
+    "csv": "data/ET00526534.csv",
+    "headers_csv": "data/ET00526534_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
   }
 ]

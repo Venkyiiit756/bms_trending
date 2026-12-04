@@ -162,7 +162,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-04",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -434,7 +434,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-04",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -627,7 +627,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -1240,7 +1240,7 @@
   ],
   "release": "Jul 30, 2026",
   "book": true,
-  "upcoming": "2026-11-10"
+  "upcoming": "2026-12-04"
  },
  "ET00448295": {
   "first_seen": "2026-11-27",
@@ -1727,7 +1727,13 @@
   "page_slug": "bhootham-praytham",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-04"
+  "upcoming": "2026-12-04",
+  "group": "EG00476891",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 11, 2026",
+  "book": false
  },
  "ET00480914": {
   "first_seen": "2026-12-01",
@@ -2995,7 +3001,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-04",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -4694,11 +4700,29 @@
   "figure": null,
   "upcoming": "2026-12-04"
  },
+ "ET00526528": {
+  "first_seen": "2026-12-04",
+  "last_listed": null,
+  "name": "Idupu Kayitham",
+  "page_slug": "idupu-kayitham",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-04"
+ },
  "ET00526530": {
   "first_seen": "2026-12-04",
   "last_listed": null,
   "name": "Love Lock",
   "page_slug": "love-lock",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-04"
+ },
+ "ET00526534": {
+  "first_seen": "2026-12-04",
+  "last_listed": null,
+  "name": "Metro Lover",
+  "page_slug": "metro-lover",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-04"
