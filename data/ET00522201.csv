@@ -10,3 +10,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-04 03:59:15+05:30,Train,24_hours,12.42K,12.42K tickets booked in last 24 hours,2026-12-04 03:21:20+05:30,change,2026-12-04 03:59:15+05:30
 2026-12-04 04:54:15+05:30,Train,24_hours,12.42K,12.42K tickets booked in last 24 hours,,heartbeat,
 2026-12-04 05:49:15+05:30,Train,24_hours,12.44K,12.44K tickets booked in last 24 hours,2026-12-04 04:54:15+05:30,change,2026-12-04 05:49:15+05:30
+2026-12-04 06:44:15+05:30,Train,24_hours,12.47K,12.47K tickets booked in last 24 hours,2026-12-04 05:49:15+05:30,change,2026-12-04 06:44:15+05:30
