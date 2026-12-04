@@ -2518,7 +2518,16 @@
   "name": "Nightborn",
   "page_slug": "nightborn",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00510614",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Dec 31, 2026",
+  "book": false
  },
  "ET00514068": {
   "first_seen": "2026-10-28",
@@ -2575,7 +2584,13 @@
   "page_slug": "bokshi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-03"
+  "upcoming": "2026-12-03",
+  "group": "EG00511044",
+  "languages": [
+   "English"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true
  },
  "ET00514476": {
   "first_seen": "2026-11-17",
@@ -3045,7 +3060,13 @@
   "page_slug": "makkal-kaavalan",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-03"
+  "upcoming": "2026-12-03",
+  "group": "EG00517106",
+  "languages": [
+   "Tamil"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true
  },
  "ET00520032": {
   "first_seen": "2026-10-22",
@@ -3337,7 +3358,13 @@
   "name": "Hello Kadhal",
   "page_slug": "hello-kadhal",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00519580",
+  "languages": [
+   "Tamil"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true
  },
  "ET00522234": {
   "first_seen": "2026-10-23",
@@ -4537,7 +4564,13 @@
   "name": "Seethannapetagate",
   "page_slug": "seethannapetagate",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00526306",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true
  },
  "ET00526455": {
   "first_seen": "2026-11-26",
@@ -4602,10 +4635,16 @@
  "ET00526500": {
   "first_seen": "2026-12-03",
   "last_listed": "2026-12-04",
-  "name": "Above The Below",
+  "name": "Above the Below",
   "page_slug": "above-the-below",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00527253",
+  "languages": [
+   "English"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true
  },
  "ET00526512": {
   "first_seen": "2026-12-04",
