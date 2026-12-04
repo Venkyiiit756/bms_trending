@@ -2254,7 +2254,7 @@
     "page_slug": "alias-rukmini",
     "csv": "data/ET00521603.csv",
     "headers_csv": "data/ET00521603_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-11-19"
   },
   {
@@ -3560,7 +3560,7 @@
     "page_slug": "santiranis-yeknabi-2",
     "csv": "data/ET00526487.csv",
     "headers_csv": "data/ET00526487_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3572,7 +3572,7 @@
     "page_slug": "dune",
     "csv": "data/ET00122526.csv",
     "headers_csv": "data/ET00122526_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3584,7 +3584,7 @@
     "page_slug": "it-comes-at-night",
     "csv": "data/ET00053343.csv",
     "headers_csv": "data/ET00053343_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3596,7 +3596,7 @@
     "page_slug": "old",
     "csv": "data/ET00311715.csv",
     "headers_csv": "data/ET00311715_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3608,7 +3608,7 @@
     "page_slug": "scream-2022",
     "csv": "data/ET00321654.csv",
     "headers_csv": "data/ET00321654_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3620,7 +3620,7 @@
     "page_slug": "bodies-bodies-bodies",
     "csv": "data/ET00342623.csv",
     "headers_csv": "data/ET00342623_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3632,7 +3632,7 @@
     "page_slug": "talk-to-me",
     "csv": "data/ET00363638.csv",
     "headers_csv": "data/ET00363638_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3644,7 +3644,7 @@
     "page_slug": "tarot",
     "csv": "data/ET00392657.csv",
     "headers_csv": "data/ET00392657_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3656,7 +3656,7 @@
     "page_slug": "the-witch-revenge",
     "csv": "data/ET00421026.csv",
     "headers_csv": "data/ET00421026_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3668,7 +3668,7 @@
     "page_slug": "until-dawn",
     "csv": "data/ET00429656.csv",
     "headers_csv": "data/ET00429656_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3680,7 +3680,7 @@
     "page_slug": "obsession",
     "csv": "data/ET00480914.csv",
     "headers_csv": "data/ET00480914_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3692,7 +3692,7 @@
     "page_slug": "hokum",
     "csv": "data/ET00492368.csv",
     "headers_csv": "data/ET00492368_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3704,7 +3704,7 @@
     "page_slug": "focker-in-law",
     "csv": "data/ET00504811.csv",
     "headers_csv": "data/ET00504811_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3716,7 +3716,7 @@
     "page_slug": "victorian-psycho",
     "csv": "data/ET00526426.csv",
     "headers_csv": "data/ET00526426_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-01"
   },
   {
@@ -3913,7 +3913,7 @@
   },
   {
     "key": "et00484973",
-    "name": "The Strangers Chapter 3",
+    "name": "The Strangers: Chapter 3",
     "eventcode": "ET00484973",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4102,5 +4102,125 @@
     "headers_csv": "data/ET00526525_headers.csv",
     "every": 3600,
     "added": "2026-12-03"
+  },
+  {
+    "key": "et00479426",
+    "name": "Bhootham Praytham",
+    "eventcode": "ET00479426",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "bhootham-praytham",
+    "csv": "data/ET00479426.csv",
+    "headers_csv": "data/ET00479426_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00506864",
+    "name": "Pinnale",
+    "eventcode": "ET00506864",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "pinnale",
+    "csv": "data/ET00506864.csv",
+    "headers_csv": "data/ET00506864_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00521155",
+    "name": "Anchege Hogada Patra",
+    "eventcode": "ET00521155",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "anchege-hogada-patra",
+    "csv": "data/ET00521155.csv",
+    "headers_csv": "data/ET00521155_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00524682",
+    "name": "Rayavalasa",
+    "eventcode": "ET00524682",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "rayavalasa",
+    "csv": "data/ET00524682.csv",
+    "headers_csv": "data/ET00524682_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00526434",
+    "name": "The Breaking News",
+    "eventcode": "ET00526434",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-breaking-news",
+    "csv": "data/ET00526434.csv",
+    "headers_csv": "data/ET00526434_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00526465",
+    "name": "Paradox Harikatha",
+    "eventcode": "ET00526465",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "paradox-harikatha",
+    "csv": "data/ET00526465.csv",
+    "headers_csv": "data/ET00526465_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00526482",
+    "name": "Gursheed Mohamad Singh",
+    "eventcode": "ET00526482",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "gursheed-mohamad-singh",
+    "csv": "data/ET00526482.csv",
+    "headers_csv": "data/ET00526482_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00526512",
+    "name": "Vadamanjuviratu",
+    "eventcode": "ET00526512",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "vadamanjuviratu",
+    "csv": "data/ET00526512.csv",
+    "headers_csv": "data/ET00526512_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00526526",
+    "name": "Vallabha",
+    "eventcode": "ET00526526",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "vallabha",
+    "csv": "data/ET00526526.csv",
+    "headers_csv": "data/ET00526526_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
+  },
+  {
+    "key": "et00526530",
+    "name": "Love Lock",
+    "eventcode": "ET00526530",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "love-lock",
+    "csv": "data/ET00526530.csv",
+    "headers_csv": "data/ET00526530_headers.csv",
+    "every": 3600,
+    "added": "2026-12-04"
   }
 ]

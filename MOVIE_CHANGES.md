@@ -2,6 +2,34 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-04
+- added **Bhootham Praytham** (ET00479426), polled hourly
+- added **Pinnale** (ET00506864), polled hourly
+- added **Anchege Hogada Patra** (ET00521155), polled hourly
+- added **Rayavalasa** (ET00524682), polled hourly
+- added **The Breaking News** (ET00526434), polled hourly
+- added **Paradox Harikatha** (ET00526465), polled hourly
+- added **Gursheed Mohamad Singh** (ET00526482), polled hourly
+- added **Vadamanjuviratu** (ET00526512), polled hourly
+- added **Vallabha** (ET00526526), polled hourly
+- added **Love Lock** (ET00526530), polled hourly
+- **Alias Rukmini** (ET00521603): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Santiranis Yeknabi 2** (ET00526487): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Dune** (ET00122526): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **It Comes at Night** (ET00053343): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Old** (ET00311715): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Scream (2022)** (ET00321654): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Bodies Bodies Bodies** (ET00342623): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Talk To Me** (ET00363638): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Tarot** (ET00392657): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Witch Revenge** (ET00421026): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Until Dawn** (ET00429656): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Obsession ** (ET00480914): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Hokum** (ET00492368): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Focker-In-Law** (ET00504811): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Victorian Psycho** (ET00526426): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-03
 - added **The Wolfman** (ET00004278), polled hourly
 - added **San75 Pachattar** (ET00042495), polled hourly
