@@ -2,6 +2,15 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-05
+- **Makkal Kaavalan** (ET00519986): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Ramayana: The Legend of Prince Rama** (ET00413205): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Violent Night 2** (ET00506950): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Josephine** (ET00525664): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Tumbbad 2** (ET00507515): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Love Lo Seetha** (ET00526519): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-04
 - added **Idupu Kayitham** (ET00526528), polled hourly
 - added **Metro Lover** (ET00526534), polled hourly
