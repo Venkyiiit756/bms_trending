@@ -79,3 +79,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-05 12:11:44+05:30,Makkal Kaavalan,1_hour,2.02K,2.02K tickets booked in last 1 hour,2026-12-05 11:16:44+05:30,change,2026-12-05 12:11:44+05:30
 2026-12-05 13:06:44+05:30,Makkal Kaavalan,1_hour,1.99K,1.99K tickets booked in last 1 hour,2026-12-05 12:11:44+05:30,change,2026-12-05 13:06:44+05:30
 2026-12-05 14:02:41+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-05 14:09:57+05:30,Makkal Kaavalan,1_hour,2.25K,2.25K tickets booked in last 1 hour,2026-12-05 13:06:44+05:30,change,2026-12-05 14:09:57+05:30
