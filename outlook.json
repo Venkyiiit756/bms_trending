@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-05T16:10+05:30",
- "as_of": "Sat 5 Dec 4:00 PM",
+ "generated_at": "2026-12-05T20:10+05:30",
+ "as_of": "Sat 5 Dec 8:00 PM",
  "mode": "template",
  "model": null,
- "headline": "No hourly forecast is available right now.",
- "bullets": [],
- "watch": [],
+ "headline": "Avengers Doomsday…: busiest hour still ahead is 9–10 PM, about 9.8K expected (range 7.9K to 11.5K).",
+ "bullets": [
+  "Avengers Doomsday…: 9K expected in 8–9 PM, about 145K for the whole day (range 137K to 157K).",
+  "Ramayana: 7.3K expected in 8–9 PM, about 110K for the whole day (range 105K to 119K).",
+  "AOT - Aakasamlo Oka Tara: 2.8K expected in 8–9 PM."
+ ],
+ "watch": [
+  "Tomorrow is Sunday: weekend.",
+  "Review and word-of-mouth information is only collected for films switched on, not this one."
+ ],
  "usage": null
 }
