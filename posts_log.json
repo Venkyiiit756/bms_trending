@@ -5504,5 +5504,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-05 12:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 11 AM–12 PM (Sat 05 Dec)\n\n1. Vrushakarma: 10.47K\n2. Alias Rukmini: 2.44K (▲59% vs Fri)\n3. Yeh Prem Mol Liya: 1.06K\n\n#Vrushakarma #AliasRukmini #BoxOffice",
+  "images": [
+   "posts/2026-12-05/1200/1.png",
+   "posts/2026-12-05/1200/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (11 AM–12 PM, Sat 05 Dec), with change against the same hour yesterday: Vrushakarma 10.47K; Alias Rukmini 2.44K, ▲59% vs yesterday; Yeh Prem Mol Liya 1.06K",
+   "Table of tickets booked in the hour 11 AM–12 PM on each of the last four days: Vrushakarma Wed —, Thu —, Fri —, Sat 10.47K; Alias Rukmini Wed —, Thu —, Fri 1.53K, Sat 2.44K; Yeh Prem Mol Liya Wed 1.24K, Thu —, Fri —, Sat 1.06K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
