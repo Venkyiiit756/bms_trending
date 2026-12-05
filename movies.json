@@ -2492,7 +2492,7 @@
     "page_slug": "cosmic-samson",
     "csv": "data/ET00525197.csv",
     "headers_csv": "data/ET00525197_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-21"
   },
   {
