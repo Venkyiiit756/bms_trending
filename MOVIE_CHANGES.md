@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-06
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-06
 - added **One Last Love Letter** (ET00526489), polled hourly
 - **Appakutty** (ET00518647): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Marriage Party** (ET00524625): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
