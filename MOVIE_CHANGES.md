@@ -2,6 +2,35 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-06
+- added **One Last Love Letter** (ET00526489), polled hourly
+- **Appakutty** (ET00518647): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Marriage Party** (ET00524625): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **A Quiet Place - Part 2** (ET00122112): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Birds** (ET00302176): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Pope's Exorcist** (ET00353346): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Thief Collector** (ET00373981): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Imaginary** (ET00387410): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Out of Darkness** (ET00395295): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Out Come the Wolves** (ET00451085): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **28 Years Later: The Bone Temple** (ET00461264): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Awaara (2010)** (ET00471093): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Strangers: Chapter 3** (ET00484973): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Demoness Aka Seducer** (ET00501534): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Nightborn** (ET00513763): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Wolfman** (ET00004278): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **San75 Pachattar** (ET00042495): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Night Swim** (ET00372010): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Home** (ET00452913): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Black Phone 2** (ET00458682): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Primate** (ET00471500): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Jumanji: Open World** (ET00493813): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Mushroom** (ET00526397): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Seethannapetagate** (ET00526451): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Above the Below** (ET00526500): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Madura Mosadi** (ET00526525): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-05
 - **Cosmic Samson** (ET00525197): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - note: still above the 80 requests/hour budget after demotions

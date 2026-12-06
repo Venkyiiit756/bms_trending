@@ -1290,7 +1290,8 @@
     "csv": "data/ET00518647.csv",
     "headers_csv": "data/ET00518647_headers.csv",
     "every": 21600,
-    "added": "2026-10-31"
+    "added": "2026-10-31",
+    "paused": true
   },
   {
     "key": "et00521913",
@@ -3801,7 +3802,7 @@
     "page_slug": "marriage-party",
     "csv": "data/ET00524625.csv",
     "headers_csv": "data/ET00524625_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3813,7 +3814,7 @@
     "page_slug": "a-quiet-place-part-2",
     "csv": "data/ET00122112.csv",
     "headers_csv": "data/ET00122112_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3825,7 +3826,7 @@
     "page_slug": "the-birds",
     "csv": "data/ET00302176.csv",
     "headers_csv": "data/ET00302176_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3837,7 +3838,7 @@
     "page_slug": "the-popes-exorcist",
     "csv": "data/ET00353346.csv",
     "headers_csv": "data/ET00353346_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3849,7 +3850,7 @@
     "page_slug": "the-thief-collector",
     "csv": "data/ET00373981.csv",
     "headers_csv": "data/ET00373981_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3861,7 +3862,7 @@
     "page_slug": "imaginary",
     "csv": "data/ET00387410.csv",
     "headers_csv": "data/ET00387410_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3873,7 +3874,7 @@
     "page_slug": "out-of-darkness",
     "csv": "data/ET00395295.csv",
     "headers_csv": "data/ET00395295_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3885,7 +3886,7 @@
     "page_slug": "out-come-the-wolves",
     "csv": "data/ET00451085.csv",
     "headers_csv": "data/ET00451085_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3897,7 +3898,7 @@
     "page_slug": "28-years-later-the-bone-temple",
     "csv": "data/ET00461264.csv",
     "headers_csv": "data/ET00461264_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3909,7 +3910,7 @@
     "page_slug": "awaara-2010",
     "csv": "data/ET00471093.csv",
     "headers_csv": "data/ET00471093_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3921,7 +3922,7 @@
     "page_slug": "the-strangers-chapter-3",
     "csv": "data/ET00484973.csv",
     "headers_csv": "data/ET00484973_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3933,7 +3934,7 @@
     "page_slug": "the-demoness-aka-seducer",
     "csv": "data/ET00501534.csv",
     "headers_csv": "data/ET00501534_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3945,7 +3946,7 @@
     "page_slug": "nightborn",
     "csv": "data/ET00513763.csv",
     "headers_csv": "data/ET00513763_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3969,7 +3970,7 @@
     "page_slug": "the-wolfman",
     "csv": "data/ET00004278.csv",
     "headers_csv": "data/ET00004278_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3981,7 +3982,7 @@
     "page_slug": "san75-pachattar",
     "csv": "data/ET00042495.csv",
     "headers_csv": "data/ET00042495_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -3993,7 +3994,7 @@
     "page_slug": "night-swim",
     "csv": "data/ET00372010.csv",
     "headers_csv": "data/ET00372010_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4005,7 +4006,7 @@
     "page_slug": "the-home",
     "csv": "data/ET00452913.csv",
     "headers_csv": "data/ET00452913_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4017,7 +4018,7 @@
     "page_slug": "the-black-phone-2",
     "csv": "data/ET00458682.csv",
     "headers_csv": "data/ET00458682_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4029,7 +4030,7 @@
     "page_slug": "primate",
     "csv": "data/ET00471500.csv",
     "headers_csv": "data/ET00471500_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4041,7 +4042,7 @@
     "page_slug": "jumanji-open-world",
     "csv": "data/ET00493813.csv",
     "headers_csv": "data/ET00493813_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4065,7 +4066,7 @@
     "page_slug": "mushroom",
     "csv": "data/ET00526397.csv",
     "headers_csv": "data/ET00526397_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4077,7 +4078,7 @@
     "page_slug": "seethannapetagate",
     "csv": "data/ET00526451.csv",
     "headers_csv": "data/ET00526451_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4089,7 +4090,7 @@
     "page_slug": "above-the-below",
     "csv": "data/ET00526500.csv",
     "headers_csv": "data/ET00526500_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4101,7 +4102,7 @@
     "page_slug": "madura-mosadi",
     "csv": "data/ET00526525.csv",
     "headers_csv": "data/ET00526525_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4247,5 +4248,17 @@
     "headers_csv": "data/ET00526534_headers.csv",
     "every": 3600,
     "added": "2026-12-04"
+  },
+  {
+    "key": "et00526489",
+    "name": "One Last Love Letter",
+    "eventcode": "ET00526489",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "one-last-love-letter",
+    "csv": "data/ET00526489.csv",
+    "headers_csv": "data/ET00526489_headers.csv",
+    "every": 3600,
+    "added": "2026-12-06"
   }
 ]
