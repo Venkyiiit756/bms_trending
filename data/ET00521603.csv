@@ -109,3 +109,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-06 06:25:18+05:30,Alias Rukmini,24_hours,42.46K,42.46K tickets booked in last 24 hours,2026-12-06 05:29:36+05:30,change,2026-12-06 06:25:18+05:30
 2026-12-06 07:22:57+05:30,Alias Rukmini,24_hours,42.41K,42.41K tickets booked in last 24 hours,2026-12-06 06:25:18+05:30,change,2026-12-06 07:22:57+05:30
 2026-12-06 08:19:14+05:30,Alias Rukmini,24_hours,42.46K,42.46K tickets booked in last 24 hours,2026-12-06 07:22:57+05:30,change,2026-12-06 08:19:14+05:30
+2026-12-06 09:14:14+05:30,Alias Rukmini,1_hour,1.18K,1.18K tickets booked in last 1 hour,2026-12-06 08:19:14+05:30,change,2026-12-06 09:14:14+05:30
