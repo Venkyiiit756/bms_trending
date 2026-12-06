@@ -1130,7 +1130,7 @@
     "page_slug": "ene-repeat",
     "csv": "data/ET00506990.csv",
     "headers_csv": "data/ET00506990_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-10-29"
   },
   {
@@ -4258,6 +4258,30 @@
     "page_slug": "one-last-love-letter",
     "csv": "data/ET00526489.csv",
     "headers_csv": "data/ET00526489_headers.csv",
+    "every": 3600,
+    "added": "2026-12-06"
+  },
+  {
+    "key": "et00515445",
+    "name": "King 100",
+    "eventcode": "ET00515445",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "king-100",
+    "csv": "data/ET00515445.csv",
+    "headers_csv": "data/ET00515445_headers.csv",
+    "every": 3600,
+    "added": "2026-12-06"
+  },
+  {
+    "key": "et00526553",
+    "name": "Deluxe",
+    "eventcode": "ET00526553",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "deluxe",
+    "csv": "data/ET00526553.csv",
+    "headers_csv": "data/ET00526553_headers.csv",
     "every": 3600,
     "added": "2026-12-06"
   }

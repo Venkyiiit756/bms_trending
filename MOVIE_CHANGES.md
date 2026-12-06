@@ -3,6 +3,12 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-06
+- added **King 100** (ET00515445), polled hourly
+- added **Deluxe** (ET00526553), polled hourly
+- **ENE Repeat** (ET00506990): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-06
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-06

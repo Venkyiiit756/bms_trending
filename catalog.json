@@ -191,7 +191,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-06",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -275,7 +275,7 @@
  },
  "ET00087951": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-06",
   "name": "Patriot Games",
   "page_slug": "patriot-games",
   "last_checked": null,
@@ -434,7 +434,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-06",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -448,7 +448,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-06",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -613,7 +613,7 @@
  },
  "ET00325459": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-06",
   "name": "The Lost City",
   "page_slug": "the-lost-city",
   "last_checked": null,
@@ -1009,7 +1009,7 @@
  },
  "ET00419530": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-06",
   "name": "Mission: Impossible - The Final Reckoning",
   "page_slug": "mission-impossible-the-final-reckoning",
   "last_checked": null,
@@ -1026,7 +1026,7 @@
  },
  "ET00419574": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-06",
   "name": "1992",
   "page_slug": "1992",
   "last_checked": null,
@@ -2632,6 +2632,22 @@
   "release": "Dec 31, 2027",
   "book": false,
   "listed_alert": "2026-11-02"
+ },
+ "ET00515445": {
+  "first_seen": "2026-12-06",
+  "last_listed": null,
+  "name": "King 100",
+  "page_slug": "king-100",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-06",
+  "group": "EG00512274",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 24, 2026",
+  "book": false,
+  "listed_alert": "2026-12-06"
  },
  "ET00515520": {
   "name": "Baththa",
@@ -4732,6 +4748,15 @@
   "last_listed": null,
   "name": "Metro Lover",
   "page_slug": "metro-lover",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-06"
+ },
+ "ET00526553": {
+  "first_seen": "2026-12-06",
+  "last_listed": null,
+  "name": "Deluxe",
+  "page_slug": "deluxe",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-06"
