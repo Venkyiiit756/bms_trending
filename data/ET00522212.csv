@@ -78,3 +78,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-06 15:52:26+05:30,Hello Kadhal,24_hours,7.04K,7.04K tickets booked in last 24 hours,2026-12-06 14:57:26+05:30,change,2026-12-06 15:52:26+05:30
 2026-12-06 16:47:34+05:30,Hello Kadhal,24_hours,6.95K,6.95K tickets booked in last 24 hours,2026-12-06 15:52:26+05:30,change,2026-12-06 16:47:34+05:30
 2026-12-06 17:42:34+05:30,Hello Kadhal,24_hours,6.82K,6.82K tickets booked in last 24 hours,2026-12-06 16:47:34+05:30,change,2026-12-06 17:42:34+05:30
+2026-12-06 18:44:10+05:30,Hello Kadhal,24_hours,6.54K,6.54K tickets booked in last 24 hours,2026-12-06 17:42:34+05:30,change,2026-12-06 18:44:10+05:30
