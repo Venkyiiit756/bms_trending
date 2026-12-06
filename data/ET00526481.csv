@@ -103,3 +103,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-06 11:34:26+05:30,Mayan - Beyond The Shadows,1_hour,8.95K,8.95K tickets booked in last 1 hour,2026-12-06 10:39:13+05:30,change,2026-12-06 11:34:26+05:30
 2026-12-06 12:29:26+05:30,Mayan - Beyond The Shadows,1_hour,9.38K,9.38K tickets booked in last 1 hour,2026-12-06 11:34:26+05:30,change,2026-12-06 12:29:26+05:30
 2026-12-06 13:24:26+05:30,Mayan - Beyond The Shadows,1_hour,8.8K,8.8K tickets booked in last 1 hour,2026-12-06 12:29:26+05:30,change,2026-12-06 13:24:26+05:30
+2026-12-06 14:19:26+05:30,Mayan - Beyond The Shadows,1_hour,7.83K,7.83K tickets booked in last 1 hour,2026-12-06 13:24:26+05:30,change,2026-12-06 14:19:26+05:30
