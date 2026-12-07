@@ -4284,5 +4284,17 @@
     "headers_csv": "data/ET00526553_headers.csv",
     "every": 3600,
     "added": "2026-12-06"
+  },
+  {
+    "key": "et00526567",
+    "name": "Ghar No. 666",
+    "eventcode": "ET00526567",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "ghar-no-666",
+    "csv": "data/ET00526567.csv",
+    "headers_csv": "data/ET00526567_headers.csv",
+    "every": 3600,
+    "added": "2026-12-07"
   }
 ]

@@ -406,7 +406,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-07",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -627,7 +627,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-06",
+  "last_listed": "2026-12-07",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -1601,7 +1601,7 @@
   "page_slug": "varanasi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-06",
+  "upcoming": "2026-12-07",
   "group": "EG00468658",
   "languages": [
    "Telugu"
@@ -1952,7 +1952,7 @@
   "page_slug": "jumanji-open-world",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-04"
+  "upcoming": "2026-12-07"
  },
  "ET00494565": {
   "first_seen": "2026-10-24",
@@ -4760,5 +4760,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-06"
+ },
+ "ET00526567": {
+  "first_seen": "2026-12-07",
+  "last_listed": null,
+  "name": "Ghar No. 666",
+  "page_slug": "ghar-no-666",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-07"
  }
 }

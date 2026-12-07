@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-07
+- added **Ghar No. 666** (ET00526567), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-07
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-07
