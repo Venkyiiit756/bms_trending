@@ -176,3 +176,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-07 06:42:17+05:30,Vrushakarma,24_hours,147.24K,147.24K tickets booked in last 24 hours,2026-12-07 05:47:17+05:30,change,2026-12-07 06:42:17+05:30
 2026-12-07 07:37:17+05:30,Vrushakarma,24_hours,145.98K,145.98K tickets booked in last 24 hours,2026-12-07 06:42:17+05:30,change,2026-12-07 07:37:17+05:30
 2026-12-07 08:32:17+05:30,Vrushakarma,24_hours,143.59K,143.59K tickets booked in last 24 hours,2026-12-07 07:37:17+05:30,change,2026-12-07 08:32:17+05:30
+2026-12-07 09:27:18+05:30,Vrushakarma,1_hour,1.08K,1.08K tickets booked in last 1 hour,2026-12-07 08:32:17+05:30,change,2026-12-07 09:27:18+05:30
