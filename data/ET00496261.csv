@@ -360,3 +360,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-07 16:19:43+05:30,Yeh Prem Mol Liya,24_hours,8.1K,8.1K tickets booked in last 24 hours,2026-12-07 15:17:57+05:30,change,2026-12-07 16:19:43+05:30
 2026-12-07 17:21:15+05:30,Yeh Prem Mol Liya,24_hours,7.64K,7.64K tickets booked in last 24 hours,2026-12-07 16:19:43+05:30,change,2026-12-07 17:21:15+05:30
 2026-12-07 18:18:45+05:30,Yeh Prem Mol Liya,24_hours,7K,7K tickets booked in last 24 hours,2026-12-07 17:21:15+05:30,change,2026-12-07 18:18:45+05:30
+2026-12-07 19:20:44+05:30,Yeh Prem Mol Liya,24_hours,6.63K,6.63K tickets booked in last 24 hours,2026-12-07 18:18:45+05:30,change,2026-12-07 19:20:44+05:30
