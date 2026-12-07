@@ -2,6 +2,21 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-07
+- **Bhootham Praytham** (ET00479426): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Pinnale** (ET00506864): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Anchege Hogada Patra** (ET00521155): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Rayavalasa** (ET00524682): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Breaking News** (ET00526434): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Paradox Harikatha** (ET00526465): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Gursheed Mohamad Singh** (ET00526482): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Vadamanjuviratu** (ET00526512): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Vallabha** (ET00526526): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Love Lock** (ET00526530): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Idupu Kayitham** (ET00526528): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Metro Lover** (ET00526534): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-06
 - added **King 100** (ET00515445), polled hourly
 - added **Deluxe** (ET00526553), polled hourly

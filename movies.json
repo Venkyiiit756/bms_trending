@@ -4114,7 +4114,7 @@
     "page_slug": "bhootham-praytham",
     "csv": "data/ET00479426.csv",
     "headers_csv": "data/ET00479426_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4126,7 +4126,7 @@
     "page_slug": "pinnale",
     "csv": "data/ET00506864.csv",
     "headers_csv": "data/ET00506864_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4138,7 +4138,7 @@
     "page_slug": "anchege-hogada-patra",
     "csv": "data/ET00521155.csv",
     "headers_csv": "data/ET00521155_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4150,7 +4150,7 @@
     "page_slug": "rayavalasa",
     "csv": "data/ET00524682.csv",
     "headers_csv": "data/ET00524682_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4162,7 +4162,7 @@
     "page_slug": "the-breaking-news",
     "csv": "data/ET00526434.csv",
     "headers_csv": "data/ET00526434_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4174,7 +4174,7 @@
     "page_slug": "paradox-harikatha",
     "csv": "data/ET00526465.csv",
     "headers_csv": "data/ET00526465_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4186,7 +4186,7 @@
     "page_slug": "gursheed-mohamad-singh",
     "csv": "data/ET00526482.csv",
     "headers_csv": "data/ET00526482_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4198,7 +4198,7 @@
     "page_slug": "vadamanjuviratu",
     "csv": "data/ET00526512.csv",
     "headers_csv": "data/ET00526512_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4210,7 +4210,7 @@
     "page_slug": "vallabha",
     "csv": "data/ET00526526.csv",
     "headers_csv": "data/ET00526526_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4222,7 +4222,7 @@
     "page_slug": "love-lock",
     "csv": "data/ET00526530.csv",
     "headers_csv": "data/ET00526530_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4234,7 +4234,7 @@
     "page_slug": "idupu-kayitham",
     "csv": "data/ET00526528.csv",
     "headers_csv": "data/ET00526528_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
@@ -4246,7 +4246,7 @@
     "page_slug": "metro-lover",
     "csv": "data/ET00526534.csv",
     "headers_csv": "data/ET00526534_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-04"
   },
   {
