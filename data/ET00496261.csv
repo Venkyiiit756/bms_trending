@@ -365,3 +365,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-07 21:19:32+05:30,Yeh Prem Mol Liya,24_hours,6.68K,6.68K tickets booked in last 24 hours,2026-12-07 20:17:29+05:30,change,2026-12-07 21:19:32+05:30
 2026-12-07 22:21:31+05:30,,error,429,HTTP 429 (failure 1),,error,
 2026-12-07 22:24:23+05:30,Yeh Prem Mol Liya,24_hours,6.78K,6.78K tickets booked in last 24 hours,2026-12-07 21:19:32+05:30,change,2026-12-07 22:24:23+05:30
+2026-12-07 23:19:58+05:30,Yeh Prem Mol Liya,24_hours,6.82K,6.82K tickets booked in last 24 hours,2026-12-07 22:24:23+05:30,change,2026-12-07 23:19:58+05:30
