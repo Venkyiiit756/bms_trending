@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-07
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-07
 - **Bhootham Praytham** (ET00479426): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Pinnale** (ET00506864): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Anchege Hogada Patra** (ET00521155): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
