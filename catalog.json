@@ -120,7 +120,7 @@
  },
  "ET00006899": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Hanna",
   "page_slug": "hanna",
   "last_checked": null,
@@ -134,7 +134,7 @@
  },
  "ET00009835": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Men In Black 3",
   "page_slug": "men-in-black-3",
   "last_checked": null,
@@ -148,7 +148,7 @@
  },
  "ET00013821": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Snitch",
   "page_slug": "snitch",
   "last_checked": null,
@@ -275,7 +275,7 @@
  },
  "ET00087951": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Patriot Games",
   "page_slug": "patriot-games",
   "last_checked": null,
@@ -462,7 +462,7 @@
  },
  "ET00311119": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "The Ghost and the Darkness",
   "page_slug": "the-ghost-and-the-darkness",
   "last_checked": null,
@@ -526,7 +526,7 @@
   "page_slug": "varsham-telugu",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-08",
   "figure": "none",
   "group": "EG00312207",
   "languages": [
@@ -538,7 +538,7 @@
  },
  "ET00312484": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "The Balkan Line",
   "page_slug": "the-balkan-line",
   "last_checked": null,
@@ -672,7 +672,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -784,6 +784,15 @@
   ],
   "release": "Jul 15, 2022",
   "book": false
+ },
+ "ET00384768": {
+  "first_seen": "2026-12-08",
+  "last_listed": null,
+  "name": "Love & War",
+  "page_slug": "love-war",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-08"
  },
  "ET00386198": {
   "first_seen": "2026-11-27",
@@ -1226,7 +1235,7 @@
   "name": "Spider-Man: Brand New Day",
   "page_slug": "spider-man-brand-new-day",
   "first_seen": "2026-10-18",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "last_checked": null,
   "figure": null,
   "group": "EG00445652",
@@ -1258,7 +1267,7 @@
  },
  "ET00449281": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Whiteout",
   "page_slug": "whiteout",
   "last_checked": null,
@@ -2037,7 +2046,7 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-08",
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-08",
   "figure": "none",
   "group": "EG00494473",
   "languages": [
@@ -3548,7 +3557,7 @@
  },
  "ET00523105": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Zip Wire",
   "page_slug": "zip-wire",
   "last_checked": null,
@@ -4144,7 +4153,7 @@
  },
  "ET00526232": {
   "first_seen": "2026-11-20",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "You Can See Everything",
   "page_slug": "you-can-see-everything",
   "last_checked": null,
@@ -4608,6 +4617,15 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-11-26"
+ },
+ "ET00526461": {
+  "first_seen": "2026-12-08",
+  "last_listed": null,
+  "name": "Club Kid",
+  "page_slug": "club-kid",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-08"
  },
  "ET00526465": {
   "first_seen": "2026-12-04",

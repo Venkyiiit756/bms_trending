@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-08
+- added **Love & War** (ET00384768), polled hourly
+- added **Club Kid** (ET00526461), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-08
 - added **The Final Piece** (ET00526490), polled hourly
 - **Bala 369 (Atajani Kanche)** (ET00526279): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **It Comes at Night** (ET00053343): every 6 h -> paused (best hourly figure in 24 h: 0.0K)

@@ -4315,5 +4315,29 @@
     "headers_csv": "data/ET00526490_headers.csv",
     "every": 3600,
     "added": "2026-12-08"
+  },
+  {
+    "key": "et00384768",
+    "name": "Love & War",
+    "eventcode": "ET00384768",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "love-war",
+    "csv": "data/ET00384768.csv",
+    "headers_csv": "data/ET00384768_headers.csv",
+    "every": 3600,
+    "added": "2026-12-08"
+  },
+  {
+    "key": "et00526461",
+    "name": "Club Kid",
+    "eventcode": "ET00526461",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "club-kid",
+    "csv": "data/ET00526461.csv",
+    "headers_csv": "data/ET00526461_headers.csv",
+    "every": 3600,
+    "added": "2026-12-08"
   }
 ]
