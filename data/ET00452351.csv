@@ -211,3 +211,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-08 10:20:33+05:30,MaatruBhumi: May War Rest in Peace,1_hour,1.18K,1.18K tickets booked in last 1 hour,2026-12-08 09:25:33+05:30,change,2026-12-08 10:20:33+05:30
 2026-12-08 11:15:58+05:30,MaatruBhumi: May War Rest in Peace,1_hour,1.45K,1.45K tickets booked in last 1 hour,2026-12-08 10:20:33+05:30,change,2026-12-08 11:15:58+05:30
 2026-12-08 12:12:06+05:30,MaatruBhumi: May War Rest in Peace,1_hour,1.93K,1.93K tickets booked in last 1 hour,2026-12-08 11:15:58+05:30,change,2026-12-08 12:12:06+05:30
+2026-12-08 13:13:37+05:30,MaatruBhumi: May War Rest in Peace,1_hour,2.66K,2.66K tickets booked in last 1 hour,2026-12-08 12:12:06+05:30,change,2026-12-08 13:13:37+05:30
