@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-08
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-08
 - added **Love & War** (ET00384768), polled hourly
 - added **Club Kid** (ET00526461), polled hourly
 - note: still above the 80 requests/hour budget after demotions

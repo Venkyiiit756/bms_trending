@@ -89,7 +89,7 @@
  },
  "ET00005079": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "The Expendables",
   "page_slug": "the-expendables",
   "last_checked": null,
@@ -106,7 +106,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -261,7 +261,7 @@
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Kursk",
   "page_slug": "kursk",
   "last_checked": null,
@@ -434,7 +434,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-06",
+  "last_listed": "2026-12-08",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -792,7 +792,13 @@
   "page_slug": "love-war",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-08"
+  "upcoming": "2026-12-08",
+  "group": "EG00383387",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Jan 21, 2027",
+  "book": false
  },
  "ET00386198": {
   "first_seen": "2026-11-27",
@@ -1018,7 +1024,7 @@
  },
  "ET00419530": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-08",
   "name": "Mission: Impossible - The Final Reckoning",
   "page_slug": "mission-impossible-the-final-reckoning",
   "last_checked": null,
