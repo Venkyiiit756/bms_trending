@@ -2,6 +2,17 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-08
+- added **The Final Piece** (ET00526490), polled hourly
+- **Bala 369 (Atajani Kanche)** (ET00526279): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **It Comes at Night** (ET00053343): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Old** (ET00311715): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Talk To Me** (ET00363638): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Tarot** (ET00392657): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Until Dawn** (ET00429656): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Obsession ** (ET00480914): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-07
 - added **Ghar No. 666** (ET00526567), polled hourly
 - note: still above the 80 requests/hour budget after demotions

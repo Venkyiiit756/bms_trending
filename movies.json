@@ -3226,7 +3226,8 @@
     "csv": "data/ET00526279.csv",
     "headers_csv": "data/ET00526279_headers.csv",
     "every": 21600,
-    "added": "2026-11-27"
+    "added": "2026-11-27",
+    "paused": true
   },
   {
     "key": "et00526412",
@@ -3587,7 +3588,8 @@
     "csv": "data/ET00053343.csv",
     "headers_csv": "data/ET00053343_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00311715",
@@ -3599,7 +3601,8 @@
     "csv": "data/ET00311715.csv",
     "headers_csv": "data/ET00311715_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00321654",
@@ -3635,7 +3638,8 @@
     "csv": "data/ET00363638.csv",
     "headers_csv": "data/ET00363638_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00392657",
@@ -3647,7 +3651,8 @@
     "csv": "data/ET00392657.csv",
     "headers_csv": "data/ET00392657_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00421026",
@@ -3671,7 +3676,8 @@
     "csv": "data/ET00429656.csv",
     "headers_csv": "data/ET00429656_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00480914",
@@ -3683,7 +3689,8 @@
     "csv": "data/ET00480914.csv",
     "headers_csv": "data/ET00480914_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00492368",
@@ -4296,5 +4303,17 @@
     "headers_csv": "data/ET00526567_headers.csv",
     "every": 3600,
     "added": "2026-12-07"
+  },
+  {
+    "key": "et00526490",
+    "name": "The Final Piece",
+    "eventcode": "ET00526490",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-final-piece",
+    "csv": "data/ET00526490.csv",
+    "headers_csv": "data/ET00526490_headers.csv",
+    "every": 3600,
+    "added": "2026-12-08"
   }
 ]
