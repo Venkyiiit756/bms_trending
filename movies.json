@@ -4340,5 +4340,29 @@
     "headers_csv": "data/ET00526461_headers.csv",
     "every": 3600,
     "added": "2026-12-08"
+  },
+  {
+    "key": "et00526574",
+    "name": "Train (Telugu)",
+    "eventcode": "ET00526574",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "train-telugu",
+    "csv": "data/ET00526574.csv",
+    "headers_csv": "data/ET00526574_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00526589",
+    "name": "America Aavi",
+    "eventcode": "ET00526589",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "america-aavi",
+    "csv": "data/ET00526589.csv",
+    "headers_csv": "data/ET00526589_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
   }
 ]

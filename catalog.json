@@ -75,7 +75,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -106,7 +106,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -244,7 +244,7 @@
  },
  "ET00078437": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Spider-Man: Far From Home",
   "page_slug": "spider-man-far-from-home",
   "last_checked": null,
@@ -289,7 +289,7 @@
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Dora And The Lost City Of Gold",
   "page_slug": "dora-and-the-lost-city-of-gold",
   "last_checked": null,
@@ -476,7 +476,7 @@
  },
  "ET00311320": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "The Phantom",
   "page_slug": "the-phantom",
   "last_checked": null,
@@ -491,7 +491,7 @@
  },
  "ET00311712": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Uncharted",
   "page_slug": "uncharted",
   "last_checked": null,
@@ -992,7 +992,7 @@
  },
  "ET00413291": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Gladiator II",
   "page_slug": "gladiator-ii",
   "last_checked": null,
@@ -1241,7 +1241,7 @@
   "name": "Spider-Man: Brand New Day",
   "page_slug": "spider-man-brand-new-day",
   "first_seen": "2026-10-18",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "last_checked": null,
   "figure": null,
   "group": "EG00445652",
@@ -1273,7 +1273,7 @@
  },
  "ET00449281": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Whiteout",
   "page_slug": "whiteout",
   "last_checked": null,
@@ -2052,7 +2052,7 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-09",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "figure": "none",
   "group": "EG00494473",
   "languages": [
@@ -2381,7 +2381,7 @@
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,
@@ -4159,7 +4159,7 @@
  },
  "ET00526232": {
   "first_seen": "2026-11-20",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "You Can See Everything",
   "page_slug": "you-can-see-everything",
   "last_checked": null,
@@ -4802,5 +4802,22 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-07"
+ },
+ "ET00526574": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "Train (Telugu)",
+  "page_slug": "train-telugu",
+  "last_checked": null,
+  "figure": null
+ },
+ "ET00526589": {
+  "first_seen": "2026-12-09",
+  "last_listed": null,
+  "name": "America Aavi",
+  "page_slug": "america-aavi",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-09"
  }
 }
