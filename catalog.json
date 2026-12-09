@@ -60,7 +60,7 @@
  },
  "ET00004278": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "The Wolfman",
   "page_slug": "the-wolfman",
   "last_checked": null,
@@ -326,7 +326,7 @@
  },
  "ET00122112": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "A Quiet Place - Part 2",
   "page_slug": "a-quiet-place-part-2",
   "last_checked": null,
@@ -359,7 +359,7 @@
  },
  "ET00302176": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "The Birds",
   "page_slug": "the-birds",
   "last_checked": null,
@@ -373,7 +373,7 @@
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-09",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -415,7 +415,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-09",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -471,7 +471,7 @@
  },
  "ET00311119": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "The Ghost and the Darkness",
   "page_slug": "the-ghost-and-the-darkness",
   "last_checked": null,
@@ -535,7 +535,7 @@
   "page_slug": "varsham-telugu",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "figure": "none",
   "group": "EG00312207",
   "languages": [
@@ -650,7 +650,7 @@
  },
  "ET00342623": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "Bodies Bodies Bodies",
   "page_slug": "bodies-bodies-bodies",
   "last_checked": null,
@@ -853,6 +853,14 @@
   "release": "Mar 22, 2024",
   "book": false
  },
+ "ET00390813": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "A Quiet Place Day One",
+  "page_slug": "a-quiet-place-day-one",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00392657": {
   "first_seen": "2026-12-01",
   "last_listed": "2026-12-01",
@@ -870,7 +878,7 @@
  },
  "ET00395295": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "Out of Darkness",
   "page_slug": "out-of-darkness",
   "last_checked": null,
@@ -1073,7 +1081,7 @@
  },
  "ET00421026": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "The Witch Revenge",
   "page_slug": "the-witch-revenge",
   "last_checked": null,
@@ -1472,7 +1480,7 @@
  },
  "ET00458682": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "The Black Phone 2",
   "page_slug": "the-black-phone-2",
   "last_checked": null,
@@ -1503,7 +1511,7 @@
  },
  "ET00461264": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "28 Years Later: The Bone Temple",
   "page_slug": "28-years-later-the-bone-temple",
   "last_checked": null,
@@ -2272,6 +2280,14 @@
   "release": "Oct 16, 2026",
   "book": false
  },
+ "ET00506644": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "Obsession Preview",
+  "page_slug": "obsession-preview",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00506776": {
   "first_seen": "2026-10-30",
   "last_listed": null,
@@ -2331,7 +2347,7 @@
   "page_slug": "other-mommy",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-22",
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-09",
   "figure": "none",
   "group": "EG00503889",
   "languages": [
@@ -2481,7 +2497,24 @@
   "name": "Mr Bhaarath",
   "page_slug": "mr-bhaarath",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00506622",
+  "languages": [
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-09"
+ },
+ "ET00509730": {
+  "first_seen": "2026-12-09",
+  "last_listed": null,
+  "name": "Mr Bhaarath (Telugu)",
+  "page_slug": "mr-bhaarath-telugu",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-09"
  },
  "ET00510332": {
   "first_seen": "2026-10-18",
@@ -2567,7 +2600,7 @@
  },
  "ET00513763": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-09",
   "name": "Nightborn",
   "page_slug": "nightborn",
   "last_checked": null,
@@ -3406,10 +3439,17 @@
  "ET00521927": {
   "first_seen": "2026-12-09",
   "last_listed": "2026-12-09",
-  "name": "Ganesh Dust To Stardust",
+  "name": "Ganesh: Dust to Stardust",
   "page_slug": "ganesh-dust-to-stardust",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00519260",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-09"
  },
  "ET00522086": {
   "first_seen": "2026-11-18",
@@ -3427,7 +3467,13 @@
   "page_slug": "train",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-03"
+  "upcoming": "2026-12-03",
+  "group": "EG00519556",
+  "languages": [
+   "Tamil"
+  ],
+  "release": "Dec 04, 2026",
+  "book": true
  },
  "ET00522212": {
   "first_seen": "2026-12-03",
@@ -3850,7 +3896,14 @@
   "page_slug": "rayavalasa",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-09",
+  "group": "EG00522272",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-09"
  },
  "ET00524691": {
   "first_seen": "2026-11-04",
@@ -4028,10 +4081,17 @@
  "ET00525360": {
   "first_seen": "2026-12-09",
   "last_listed": "2026-12-09",
-  "name": "Mr Mrs Grey",
+  "name": "Mr & Mrs Grey",
   "page_slug": "mr-mrs-grey",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00523030",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-09"
  },
  "ET00525385": {
   "first_seen": "2026-11-12",
@@ -4290,7 +4350,14 @@
   "name": "Arivu",
   "page_slug": "arivu",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00524217",
+  "languages": [
+   "Tamil"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-09"
  },
  "ET00526281": {
   "first_seen": "2026-11-20",
@@ -4882,6 +4949,15 @@
   "last_listed": null,
   "name": "America Aavi",
   "page_slug": "america-aavi",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-09"
+ },
+ "ET00526600": {
+  "first_seen": "2026-12-09",
+  "last_listed": null,
+  "name": "Sai Padananda",
+  "page_slug": "sai-padananda",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-09"

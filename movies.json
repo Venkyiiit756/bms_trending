@@ -3786,7 +3786,7 @@
     "page_slug": "many-many-happy-returns",
     "csv": "data/ET00525283.csv",
     "headers_csv": "data/ET00525283_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-02"
   },
   {
@@ -4403,7 +4403,7 @@
   },
   {
     "key": "et00521927",
-    "name": "Ganesh Dust To Stardust",
+    "name": "Ganesh: Dust to Stardust",
     "eventcode": "ET00521927",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4415,7 +4415,7 @@
   },
   {
     "key": "et00525360",
-    "name": "Mr Mrs Grey",
+    "name": "Mr & Mrs Grey",
     "eventcode": "ET00525360",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4446,6 +4446,54 @@
     "page_slug": "oo-torture-prema",
     "csv": "data/ET00526583.csv",
     "headers_csv": "data/ET00526583_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00390813",
+    "name": "A Quiet Place Day One",
+    "eventcode": "ET00390813",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "a-quiet-place-day-one",
+    "csv": "data/ET00390813.csv",
+    "headers_csv": "data/ET00390813_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00506644",
+    "name": "Obsession Preview",
+    "eventcode": "ET00506644",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "obsession-preview",
+    "csv": "data/ET00506644.csv",
+    "headers_csv": "data/ET00506644_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00509730",
+    "name": "Mr Bhaarath (Telugu)",
+    "eventcode": "ET00509730",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mr-bhaarath-telugu",
+    "csv": "data/ET00509730.csv",
+    "headers_csv": "data/ET00509730_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00526600",
+    "name": "Sai Padananda",
+    "eventcode": "ET00526600",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "sai-padananda",
+    "csv": "data/ET00526600.csv",
+    "headers_csv": "data/ET00526600_headers.csv",
     "every": 3600,
     "added": "2026-12-09"
   }

@@ -3,6 +3,14 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-09
+- added **A Quiet Place Day One** (ET00390813), polled hourly
+- added **Obsession Preview** (ET00506644), polled hourly
+- added **Mr Bhaarath (Telugu)** (ET00509730), polled hourly
+- added **Sai Padananda** (ET00526600), polled hourly
+- **Many Many Happy Returns** (ET00525283): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-09
 - added **Chandramukhi** (ET00005371), polled hourly
 - added **Baluvantha Hoove** (ET00357978), polled hourly
 - added **Mr Bhaarath** (ET00509728), polled hourly
