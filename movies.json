@@ -4364,5 +4364,89 @@
     "headers_csv": "data/ET00526589_headers.csv",
     "every": 3600,
     "added": "2026-12-09"
+  },
+  {
+    "key": "et00005371",
+    "name": "Chandramukhi",
+    "eventcode": "ET00005371",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "chandramukhi",
+    "csv": "data/ET00005371.csv",
+    "headers_csv": "data/ET00005371_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00357978",
+    "name": "Baluvantha Hoove",
+    "eventcode": "ET00357978",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "baluvantha-hoove",
+    "csv": "data/ET00357978.csv",
+    "headers_csv": "data/ET00357978_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00509728",
+    "name": "Mr Bhaarath",
+    "eventcode": "ET00509728",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mr-bhaarath",
+    "csv": "data/ET00509728.csv",
+    "headers_csv": "data/ET00509728_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00521927",
+    "name": "Ganesh Dust To Stardust",
+    "eventcode": "ET00521927",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "ganesh-dust-to-stardust",
+    "csv": "data/ET00521927.csv",
+    "headers_csv": "data/ET00521927_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00525360",
+    "name": "Mr Mrs Grey",
+    "eventcode": "ET00525360",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mr-mrs-grey",
+    "csv": "data/ET00525360.csv",
+    "headers_csv": "data/ET00525360_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00526280",
+    "name": "Arivu",
+    "eventcode": "ET00526280",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "arivu",
+    "csv": "data/ET00526280.csv",
+    "headers_csv": "data/ET00526280_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
+  },
+  {
+    "key": "et00526583",
+    "name": "Oo Torture Prema",
+    "eventcode": "ET00526583",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "oo-torture-prema",
+    "csv": "data/ET00526583.csv",
+    "headers_csv": "data/ET00526583_headers.csv",
+    "every": 3600,
+    "added": "2026-12-09"
   }
 ]

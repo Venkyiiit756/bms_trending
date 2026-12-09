@@ -104,6 +104,15 @@
   "release": "Aug 13, 2010",
   "book": false
  },
+ "ET00005371": {
+  "first_seen": "2026-12-09",
+  "last_listed": null,
+  "name": "Chandramukhi",
+  "page_slug": "chandramukhi",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-09"
+ },
  "ET00006471": {
   "first_seen": "2026-11-28",
   "last_listed": "2026-12-09",
@@ -275,7 +284,7 @@
  },
  "ET00087951": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Patriot Games",
   "page_slug": "patriot-games",
   "last_checked": null,
@@ -434,7 +443,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -448,7 +457,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -670,9 +679,18 @@
   "release": "Apr 06, 2023",
   "book": false
  },
+ "ET00357978": {
+  "first_seen": "2026-12-09",
+  "last_listed": null,
+  "name": "Baluvantha Hoove",
+  "page_slug": "baluvantha-hoove",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-09"
+ },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -945,7 +963,7 @@
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "The Good The Bad The Weird",
   "page_slug": "the-good-the-bad-the-weird",
   "last_checked": null,
@@ -1024,7 +1042,7 @@
  },
  "ET00419530": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-09",
   "name": "Mission: Impossible - The Final Reckoning",
   "page_slug": "mission-impossible-the-final-reckoning",
   "last_checked": null,
@@ -1976,7 +1994,7 @@
   "page_slug": "raaka",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-07",
+  "upcoming": "2026-12-09",
   "group": "EG00491817",
   "languages": [
    "Telugu"
@@ -2456,6 +2474,14 @@
   ],
   "release": "Oct 16, 2026",
   "book": false
+ },
+ "ET00509728": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "Mr Bhaarath",
+  "page_slug": "mr-bhaarath",
+  "last_checked": null,
+  "figure": null
  },
  "ET00510332": {
   "first_seen": "2026-10-18",
@@ -3098,7 +3124,7 @@
  },
  "ET00519986": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-05",
+  "last_listed": "2026-12-09",
   "name": "Makkal Kaavalan",
   "page_slug": "makkal-kaavalan",
   "last_checked": null,
@@ -3255,7 +3281,7 @@
   "page_slug": "anchege-hogada-patra",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-07"
+  "upcoming": "2026-12-09"
  },
  "ET00521157": {
   "first_seen": "2026-10-24",
@@ -3377,6 +3403,14 @@
   "figure": null,
   "upcoming": "2026-11-12"
  },
+ "ET00521927": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "Ganesh Dust To Stardust",
+  "page_slug": "ganesh-dust-to-stardust",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00522086": {
   "first_seen": "2026-11-18",
   "last_listed": null,
@@ -3388,7 +3422,7 @@
  },
  "ET00522201": {
   "first_seen": "2026-12-03",
-  "last_listed": null,
+  "last_listed": "2026-12-09",
   "name": "Train",
   "page_slug": "train",
   "last_checked": null,
@@ -3811,7 +3845,7 @@
  },
  "ET00524682": {
   "first_seen": "2026-12-04",
-  "last_listed": null,
+  "last_listed": "2026-12-09",
   "name": "Rayavalasa",
   "page_slug": "rayavalasa",
   "last_checked": null,
@@ -3990,6 +4024,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-03"
+ },
+ "ET00525360": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "Mr Mrs Grey",
+  "page_slug": "mr-mrs-grey",
+  "last_checked": null,
+  "figure": null
  },
  "ET00525385": {
   "first_seen": "2026-11-12",
@@ -4241,6 +4283,14 @@
   ],
   "release": "Nov 27, 2026",
   "book": true
+ },
+ "ET00526280": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "Arivu",
+  "page_slug": "arivu",
+  "last_checked": null,
+  "figure": null
  },
  "ET00526281": {
   "first_seen": "2026-11-20",
@@ -4566,7 +4616,7 @@
  },
  "ET00526434": {
   "first_seen": "2026-12-04",
-  "last_listed": null,
+  "last_listed": "2026-12-09",
   "name": "The Breaking News",
   "page_slug": "the-breaking-news",
   "last_checked": null,
@@ -4760,12 +4810,12 @@
  },
  "ET00526528": {
   "first_seen": "2026-12-04",
-  "last_listed": null,
+  "last_listed": "2026-12-09",
   "name": "Idupu Kayitham",
   "page_slug": "idupu-kayitham",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-07"
+  "upcoming": "2026-12-09"
  },
  "ET00526530": {
   "first_seen": "2026-12-04",
@@ -4778,7 +4828,7 @@
  },
  "ET00526534": {
   "first_seen": "2026-12-04",
-  "last_listed": null,
+  "last_listed": "2026-12-09",
   "name": "Metro Lover",
   "page_slug": "metro-lover",
   "last_checked": null,
@@ -4801,13 +4851,29 @@
   "page_slug": "ghar-no-666",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-07"
+  "upcoming": "2026-12-09"
  },
  "ET00526574": {
   "first_seen": "2026-12-09",
   "last_listed": "2026-12-09",
   "name": "Train (Telugu)",
   "page_slug": "train-telugu",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-09",
+  "group": "EG00528378",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-09"
+ },
+ "ET00526583": {
+  "first_seen": "2026-12-09",
+  "last_listed": "2026-12-09",
+  "name": "Oo Torture Prema",
+  "page_slug": "oo-torture-prema",
   "last_checked": null,
   "figure": null
  },

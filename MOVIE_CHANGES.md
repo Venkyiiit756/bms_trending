@@ -3,6 +3,16 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-09
+- added **Chandramukhi** (ET00005371), polled hourly
+- added **Baluvantha Hoove** (ET00357978), polled hourly
+- added **Mr Bhaarath** (ET00509728), polled hourly
+- added **Ganesh Dust To Stardust** (ET00521927), polled hourly
+- added **Mr Mrs Grey** (ET00525360), polled hourly
+- added **Arivu** (ET00526280), polled hourly
+- added **Oo Torture Prema** (ET00526583), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-09
 - added **Train (Telugu)** (ET00526574), polled hourly
 - added **America Aavi** (ET00526589), polled hourly
 - note: still above the 80 requests/hour budget after demotions
