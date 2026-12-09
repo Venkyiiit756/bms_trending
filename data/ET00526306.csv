@@ -668,3 +668,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-09 17:08:01+05:30,Avengers Doomsday Msinfinity Vsn 3d,1_hour,5.42K,5.42K tickets booked in last 1 hour,2026-12-09 16:13:01+05:30,change,2026-12-09 17:08:01+05:30
 2026-12-09 18:03:01+05:30,Avengers Doomsday Msinfinity Vsn 3d,1_hour,5.69K,5.69K tickets booked in last 1 hour,2026-12-09 17:08:01+05:30,change,2026-12-09 18:03:01+05:30
 2026-12-09 18:58:01+05:30,Avengers Doomsday Msinfinity Vsn 3d,1_hour,6.58K,6.58K tickets booked in last 1 hour,2026-12-09 18:03:01+05:30,change,2026-12-09 18:58:01+05:30
+2026-12-09 19:53:02+05:30,Avengers Doomsday Msinfinity Vsn 3d,1_hour,7.56K,7.56K tickets booked in last 1 hour,2026-12-09 18:58:01+05:30,change,2026-12-09 19:53:02+05:30
