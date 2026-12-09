@@ -2,6 +2,13 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-09
+- **Cosmic Samson** (ET00525197): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **One Last Love Letter** (ET00526489): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **King 100** (ET00515445): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Deluxe** (ET00526553): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-08
 - note: still above the 80 requests/hour budget after demotions
 

@@ -2494,7 +2494,8 @@
     "csv": "data/ET00525197.csv",
     "headers_csv": "data/ET00525197_headers.csv",
     "every": 21600,
-    "added": "2026-11-21"
+    "added": "2026-11-21",
+    "paused": true
   },
   {
     "key": "et00526355",
@@ -4265,7 +4266,7 @@
     "page_slug": "one-last-love-letter",
     "csv": "data/ET00526489.csv",
     "headers_csv": "data/ET00526489_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-06"
   },
   {
@@ -4277,7 +4278,7 @@
     "page_slug": "king-100",
     "csv": "data/ET00515445.csv",
     "headers_csv": "data/ET00515445_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-06"
   },
   {
@@ -4289,7 +4290,7 @@
     "page_slug": "deluxe",
     "csv": "data/ET00526553.csv",
     "headers_csv": "data/ET00526553_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-06"
   },
   {
