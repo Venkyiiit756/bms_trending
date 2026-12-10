@@ -5306,5 +5306,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-10 21:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 8–9 PM (Thu 10 Dec)\n\n1. Mayan - Beyond The Shadows: 3.65K (▼1% vs Wed)\n2. Vrushakarma: 1.65K (▼19% vs Wed)\n\n#MayanBeyondTheShadows #Vrushakarma #BoxOffice",
+  "images": [
+   "posts/2026-12-10/2100/1.png",
+   "posts/2026-12-10/2100/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (8–9 PM, Thu 10 Dec), with change against the same hour yesterday: Mayan - Beyond The Shadows 3.65K, ▼1% vs yesterday; Vrushakarma 1.65K, ▼19% vs yesterday",
+   "Table of tickets booked in the hour 8–9 PM on each of the last four days: Mayan - Beyond The… Mon —, Tue 4.83K, Wed 3.7K, Thu 3.65K; Vrushakarma Mon —, Tue 2.49K, Wed 2.03K, Thu 1.65K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
