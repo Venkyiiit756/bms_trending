@@ -2,6 +2,37 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-10
+- **Nenu Naa Lalli** (ET00514196): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Bhogi** (ET00489093): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Ghost Soldier** (ET00518333): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Kaali Kheti** (ET00519979): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Hexed** (ET00504799): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **High** (ET00524564): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Dad's Little Friend** (ET00526414): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Hey Kannamma** (ET00526418): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Paper Tiger** (ET00522380): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Danger Boys** (ET00526412): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Aloochana** (ET00526413): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Phule (Telugu)** (ET00526431): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **I Hate Marriage** (ET00526442): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Sidhu Gadi Love Story** (ET00526449): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Scream (2022)** (ET00321654): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Hokum** (ET00492368): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Focker-In-Law** (ET00504811): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Victorian Psycho** (ET00526426): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Pope's Exorcist** (ET00353346): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Thief Collector** (ET00373981): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Imaginary** (ET00387410): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Out Come the Wolves** (ET00451085): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Strangers: Chapter 3** (ET00484973): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Demoness Aka Seducer** (ET00501534): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Night Swim** (ET00372010): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Home** (ET00452913): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Primate** (ET00471500): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Ghar No. 666** (ET00526567): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-09
 - added **A Quiet Place Day One** (ET00390813), polled hourly
 - added **Obsession Preview** (ET00506644), polled hourly

@@ -111,7 +111,7 @@
   "page_slug": "chandramukhi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
@@ -686,7 +686,7 @@
   "page_slug": "baluvantha-hoove",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
@@ -856,10 +856,17 @@
  "ET00390813": {
   "first_seen": "2026-12-09",
   "last_listed": "2026-12-09",
-  "name": "A Quiet Place Day One",
+  "name": "A Quiet Place - Day One",
   "page_slug": "a-quiet-place-day-one",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00389374",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "release": "Jun 28, 2024",
+  "book": false
  },
  "ET00392657": {
   "first_seen": "2026-12-01",
@@ -1236,7 +1243,7 @@
   "page_slug": "avengers-doomsday",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00437704",
   "languages": [
    "English",
@@ -1391,7 +1398,7 @@
   "page_slug": "spirit",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00449868",
   "languages": [
    "Hindi",
@@ -1407,7 +1414,7 @@
   "page_slug": "maatrubhumi-may-war-rest-in-peace",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00450096",
   "languages": [
    "Hindi"
@@ -1456,7 +1463,7 @@
   "page_slug": "king",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00453178",
   "languages": [
    "Hindi"
@@ -1642,7 +1649,7 @@
   "page_slug": "varanasi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00468658",
   "languages": [
    "Telugu"
@@ -1672,7 +1679,7 @@
   "page_slug": "vrushakarma",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00469786",
   "languages": [
    "Telugu",
@@ -1829,7 +1836,7 @@
   "page_slug": "aakasamlo-oka-tara",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00479817",
   "languages": [
    "Telugu"
@@ -1927,7 +1934,7 @@
   "page_slug": "dune-part-three",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00489079",
   "languages": [
    "English",
@@ -1958,7 +1965,7 @@
   "page_slug": "namit-malhotras-ramayana-3dhindi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00449671",
   "languages": [
    "Hindi",
@@ -2002,7 +2009,7 @@
   "page_slug": "raaka",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00491817",
   "languages": [
    "Telugu"
@@ -2143,7 +2150,7 @@
   "page_slug": "eetha",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00499608",
   "languages": [
    "Hindi"
@@ -2514,7 +2521,7 @@
   "page_slug": "mr-bhaarath-telugu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00510332": {
   "first_seen": "2026-10-18",
@@ -2694,7 +2701,7 @@
   "page_slug": "mysaa",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00511916",
   "languages": [
    "Telugu",
@@ -3153,7 +3160,7 @@
   "page_slug": "dada",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00519986": {
   "first_seen": "2026-11-27",
@@ -3314,7 +3321,7 @@
   "page_slug": "anchege-hogada-patra",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00521157": {
   "first_seen": "2026-10-24",
@@ -3374,7 +3381,7 @@
   "page_slug": "alias-rukmini",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00518912",
   "languages": [
    "Telugu"
@@ -4435,7 +4442,7 @@
   "page_slug": "avengers-doomsday-msinfinity-vsn-3d",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526318": {
   "first_seen": "2026-11-17",
@@ -4808,7 +4815,7 @@
   "page_slug": "one-last-love-letter",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526490": {
   "first_seen": "2026-12-08",
@@ -4817,7 +4824,7 @@
   "page_slug": "the-final-piece",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526500": {
   "first_seen": "2026-12-03",
@@ -4840,7 +4847,7 @@
   "page_slug": "vadamanjuviratu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526519": {
   "first_seen": "2026-12-02",
@@ -4873,7 +4880,7 @@
   "page_slug": "vallabha",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526528": {
   "first_seen": "2026-12-04",
@@ -4882,7 +4889,7 @@
   "page_slug": "idupu-kayitham",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526530": {
   "first_seen": "2026-12-04",
@@ -4891,7 +4898,7 @@
   "page_slug": "love-lock",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526534": {
   "first_seen": "2026-12-04",
@@ -4918,7 +4925,7 @@
   "page_slug": "ghar-no-666",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526574": {
   "first_seen": "2026-12-09",
@@ -4927,7 +4934,7 @@
   "page_slug": "train-telugu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00528378",
   "languages": [
    "Telugu"
@@ -4951,7 +4958,7 @@
   "page_slug": "america-aavi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  },
  "ET00526600": {
   "first_seen": "2026-12-09",
@@ -4960,6 +4967,6 @@
   "page_slug": "sai-padananda",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-10"
  }
 }
