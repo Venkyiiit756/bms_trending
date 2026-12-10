@@ -240,10 +240,16 @@
  "ET00047164": {
   "first_seen": "2026-12-10",
   "last_listed": "2026-12-10",
-  "name": "Zack Snyders Justice League",
+  "name": "Zack Snyder`s Justice League",
   "page_slug": "zack-snyders-justice-league",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00029038",
+  "languages": [
+   "English"
+  ],
+  "release": "Mar 18, 2021",
+  "book": false
  },
  "ET00053343": {
   "first_seen": "2026-12-01",
@@ -306,7 +312,7 @@
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Dora And The Lost City Of Gold",
   "page_slug": "dora-and-the-lost-city-of-gold",
   "last_checked": null,
@@ -371,7 +377,16 @@
   "name": "The Heist Of The Century",
   "page_slug": "the-heist-of-the-century",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00300008",
+  "languages": [
+   "Hindi",
+   "Tamil",
+   "Telugu",
+   "Spanish"
+  ],
+  "release": "Oct 08, 2020",
+  "book": false
  },
  "ET00302176": {
   "first_seen": "2026-12-03",
@@ -421,15 +436,33 @@
   "name": "The Tunnel",
   "page_slug": "the-tunnel",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00303762",
+  "languages": [
+   "Norwegian",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Sep 21, 2020",
+  "book": false
  },
  "ET00305263": {
   "first_seen": "2026-12-10",
   "last_listed": "2026-12-10",
-  "name": "Godzilla Vs Kong (Hindi)",
+  "name": "Godzilla vs. Kong",
   "page_slug": "godzilla-vs-kong-hindi",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00098089",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Mar 24, 2021",
+  "book": false
  },
  "ET00306876": {
   "first_seen": "2026-11-27",
@@ -479,7 +512,16 @@
   "name": "Mortal Kombat",
   "page_slug": "mortal-kombat",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00308366",
+  "languages": [
+   "English",
+   "Tamil",
+   "Hindi",
+   "Telugu"
+  ],
+  "release": "Jul 30, 2021",
+  "book": false
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
@@ -497,7 +539,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -617,7 +659,16 @@
   "name": "Vivarium",
   "page_slug": "vivarium",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00312380",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Dec 31, 2022",
+  "book": false
  },
  "ET00312642": {
   "first_seen": "2026-12-10",
@@ -625,15 +676,27 @@
   "name": "Honest Thief",
   "page_slug": "honest-thief",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00312539",
+  "languages": [
+   "English"
+  ],
+  "release": "Jul 16, 2020",
+  "book": false
  },
  "ET00313028": {
   "first_seen": "2026-12-10",
   "last_listed": "2026-12-10",
-  "name": "Oye Mamu",
+  "name": "Oye Mamu!",
   "page_slug": "oye-mamu",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00312923",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Aug 06, 2021",
+  "book": false
  },
  "ET00313057": {
   "first_seen": "2026-12-10",
@@ -641,7 +704,13 @@
   "name": "Way Down",
   "page_slug": "way-down",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00312954",
+  "languages": [
+   "English"
+  ],
+  "release": "Mar 26, 2021",
+  "book": false
  },
  "ET00314240": {
   "first_seen": "2026-11-27",
@@ -2509,7 +2578,7 @@
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,

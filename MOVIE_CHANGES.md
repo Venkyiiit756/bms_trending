@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-10
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-10
 - added **Zack Snyders Justice League** (ET00047164), polled hourly
 - added **The Heist Of The Century** (ET00300013), polled hourly
 - added **The Tunnel** (ET00303783), polled hourly
