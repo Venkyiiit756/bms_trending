@@ -5332,5 +5332,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-10 23:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 10–11 PM (Thu 10 Dec)\n\n1. Mayan - Beyond The Shadows: 2.27K (▲5% vs Wed)\n2. Makkal Kaavalan: 1.08K (▲5% vs Wed)\n3. Vrushakarma: 1.05K (▼24% vs Wed)\n\n#MayanBeyondTheShadows #MakkalKaavalan #BoxOffice",
+  "images": [
+   "posts/2026-12-10/2300/1.png",
+   "posts/2026-12-10/2300/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (10–11 PM, Thu 10 Dec), with change against the same hour yesterday: Mayan - Beyond The Shadows 2.27K, ▲5% vs yesterday; Makkal Kaavalan 1.08K, ▲5% vs yesterday; Vrushakarma 1.05K, ▼24% vs yesterday",
+   "Line chart of tickets booked in the last hour for Mayan - Beyond The Shadows through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
