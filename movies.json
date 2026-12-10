@@ -2111,7 +2111,7 @@
     "page_slug": "om-operation-mole-telugu",
     "csv": "data/ET00504904.csv",
     "headers_csv": "data/ET00504904_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-17"
   },
   {
@@ -3990,7 +3990,7 @@
     "page_slug": "hello-kadhal",
     "csv": "data/ET00522212.csv",
     "headers_csv": "data/ET00522212_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {
@@ -4490,7 +4490,7 @@
   },
   {
     "key": "et00506644",
-    "name": "Obsession Preview",
+    "name": "Obsession (Preview)",
     "eventcode": "ET00506644",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4523,5 +4523,41 @@
     "headers_csv": "data/ET00526600_headers.csv",
     "every": 3600,
     "added": "2026-12-09"
+  },
+  {
+    "key": "et00521409",
+    "name": "Game Over",
+    "eventcode": "ET00521409",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "game-over",
+    "csv": "data/ET00521409.csv",
+    "headers_csv": "data/ET00521409_headers.csv",
+    "every": 3600,
+    "added": "2026-12-10"
+  },
+  {
+    "key": "et00524872",
+    "name": "Devi Vigyanam",
+    "eventcode": "ET00524872",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "devi-vigyanam",
+    "csv": "data/ET00524872.csv",
+    "headers_csv": "data/ET00524872_headers.csv",
+    "every": 3600,
+    "added": "2026-12-10"
+  },
+  {
+    "key": "et00526492",
+    "name": "Pyaade",
+    "eventcode": "ET00526492",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "pyaade",
+    "csv": "data/ET00526492.csv",
+    "headers_csv": "data/ET00526492_headers.csv",
+    "every": 3600,
+    "added": "2026-12-10"
   }
 ]

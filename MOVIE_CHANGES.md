@@ -3,6 +3,14 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-10
+- added **Game Over** (ET00521409), polled hourly
+- added **Devi Vigyanam** (ET00524872), polled hourly
+- added **Pyaade** (ET00526492), polled hourly
+- **O.M Operation Mole** (ET00504904): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Hello Kadhal** (ET00522212): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-10
 - **Nenu Naa Lalli** (ET00514196): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Bhogi** (ET00489093): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Ghost Soldier** (ET00518333): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
