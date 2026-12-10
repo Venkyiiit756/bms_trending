@@ -89,7 +89,7 @@
  },
  "ET00005079": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "The Expendables",
   "page_slug": "the-expendables",
   "last_checked": null,
@@ -143,7 +143,7 @@
  },
  "ET00009835": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Men In Black 3",
   "page_slug": "men-in-black-3",
   "last_checked": null,
@@ -157,7 +157,7 @@
  },
  "ET00013821": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Snitch",
   "page_slug": "snitch",
   "last_checked": null,
@@ -234,6 +234,14 @@
   "last_listed": "2026-12-09",
   "name": "San75 Pachattar",
   "page_slug": "san75-pachattar",
+  "last_checked": null,
+  "figure": null
+ },
+ "ET00047164": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "Zack Snyders Justice League",
+  "page_slug": "zack-snyders-justice-league",
   "last_checked": null,
   "figure": null
  },
@@ -348,7 +356,7 @@
   "page_slug": "dune",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-07",
+  "upcoming": "2026-12-10",
   "group": "EG00098114",
   "languages": [
    "English",
@@ -356,6 +364,14 @@
   ],
   "release": "Oct 22, 2021",
   "book": true
+ },
+ "ET00300013": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "The Heist Of The Century",
+  "page_slug": "the-heist-of-the-century",
+  "last_checked": null,
+  "figure": null
  },
  "ET00302176": {
   "first_seen": "2026-12-03",
@@ -373,7 +389,7 @@
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -399,6 +415,22 @@
   "release": "Feb 22, 2021",
   "book": false
  },
+ "ET00303783": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "The Tunnel",
+  "page_slug": "the-tunnel",
+  "last_checked": null,
+  "figure": null
+ },
+ "ET00305263": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "Godzilla Vs Kong (Hindi)",
+  "page_slug": "godzilla-vs-kong-hindi",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00306876": {
   "first_seen": "2026-11-27",
   "last_listed": "2026-12-10",
@@ -415,7 +447,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -440,6 +472,14 @@
   ],
   "release": "Dec 26, 1978",
   "book": false
+ },
+ "ET00308446": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "Mortal Kombat",
+  "page_slug": "mortal-kombat",
+  "last_checked": null,
+  "figure": null
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
@@ -483,6 +523,15 @@
   "release": "Oct 11, 1996",
   "book": false
  },
+ "ET00311251": {
+  "first_seen": "2026-12-10",
+  "last_listed": null,
+  "name": "Dragon",
+  "page_slug": "dragon",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-10"
+ },
  "ET00311320": {
   "first_seen": "2026-11-29",
   "last_listed": "2026-12-10",
@@ -500,7 +549,7 @@
  },
  "ET00311712": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Uncharted",
   "page_slug": "uncharted",
   "last_checked": null,
@@ -547,7 +596,7 @@
  },
  "ET00312484": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "The Balkan Line",
   "page_slug": "the-balkan-line",
   "last_checked": null,
@@ -561,6 +610,38 @@
   ],
   "release": "Mar 21, 2019",
   "book": false
+ },
+ "ET00312485": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "Vivarium",
+  "page_slug": "vivarium",
+  "last_checked": null,
+  "figure": null
+ },
+ "ET00312642": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "Honest Thief",
+  "page_slug": "honest-thief",
+  "last_checked": null,
+  "figure": null
+ },
+ "ET00313028": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "Oye Mamu",
+  "page_slug": "oye-mamu",
+  "last_checked": null,
+  "figure": null
+ },
+ "ET00313057": {
+  "first_seen": "2026-12-10",
+  "last_listed": "2026-12-10",
+  "name": "Way Down",
+  "page_slug": "way-down",
+  "last_checked": null,
+  "figure": null
  },
  "ET00314240": {
   "first_seen": "2026-11-27",
@@ -636,7 +717,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-10",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -1074,7 +1155,7 @@
  },
  "ET00419574": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "1992",
   "page_slug": "1992",
   "last_checked": null,
@@ -1306,7 +1387,7 @@
  },
  "ET00449281": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Whiteout",
   "page_slug": "whiteout",
   "last_checked": null,
@@ -1587,7 +1668,7 @@
   "page_slug": "fauzi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09",
+  "upcoming": "2026-12-10",
   "group": "EG00465477",
   "languages": [
    "Telugu"
@@ -1929,7 +2010,7 @@
  },
  "ET00491771": {
   "first_seen": "2026-10-25",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "Dune: Part Three",
   "page_slug": "dune-part-three",
   "last_checked": null,
@@ -2034,7 +2115,7 @@
  },
  "ET00496180": {
   "first_seen": "2026-11-17",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "The Hunger Games: Sunrise on the Reaping",
   "page_slug": "the-hunger-games-sunrise-on-the-reaping",
   "last_checked": null,
@@ -2371,7 +2452,7 @@
  },
  "ET00506990": {
   "first_seen": "2026-10-29",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "ENE Repeat",
   "page_slug": "ene-repeat",
   "last_checked": null,
@@ -2727,7 +2808,7 @@
   "page_slug": "king-100",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-07",
+  "upcoming": "2026-12-10",
   "group": "EG00512274",
   "languages": [
    "Telugu"
@@ -3360,7 +3441,13 @@
   "name": "Game Over",
   "page_slug": "game-over",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00518702",
+  "languages": [
+   "Odia"
+  ],
+  "release": "Oct 18, 2026",
+  "book": true
  },
  "ET00521457": {
   "first_seen": "2026-10-25",
@@ -3987,7 +4074,14 @@
   "name": "Devi Vigyanam",
   "page_slug": "devi-vigyanam",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00522495",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-10"
  },
  "ET00524873": {
   "first_seen": "2026-11-05",
@@ -4712,7 +4806,7 @@
  },
  "ET00526434": {
   "first_seen": "2026-12-04",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-10",
   "name": "The Breaking News",
   "page_slug": "the-breaking-news",
   "last_checked": null,
@@ -4793,7 +4887,14 @@
   "page_slug": "paradox-harikatha",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-09"
+  "upcoming": "2026-12-09",
+  "group": "EG00526530",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-10"
  },
  "ET00526481": {
   "first_seen": "2026-12-02",
@@ -4861,7 +4962,14 @@
   "name": "Pyaade",
   "page_slug": "pyaade",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00526933",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-10"
  },
  "ET00526500": {
   "first_seen": "2026-12-03",
@@ -5000,7 +5108,14 @@
   "name": "Oo Torture Prema",
   "page_slug": "oo-torture-prema",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00528410",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true,
+  "book_opened": "2026-12-10"
  },
  "ET00526589": {
   "first_seen": "2026-12-09",

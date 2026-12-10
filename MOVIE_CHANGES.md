@@ -3,6 +3,19 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-10
+- added **Zack Snyders Justice League** (ET00047164), polled hourly
+- added **The Heist Of The Century** (ET00300013), polled hourly
+- added **The Tunnel** (ET00303783), polled hourly
+- added **Godzilla Vs Kong (Hindi)** (ET00305263), polled hourly
+- added **Mortal Kombat** (ET00308446), polled hourly
+- added **Dragon** (ET00311251), polled hourly
+- added **Vivarium** (ET00312485), polled hourly
+- added **Honest Thief** (ET00312642), polled hourly
+- added **Oye Mamu** (ET00313028), polled hourly
+- added **Way Down** (ET00313057), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-10
 - added **Game Over** (ET00521409), polled hourly
 - added **Devi Vigyanam** (ET00524872), polled hourly
 - added **Pyaade** (ET00526492), polled hourly
