@@ -5292,5 +5292,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-10 20:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 7–8 PM (Thu 10 Dec)\n\n1. Avengers Doomsday Msinfinity Vsn 3d: 7.71K (▲2% vs Wed)\n2. Mayan - Beyond The Shadows: 3.8K (▼7% vs Wed)\n3. Vrushakarma: 1.7K (▼12% vs Wed)\n\n#AvengersDoomsdayMsinfinityVsn3d #MayanBeyondTheShadows #BoxOffice",
+  "images": [
+   "posts/2026-12-10/2000/1.png",
+   "posts/2026-12-10/2000/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (7–8 PM, Thu 10 Dec), with change against the same hour yesterday: Avengers Doomsday Msinfinity Vsn 3d 7.71K, ▲2% vs yesterday; Mayan - Beyond The Shadows 3.8K, ▼7% vs yesterday; Vrushakarma 1.7K, ▼12% vs yesterday",
+   "Line chart of tickets booked in the last hour for Avengers Doomsday Msinfinity Vsn 3d through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
