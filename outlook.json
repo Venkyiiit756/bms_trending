@@ -1,10 +1,16 @@
 {
- "generated_at": "2026-12-10T16:12+05:30",
- "as_of": "Thu 10 Dec 4:00 PM",
+ "generated_at": "2026-12-10T20:18+05:30",
+ "as_of": "Thu 10 Dec 8:00 PM",
  "mode": "template",
  "model": null,
- "headline": "No hourly forecast is available right now.",
- "bullets": [],
- "watch": [],
+ "headline": "Avengers Doomsday…: busiest hour still ahead is 9–10 PM, about 9.5K expected (range 7.7K to 11.2K).",
+ "bullets": [
+  "Avengers Doomsday…: 8.8K expected in 8–9 PM, about 94.5K for the whole day (range 89.8K to 103K).",
+  "Ramayana: 1.9K expected in 8–9 PM."
+ ],
+ "watch": [
+  "Tomorrow is Friday: new releases open, usually a stronger day.",
+  "Review and word-of-mouth information is only collected for films switched on, not this one."
+ ],
  "usage": null
 }
