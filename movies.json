@@ -2064,7 +2064,8 @@
     "csv": "data/ET00526300.csv",
     "headers_csv": "data/ET00526300_headers.csv",
     "every": 21600,
-    "added": "2026-11-16"
+    "added": "2026-11-16",
+    "paused": true
   },
   {
     "key": "et00526306",
@@ -4269,7 +4270,7 @@
     "page_slug": "idupu-kayitham",
     "csv": "data/ET00526528.csv",
     "headers_csv": "data/ET00526528_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-04"
   },
   {
@@ -4341,7 +4342,7 @@
     "page_slug": "the-final-piece",
     "csv": "data/ET00526490.csv",
     "headers_csv": "data/ET00526490_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-08"
   },
   {
@@ -4353,7 +4354,7 @@
     "page_slug": "love-war",
     "csv": "data/ET00384768.csv",
     "headers_csv": "data/ET00384768_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-08"
   },
   {
@@ -4365,7 +4366,7 @@
     "page_slug": "club-kid",
     "csv": "data/ET00526461.csv",
     "headers_csv": "data/ET00526461_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-08"
   },
   {
@@ -4510,7 +4511,9 @@
     "csv": "data/ET00509730.csv",
     "headers_csv": "data/ET00509730_headers.csv",
     "every": 3600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "dup": true,
+    "paused": true
   },
   {
     "key": "et00526600",
@@ -4679,5 +4682,89 @@
     "headers_csv": "data/ET00313057_headers.csv",
     "every": 3600,
     "added": "2026-12-10"
+  },
+  {
+    "key": "et00499216",
+    "name": "Madanika",
+    "eventcode": "ET00499216",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "madanika",
+    "csv": "data/ET00499216.csv",
+    "headers_csv": "data/ET00499216_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00524809",
+    "name": "Navu Tumba Olleyavaru",
+    "eventcode": "ET00524809",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "navu-tumba-olleyavaru",
+    "csv": "data/ET00524809.csv",
+    "headers_csv": "data/ET00524809_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00526297",
+    "name": "606",
+    "eventcode": "ET00526297",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "606",
+    "csv": "data/ET00526297.csv",
+    "headers_csv": "data/ET00526297_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00526502",
+    "name": "Ruby",
+    "eventcode": "ET00526502",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "ruby",
+    "csv": "data/ET00526502.csv",
+    "headers_csv": "data/ET00526502_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00526503",
+    "name": "Yadhbhavam Thadhbhavati",
+    "eventcode": "ET00526503",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "yadhbhavam-thadhbhavati",
+    "csv": "data/ET00526503.csv",
+    "headers_csv": "data/ET00526503_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00526613",
+    "name": "The Mysterious Girl",
+    "eventcode": "ET00526613",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-mysterious-girl",
+    "csv": "data/ET00526613.csv",
+    "headers_csv": "data/ET00526613_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00526615",
+    "name": "Tarangaantaranga",
+    "eventcode": "ET00526615",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "tarangaantaranga",
+    "csv": "data/ET00526615.csv",
+    "headers_csv": "data/ET00526615_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
   }
 ]

@@ -2,6 +2,22 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-11
+- added **Madanika** (ET00499216), polled hourly
+- added **Navu Tumba Olleyavaru** (ET00524809), polled hourly
+- added **606** (ET00526297), polled hourly
+- added **Ruby** (ET00526502), polled hourly
+- added **Yadhbhavam Thadhbhavati** (ET00526503), polled hourly
+- added **The Mysterious Girl** (ET00526613), polled hourly
+- added **Tarangaantaranga** (ET00526615), polled hourly
+- stopped tracking **Mr Bhaarath (Telugu)** (ET00509730): same counters as **Mr Bhaarath**
+- **Badmash Pottey Returns** (ET00526300): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Idupu Kayitham** (ET00526528): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **The Final Piece** (ET00526490): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Love & War** (ET00384768): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Club Kid** (ET00526461): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-10
 - note: still above the 80 requests/hour budget after demotions
 
