@@ -3,6 +3,12 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-11
+- added **Sonic The Hedgehog** (ET00049705), polled hourly
+- added **Ravenn** (ET00440473), polled hourly
+- added **Kaaka** (ET00514022), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-11
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-11

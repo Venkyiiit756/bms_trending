@@ -4766,5 +4766,41 @@
     "headers_csv": "data/ET00526615_headers.csv",
     "every": 3600,
     "added": "2026-12-11"
+  },
+  {
+    "key": "et00049705",
+    "name": "Sonic The Hedgehog",
+    "eventcode": "ET00049705",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "sonic-the-hedgehog",
+    "csv": "data/ET00049705.csv",
+    "headers_csv": "data/ET00049705_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00440473",
+    "name": "Ravenn",
+    "eventcode": "ET00440473",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "ravenn",
+    "csv": "data/ET00440473.csv",
+    "headers_csv": "data/ET00440473_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
+  },
+  {
+    "key": "et00514022",
+    "name": "Kaaka",
+    "eventcode": "ET00514022",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kaaka",
+    "csv": "data/ET00514022.csv",
+    "headers_csv": "data/ET00514022_headers.csv",
+    "every": 3600,
+    "added": "2026-12-11"
   }
 ]

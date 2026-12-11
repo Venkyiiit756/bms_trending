@@ -75,7 +75,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-10",
+  "last_listed": "2026-12-11",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -122,7 +122,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-11",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -257,6 +257,15 @@
   ],
   "release": "Mar 18, 2021",
   "book": false
+ },
+ "ET00049705": {
+  "first_seen": "2026-12-11",
+  "last_listed": null,
+  "name": "Sonic The Hedgehog",
+  "page_slug": "sonic-the-hedgehog",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-11"
  },
  "ET00053343": {
   "first_seen": "2026-12-01",
@@ -411,7 +420,7 @@
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-10",
+  "last_listed": "2026-12-11",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -532,7 +541,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-11",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -983,7 +992,7 @@
   "page_slug": "love-war",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-08",
+  "upcoming": "2026-12-11",
   "group": "EG00383387",
   "languages": [
    "Hindi"
@@ -1442,6 +1451,15 @@
   ],
   "release": "Apr 04, 2025",
   "book": false
+ },
+ "ET00440473": {
+  "first_seen": "2026-12-11",
+  "last_listed": null,
+  "name": "Ravenn",
+  "page_slug": "ravenn",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-11"
  },
  "ET00447840": {
   "name": "Spider-Man: Brand New Day",
@@ -2810,6 +2828,15 @@
   "release": "Dec 31, 2026",
   "book": false
  },
+ "ET00514022": {
+  "first_seen": "2026-12-11",
+  "last_listed": null,
+  "name": "Kaaka",
+  "page_slug": "kaaka",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-11"
+ },
  "ET00514068": {
   "first_seen": "2026-10-28",
   "last_listed": "2026-11-25",
@@ -2880,7 +2907,7 @@
   "page_slug": "hyderabad-comic-con",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-18"
+  "upcoming": "2026-12-11"
  },
  "ET00515083": {
   "first_seen": "2026-11-02",
