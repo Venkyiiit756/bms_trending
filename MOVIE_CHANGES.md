@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-11
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-11
 - added **Madanika** (ET00499216), polled hourly
 - added **Navu Tumba Olleyavaru** (ET00524809), polled hourly
 - added **606** (ET00526297), polled hourly
