@@ -5200,5 +5200,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-11 15:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 2–3 PM (Fri 11 Dec)\n\n1. Mr Bhaarath: 1.1K\n2. Makkal Kaavalan: 1.01K\n\n#MrBhaarath #MakkalKaavalan #BoxOffice",
+  "images": [
+   "posts/2026-12-11/1500/1.png",
+   "posts/2026-12-11/1500/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (2–3 PM, Fri 11 Dec), with change against the same hour yesterday: Mr Bhaarath 1.1K; Makkal Kaavalan 1.01K",
+   "Table of tickets booked in the hour 2–3 PM on each of the last four days: Mr Bhaarath Tue —, Wed —, Thu —, Fri 1.1K; Makkal Kaavalan Tue —, Wed —, Thu —, Fri 1.01K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
