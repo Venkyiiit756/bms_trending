@@ -207,7 +207,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-10",
+  "last_listed": "2026-12-11",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -265,7 +265,13 @@
   "page_slug": "sonic-the-hedgehog",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-11"
+  "upcoming": "2026-12-11",
+  "group": "EG00031247",
+  "languages": [
+   "English"
+  ],
+  "release": "Feb 14, 2020",
+  "book": false
  },
  "ET00053343": {
   "first_seen": "2026-12-01",
@@ -283,7 +289,7 @@
  },
  "ET00078437": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-10",
+  "last_listed": "2026-12-11",
   "name": "Spider-Man: Far From Home",
   "page_slug": "spider-man-far-from-home",
   "last_checked": null,
@@ -664,7 +670,7 @@
  },
  "ET00312484": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-10",
+  "last_listed": "2026-12-11",
   "name": "The Balkan Line",
   "page_slug": "the-balkan-line",
   "last_checked": null,
@@ -1479,7 +1485,7 @@
   ],
   "release": "Jul 30, 2026",
   "book": true,
-  "upcoming": "2026-12-05"
+  "upcoming": "2026-12-11"
  },
  "ET00448295": {
   "first_seen": "2026-11-27",
