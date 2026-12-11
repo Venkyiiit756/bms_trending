@@ -246,3 +246,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-11 13:17:37+05:30,Alias Rukmini,24_hours,8.23K,8.23K tickets booked in last 24 hours,2026-12-11 12:22:37+05:30,change,2026-12-11 13:17:37+05:30
 2026-12-11 14:12:37+05:30,Alias Rukmini,24_hours,7.97K,7.97K tickets booked in last 24 hours,2026-12-11 13:17:37+05:30,change,2026-12-11 14:12:37+05:30
 2026-12-11 15:07:37+05:30,Alias Rukmini,24_hours,7.87K,7.87K tickets booked in last 24 hours,2026-12-11 14:12:37+05:30,change,2026-12-11 15:07:37+05:30
+2026-12-11 16:02:37+05:30,,error,429,HTTP 429 (failure 1),,error,
