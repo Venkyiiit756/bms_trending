@@ -2,6 +2,21 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-12
+- added **Avengers Doomsday 3d** (ET00526289), polled hourly
+- added **Mr & Mrs Rajahuli** (ET00526587), polled hourly
+- **Hello Kadhal** (ET00522212): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Train (Telugu)** (ET00526574): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **America Aavi** (ET00526589): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Chandramukhi** (ET00005371): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Baluvantha Hoove** (ET00357978): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Ganesh: Dust to Stardust** (ET00521927): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Oo Torture Prema** (ET00526583): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **A Quiet Place - Day One** (ET00390813): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Obsession (Preview)** (ET00506644): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Sai Padananda** (ET00526600): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-11
 - note: still above the 80 requests/hour budget after demotions
 

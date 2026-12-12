@@ -3992,7 +3992,8 @@
     "csv": "data/ET00522212.csv",
     "headers_csv": "data/ET00522212_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00004278",
@@ -4378,7 +4379,7 @@
     "page_slug": "train-telugu",
     "csv": "data/ET00526574.csv",
     "headers_csv": "data/ET00526574_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4390,7 +4391,7 @@
     "page_slug": "america-aavi",
     "csv": "data/ET00526589.csv",
     "headers_csv": "data/ET00526589_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4402,7 +4403,7 @@
     "page_slug": "chandramukhi",
     "csv": "data/ET00005371.csv",
     "headers_csv": "data/ET00005371_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4414,7 +4415,7 @@
     "page_slug": "baluvantha-hoove",
     "csv": "data/ET00357978.csv",
     "headers_csv": "data/ET00357978_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4438,7 +4439,7 @@
     "page_slug": "ganesh-dust-to-stardust",
     "csv": "data/ET00521927.csv",
     "headers_csv": "data/ET00521927_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4474,7 +4475,7 @@
     "page_slug": "oo-torture-prema",
     "csv": "data/ET00526583.csv",
     "headers_csv": "data/ET00526583_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4486,7 +4487,7 @@
     "page_slug": "a-quiet-place-day-one",
     "csv": "data/ET00390813.csv",
     "headers_csv": "data/ET00390813_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4498,7 +4499,7 @@
     "page_slug": "obsession-preview",
     "csv": "data/ET00506644.csv",
     "headers_csv": "data/ET00506644_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4524,7 +4525,7 @@
     "page_slug": "sai-padananda",
     "csv": "data/ET00526600.csv",
     "headers_csv": "data/ET00526600_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4802,5 +4803,29 @@
     "headers_csv": "data/ET00514022_headers.csv",
     "every": 3600,
     "added": "2026-12-11"
+  },
+  {
+    "key": "et00526289",
+    "name": "Avengers Doomsday 3d",
+    "eventcode": "ET00526289",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "avengers-doomsday-3d",
+    "csv": "data/ET00526289.csv",
+    "headers_csv": "data/ET00526289_headers.csv",
+    "every": 3600,
+    "added": "2026-12-12"
+  },
+  {
+    "key": "et00526587",
+    "name": "Mr & Mrs Rajahuli",
+    "eventcode": "ET00526587",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mr-mrs-rajahuli",
+    "csv": "data/ET00526587.csv",
+    "headers_csv": "data/ET00526587_headers.csv",
+    "every": 3600,
+    "added": "2026-12-12"
   }
 ]
