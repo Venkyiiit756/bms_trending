@@ -5172,5 +5172,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-12 12:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 11 AM–12 PM (Sat 12 Dec)\n\n1. Eetha: 17.63K\n2. Avengers Doomsday 3d: 8.22K\n3. Ramayana: 5.5K\n4. Mayan - Beyond The Shadows: 4.12K\n\n#Eetha #AvengersDoomsday3d #BoxOffice",
+  "images": [
+   "posts/2026-12-12/1200/1.png",
+   "posts/2026-12-12/1200/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (11 AM–12 PM, Sat 12 Dec), with change against the same hour yesterday: Eetha 17.63K; Avengers Doomsday 3d 8.22K; Ramayana 5.5K; Mayan - Beyond The Shadows 4.12K",
+   "Table of tickets booked in the hour 11 AM–12 PM on each of the last four days: Eetha Wed —, Thu 6.3K, Fri —, Sat 17.63K; Avengers Doomsday 3d Wed —, Thu —, Fri —, Sat 8.22K; Ramayana Wed —, Thu 2.07K, Fri —, Sat 5.5K; Mayan - Beyond The… Wed —, Thu 2.09K, Fri —, Sat 4.12K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
