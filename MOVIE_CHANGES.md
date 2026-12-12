@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-12
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-12
 - **Gunmaaster G9** (ET00452908): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - note: still above the 80 requests/hour budget after demotions
 
