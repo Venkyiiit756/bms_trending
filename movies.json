@@ -2571,7 +2571,7 @@
     "page_slug": "gunmaaster-g9",
     "csv": "data/ET00452908.csv",
     "headers_csv": "data/ET00452908_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-24"
   },
   {

@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-12
+- **Gunmaaster G9** (ET00452908): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-12
 - added **Avengers Doomsday 3d** (ET00526289), polled hourly
 - added **Mr & Mrs Rajahuli** (ET00526587), polled hourly
 - **Hello Kadhal** (ET00522212): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
