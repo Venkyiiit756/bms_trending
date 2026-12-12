@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-12T03:52+05:30",
- "as_of": "Sat 12 Dec 3:00 AM",
+ "generated_at": "2026-12-12T11:12+05:30",
+ "as_of": "Sat 12 Dec 11:00 AM",
  "mode": "template",
  "model": null,
- "headline": "No hourly forecast is available right now.",
- "bullets": [],
- "watch": [],
+ "headline": "Ramayana: busiest hour still ahead is 8–9 PM, about 6.5K expected (range 3.3K to 9.8K).",
+ "bullets": [
+  "Ramayana: 5.2K expected in 11 AM–12 PM, about 89.6K for the whole day (range 74.5K to 107K)."
+ ],
+ "watch": [
+  "Tomorrow is Sunday: weekend.",
+  "Review and word-of-mouth information is only collected for films switched on, not this one."
+ ],
  "usage": null
 }
