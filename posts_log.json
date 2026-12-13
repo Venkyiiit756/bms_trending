@@ -5250,5 +5250,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-13 23:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 10–11 PM (Sun 13 Dec)\n\n1. Eetha: 5.43K\n2. Idupu Kayitham: 2.01K\n3. Ramayana: 1.08K\n\n#Eetha #IdupuKayitham #BoxOffice",
+  "images": [
+   "posts/2026-12-13/2300/1.png",
+   "posts/2026-12-13/2300/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (10–11 PM, Sun 13 Dec), with change against the same hour yesterday: Eetha 5.43K; Idupu Kayitham 2.01K; Ramayana 1.08K",
+   "Line chart of tickets booked in the last hour for Eetha through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
