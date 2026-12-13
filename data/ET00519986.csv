@@ -286,3 +286,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-13 11:41:51+05:30,Makkal Kaavalan,1_hour,1.5K,1.5K tickets booked in last 1 hour,2026-12-13 10:42:41+05:30,change,2026-12-13 11:41:51+05:30
 2026-12-13 12:39:50+05:30,Makkal Kaavalan,1_hour,1.72K,1.72K tickets booked in last 1 hour,2026-12-13 11:41:51+05:30,change,2026-12-13 12:39:50+05:30
 2026-12-13 13:40:51+05:30,Makkal Kaavalan,1_hour,1.67K,1.67K tickets booked in last 1 hour,2026-12-13 12:39:50+05:30,change,2026-12-13 13:40:51+05:30
+2026-12-13 14:38:16+05:30,Makkal Kaavalan,1_hour,1.81K,1.81K tickets booked in last 1 hour,2026-12-13 13:40:51+05:30,change,2026-12-13 14:38:16+05:30
