@@ -2,6 +2,26 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-13
+- added **Thimmakkana Makkalu** (ET00526486), polled hourly
+- **Badmash Pottey Returns** (ET00526300): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Many Many Happy Returns** (ET00525283): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mr & Mrs Grey** (ET00525360): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Game Over** (ET00521409): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Devi Vigyanam** (ET00524872): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Pyaade** (ET00526492): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Zack Snyder`s Justice League** (ET00047164): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Heist Of The Century** (ET00300013): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Tunnel** (ET00303783): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Godzilla vs. Kong** (ET00305263): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Mortal Kombat** (ET00308446): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Dragon** (ET00311251): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Vivarium** (ET00312485): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Honest Thief** (ET00312642): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Oye Mamu!** (ET00313028): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Way Down** (ET00313057): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-12
 - note: still above the 80 requests/hour budget after demotions
 

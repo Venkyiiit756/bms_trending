@@ -2064,8 +2064,7 @@
     "csv": "data/ET00526300.csv",
     "headers_csv": "data/ET00526300_headers.csv",
     "every": 21600,
-    "added": "2026-11-16",
-    "paused": true
+    "added": "2026-11-16"
   },
   {
     "key": "et00526306",
@@ -3806,7 +3805,8 @@
     "csv": "data/ET00525283.csv",
     "headers_csv": "data/ET00525283_headers.csv",
     "every": 21600,
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "paused": true
   },
   {
     "key": "et00526519",
@@ -4451,7 +4451,7 @@
     "page_slug": "mr-mrs-grey",
     "csv": "data/ET00525360.csv",
     "headers_csv": "data/ET00525360_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4537,7 +4537,7 @@
     "page_slug": "game-over",
     "csv": "data/ET00521409.csv",
     "headers_csv": "data/ET00521409_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4549,7 +4549,7 @@
     "page_slug": "devi-vigyanam",
     "csv": "data/ET00524872.csv",
     "headers_csv": "data/ET00524872_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4561,7 +4561,7 @@
     "page_slug": "pyaade",
     "csv": "data/ET00526492.csv",
     "headers_csv": "data/ET00526492_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4573,7 +4573,7 @@
     "page_slug": "zack-snyders-justice-league",
     "csv": "data/ET00047164.csv",
     "headers_csv": "data/ET00047164_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4585,7 +4585,7 @@
     "page_slug": "the-heist-of-the-century",
     "csv": "data/ET00300013.csv",
     "headers_csv": "data/ET00300013_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4597,7 +4597,7 @@
     "page_slug": "the-tunnel",
     "csv": "data/ET00303783.csv",
     "headers_csv": "data/ET00303783_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4609,7 +4609,7 @@
     "page_slug": "godzilla-vs-kong-hindi",
     "csv": "data/ET00305263.csv",
     "headers_csv": "data/ET00305263_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4621,7 +4621,7 @@
     "page_slug": "mortal-kombat",
     "csv": "data/ET00308446.csv",
     "headers_csv": "data/ET00308446_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4633,7 +4633,7 @@
     "page_slug": "dragon",
     "csv": "data/ET00311251.csv",
     "headers_csv": "data/ET00311251_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4645,7 +4645,7 @@
     "page_slug": "vivarium",
     "csv": "data/ET00312485.csv",
     "headers_csv": "data/ET00312485_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4657,7 +4657,7 @@
     "page_slug": "honest-thief",
     "csv": "data/ET00312642.csv",
     "headers_csv": "data/ET00312642_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4669,7 +4669,7 @@
     "page_slug": "oye-mamu",
     "csv": "data/ET00313028.csv",
     "headers_csv": "data/ET00313028_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4681,7 +4681,7 @@
     "page_slug": "way-down",
     "csv": "data/ET00313057.csv",
     "headers_csv": "data/ET00313057_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-10"
   },
   {
@@ -4827,5 +4827,17 @@
     "headers_csv": "data/ET00526587_headers.csv",
     "every": 3600,
     "added": "2026-12-12"
+  },
+  {
+    "key": "et00526486",
+    "name": "Thimmakkana Makkalu",
+    "eventcode": "ET00526486",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "thimmakkana-makkalu",
+    "csv": "data/ET00526486.csv",
+    "headers_csv": "data/ET00526486_headers.csv",
+    "every": 3600,
+    "added": "2026-12-13"
   }
 ]
