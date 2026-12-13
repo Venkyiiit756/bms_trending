@@ -4814,7 +4814,9 @@
     "csv": "data/ET00526289.csv",
     "headers_csv": "data/ET00526289_headers.csv",
     "every": 3600,
-    "added": "2026-12-12"
+    "added": "2026-12-12",
+    "dup": true,
+    "paused": true
   },
   {
     "key": "et00526587",

@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-13
+- stopped tracking **Avengers Doomsday 3d** (ET00526289): same counters as **Avengers Doomsday Msinfinity Vsn 3d**
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-13
 - added **Thimmakkana Makkalu** (ET00526486), polled hourly
 - **Badmash Pottey Returns** (ET00526300): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Many Many Happy Returns** (ET00525283): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
