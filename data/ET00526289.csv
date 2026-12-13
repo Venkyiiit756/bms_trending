@@ -27,3 +27,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-13 08:40:29+05:30,Avengers Doomsday 3d,1_hour,2.37K,2.37K tickets booked in last 1 hour,2026-12-13 07:44:42+05:30,change,2026-12-13 08:40:29+05:30
 2026-12-13 09:36:15+05:30,Avengers Doomsday 3d,1_hour,4.68K,4.68K tickets booked in last 1 hour,2026-12-13 08:40:29+05:30,change,2026-12-13 09:36:15+05:30
 2026-12-13 10:33:25+05:30,Avengers Doomsday 3d,1_hour,7.01K,7.01K tickets booked in last 1 hour,2026-12-13 09:36:15+05:30,change,2026-12-13 10:33:25+05:30
+2026-12-13 11:32:19+05:30,Avengers Doomsday 3d,1_hour,8.65K,8.65K tickets booked in last 1 hour,2026-12-13 10:33:25+05:30,change,2026-12-13 11:32:19+05:30
