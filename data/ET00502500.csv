@@ -363,3 +363,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-13 22:54:09+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-13 22:57:58+05:30,Eetha,1_hour,5.43K,5.43K tickets booked in last 1 hour,2026-12-13 21:45:15+05:30,change,2026-12-13 22:57:58+05:30
 2026-12-13 23:53:54+05:30,Eetha,1_hour,3.41K,3.41K tickets booked in last 1 hour,2026-12-13 22:57:58+05:30,change,2026-12-13 23:53:54+05:30
+2026-12-14 00:49:46+05:30,Eetha,1_hour,1.93K,1.93K tickets booked in last 1 hour,2026-12-13 23:53:54+05:30,change,2026-12-14 00:49:46+05:30
