@@ -289,3 +289,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-13 17:30:37+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-13 17:42:08+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-13 17:48:16+05:30,Mayan - Beyond The Shadows,1_hour,2.82K,2.82K tickets booked in last 1 hour,2026-12-13 16:35:15+05:30,change,2026-12-13 17:48:16+05:30
+2026-12-13 18:45:43+05:30,Mayan - Beyond The Shadows,1_hour,2.62K,2.62K tickets booked in last 1 hour,2026-12-13 17:48:16+05:30,change,2026-12-13 18:45:43+05:30
