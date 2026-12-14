@@ -51,7 +51,13 @@
   "page_slug": "kabhi-khushi-kabhie-gham",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-14"
+  "upcoming": "2026-12-14",
+  "group": "EG00005014",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Dec 14, 2001",
+  "book": true
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
@@ -84,7 +90,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-12",
+  "last_listed": "2026-12-14",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -216,7 +222,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -343,7 +349,7 @@
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "Dora And The Lost City Of Gold",
   "page_slug": "dora-and-the-lost-city-of-gold",
   "last_checked": null,
@@ -603,7 +609,7 @@
   "page_slug": "dragon",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-11",
+  "upcoming": "2026-12-14",
   "group": "EG00311151",
   "languages": [
    "Telugu",

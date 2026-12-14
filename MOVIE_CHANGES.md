@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-14
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-14
 - added **Kabhi Khushi Kabhie Gham** (ET00003004), polled hourly
 - note: still above the 80 requests/hour budget after demotions
 
