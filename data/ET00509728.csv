@@ -118,3 +118,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-14 10:12:15+05:30,Mr Bhaarath,24_hours,28.05K,28.05K tickets booked in last 24 hours,2026-12-14 09:14:44+05:30,change,2026-12-14 10:12:15+05:30
 2026-12-14 11:08:17+05:30,Mr Bhaarath,24_hours,26.06K,26.06K tickets booked in last 24 hours,2026-12-14 10:12:15+05:30,change,2026-12-14 11:08:17+05:30
 2026-12-14 12:04:14+05:30,Mr Bhaarath,24_hours,24.06K,24.06K tickets booked in last 24 hours,2026-12-14 11:08:17+05:30,change,2026-12-14 12:04:14+05:30
+2026-12-14 12:59:50+05:30,Mr Bhaarath,24_hours,21.66K,21.66K tickets booked in last 24 hours,2026-12-14 12:04:14+05:30,change,2026-12-14 12:59:50+05:30
