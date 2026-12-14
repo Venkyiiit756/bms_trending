@@ -3399,8 +3399,7 @@
     "csv": "data/ET00015663.csv",
     "headers_csv": "data/ET00015663_headers.csv",
     "every": 21600,
-    "added": "2026-11-28",
-    "paused": true
+    "added": "2026-11-28"
   },
   {
     "key": "et00040397",
@@ -3706,8 +3705,7 @@
     "csv": "data/ET00480914.csv",
     "headers_csv": "data/ET00480914_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00492368",
@@ -3867,8 +3865,7 @@
     "csv": "data/ET00353346.csv",
     "headers_csv": "data/ET00353346_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00373981",
@@ -3880,8 +3877,7 @@
     "csv": "data/ET00373981.csv",
     "headers_csv": "data/ET00373981_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00387410",
@@ -3893,8 +3889,7 @@
     "csv": "data/ET00387410.csv",
     "headers_csv": "data/ET00387410_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00395295",
@@ -3955,8 +3950,7 @@
     "csv": "data/ET00484973.csv",
     "headers_csv": "data/ET00484973_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00501534",
@@ -4068,8 +4062,7 @@
     "csv": "data/ET00471500.csv",
     "headers_csv": "data/ET00471500_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00493813",
@@ -4876,6 +4869,186 @@
     "page_slug": "kabhi-khushi-kabhie-gham",
     "csv": "data/ET00003004.csv",
     "headers_csv": "data/ET00003004_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00001409",
+    "name": "Spider Man 2",
+    "eventcode": "ET00001409",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "spider-man-2",
+    "csv": "data/ET00001409.csv",
+    "headers_csv": "data/ET00001409_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00002998",
+    "name": "Cabin Fever",
+    "eventcode": "ET00002998",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "cabin-fever",
+    "csv": "data/ET00002998.csv",
+    "headers_csv": "data/ET00002998_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00003082",
+    "name": "Star Trek",
+    "eventcode": "ET00003082",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "star-trek",
+    "csv": "data/ET00003082.csv",
+    "headers_csv": "data/ET00003082_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00004399",
+    "name": "Universal Soldier Regeneration",
+    "eventcode": "ET00004399",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "universal-soldier-regeneration",
+    "csv": "data/ET00004399.csv",
+    "headers_csv": "data/ET00004399_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00012692",
+    "name": "Universal Soldier Day Of Reckoning",
+    "eventcode": "ET00012692",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "universal-soldier-day-of-reckoning",
+    "csv": "data/ET00012692.csv",
+    "headers_csv": "data/ET00012692_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00022714",
+    "name": "Transformers Age Of Extinction",
+    "eventcode": "ET00022714",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "transformers-age-of-extinction",
+    "csv": "data/ET00022714.csv",
+    "headers_csv": "data/ET00022714_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00028054",
+    "name": "The Hunger Games Mockingjay Part 2",
+    "eventcode": "ET00028054",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-hunger-games-mockingjay-part-2",
+    "csv": "data/ET00028054.csv",
+    "headers_csv": "data/ET00028054_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00300238",
+    "name": "Spider Man",
+    "eventcode": "ET00300238",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "spider-man",
+    "csv": "data/ET00300238.csv",
+    "headers_csv": "data/ET00300238_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00308210",
+    "name": "Assassins",
+    "eventcode": "ET00308210",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "assassins",
+    "csv": "data/ET00308210.csv",
+    "headers_csv": "data/ET00308210_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00310890",
+    "name": "Star Trek Generations",
+    "eventcode": "ET00310890",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "star-trek-generations",
+    "csv": "data/ET00310890.csv",
+    "headers_csv": "data/ET00310890_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00346319",
+    "name": "Transformers Rise Of The Beasts",
+    "eventcode": "ET00346319",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "transformers-rise-of-the-beasts",
+    "csv": "data/ET00346319.csv",
+    "headers_csv": "data/ET00346319_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00392053",
+    "name": "Madame Web 10 Minute Preview",
+    "eventcode": "ET00392053",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "madame-web-10-minute-preview",
+    "csv": "data/ET00392053.csv",
+    "headers_csv": "data/ET00392053_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00397455",
+    "name": "The Exorcism",
+    "eventcode": "ET00397455",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-exorcism",
+    "csv": "data/ET00397455.csv",
+    "headers_csv": "data/ET00397455_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00405638",
+    "name": "Bad Boys Legacy A Retrospective",
+    "eventcode": "ET00405638",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "bad-boys-legacy-a-retrospective",
+    "csv": "data/ET00405638.csv",
+    "headers_csv": "data/ET00405638_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00526483",
+    "name": "The Weight",
+    "eventcode": "ET00526483",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-weight",
+    "csv": "data/ET00526483.csv",
+    "headers_csv": "data/ET00526483_headers.csv",
     "every": 3600,
     "added": "2026-12-14"
   }

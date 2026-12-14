@@ -29,6 +29,14 @@
   "release": "Feb 26, 1983",
   "book": true
  },
+ "ET00001409": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Spider Man 2",
+  "page_slug": "spider-man-2",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00002682": {
   "first_seen": "2026-11-22",
   "last_listed": null,
@@ -43,6 +51,14 @@
   ],
   "release": "Jan 12, 2007",
   "book": true
+ },
+ "ET00002998": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Cabin Fever",
+  "page_slug": "cabin-fever",
+  "last_checked": null,
+  "figure": null
  },
  "ET00003004": {
   "first_seen": "2026-12-14",
@@ -73,6 +89,14 @@
   "release": "Dec 22, 2000",
   "book": false
  },
+ "ET00003082": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Star Trek",
+  "page_slug": "star-trek",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00004278": {
   "first_seen": "2026-12-03",
   "last_listed": "2026-12-09",
@@ -87,6 +111,14 @@
   ],
   "release": "Feb 12, 2010",
   "book": false
+ },
+ "ET00004399": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Universal Soldier Regeneration",
+  "page_slug": "universal-soldier-regeneration",
+  "last_checked": null,
+  "figure": null
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
@@ -177,6 +209,14 @@
   "release": "May 25, 2012",
   "book": false
  },
+ "ET00012692": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Universal Soldier Day Of Reckoning",
+  "page_slug": "universal-soldier-day-of-reckoning",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00013821": {
   "first_seen": "2026-11-28",
   "last_listed": "2026-12-11",
@@ -193,7 +233,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-07",
+  "last_listed": "2026-12-14",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -204,6 +244,22 @@
   ],
   "release": "Jan 17, 2014",
   "book": false
+ },
+ "ET00022714": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Transformers Age Of Extinction",
+  "page_slug": "transformers-age-of-extinction",
+  "last_checked": null,
+  "figure": null
+ },
+ "ET00028054": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "The Hunger Games Mockingjay Part 2",
+  "page_slug": "the-hunger-games-mockingjay-part-2",
+  "last_checked": null,
+  "figure": null
  },
  "ET00031160": {
   "first_seen": "2026-10-26",
@@ -425,9 +481,17 @@
   "release": "Oct 08, 2020",
   "book": false
  },
+ "ET00300238": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Spider Man",
+  "page_slug": "spider-man",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00302176": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-14",
   "name": "The Birds",
   "page_slug": "the-birds",
   "last_checked": null,
@@ -543,6 +607,14 @@
   "release": "Dec 26, 1978",
   "book": false
  },
+ "ET00308210": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Assassins",
+  "page_slug": "assassins",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00308446": {
   "first_seen": "2026-12-10",
   "last_listed": "2026-12-10",
@@ -573,6 +645,14 @@
   ],
   "release": "Jun 18, 1993",
   "book": false
+ },
+ "ET00310890": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Star Trek Generations",
+  "page_slug": "star-trek-generations",
+  "last_checked": null,
+  "figure": null
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
@@ -623,7 +703,7 @@
  },
  "ET00311320": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-12",
+  "last_listed": "2026-12-14",
   "name": "The Phantom",
   "page_slug": "the-phantom",
   "last_checked": null,
@@ -673,7 +753,7 @@
   "page_slug": "varsham-telugu",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-14",
   "figure": "none",
   "group": "EG00312207",
   "languages": [
@@ -859,9 +939,17 @@
   "release": "Nov 25, 2022",
   "book": false
  },
+ "ET00346319": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Transformers Rise Of The Beasts",
+  "page_slug": "transformers-rise-of-the-beasts",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00353346": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-14",
   "name": "The Pope's Exorcist",
   "page_slug": "the-popes-exorcist",
   "last_checked": null,
@@ -976,7 +1064,7 @@
  },
  "ET00373981": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-14",
   "name": "The Thief Collector",
   "page_slug": "the-thief-collector",
   "last_checked": null,
@@ -1040,7 +1128,7 @@
  },
  "ET00387410": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-14",
   "name": "Imaginary",
   "page_slug": "imaginary",
   "last_checked": null,
@@ -1070,6 +1158,14 @@
   ],
   "release": "Jun 28, 2024",
   "book": false
+ },
+ "ET00392053": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Madame Web 10 Minute Preview",
+  "page_slug": "madame-web-10-minute-preview",
+  "last_checked": null,
+  "figure": null
  },
  "ET00392657": {
   "first_seen": "2026-12-01",
@@ -1135,6 +1231,14 @@
   "release": "Dec 20, 2024",
   "book": true
  },
+ "ET00397455": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "The Exorcism",
+  "page_slug": "the-exorcism",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00398909": {
   "first_seen": "2026-11-27",
   "last_listed": "2026-12-14",
@@ -1178,6 +1282,14 @@
   ],
   "release": "Oct 30, 2026",
   "book": true
+ },
+ "ET00405638": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "Bad Boys Legacy A Retrospective",
+  "page_slug": "bad-boys-legacy-a-retrospective",
+  "last_checked": null,
+  "figure": null
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
@@ -1291,7 +1403,7 @@
  },
  "ET00421026": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-14",
   "name": "The Witch Revenge",
   "page_slug": "the-witch-revenge",
   "last_checked": null,
@@ -1492,9 +1604,9 @@
   "name": "Spider-Man: Brand New Day",
   "page_slug": "spider-man-brand-new-day",
   "first_seen": "2026-10-18",
-  "last_listed": "2026-12-09",
-  "last_checked": null,
-  "figure": null,
+  "last_listed": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "figure": "none",
   "group": "EG00445652",
   "languages": [
    "English",
@@ -1736,7 +1848,7 @@
  },
  "ET00461264": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-14",
   "name": "28 Years Later: The Bone Temple",
   "page_slug": "28-years-later-the-bone-temple",
   "last_checked": null,
@@ -1877,7 +1989,7 @@
  },
  "ET00471500": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-14",
   "name": "Primate",
   "page_slug": "primate",
   "last_checked": null,
@@ -2012,7 +2124,7 @@
  },
  "ET00480914": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-14",
   "name": "Obsession ",
   "page_slug": "obsession",
   "last_checked": null,
@@ -2094,7 +2206,7 @@
  },
  "ET00484973": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-14",
   "name": "The Strangers: Chapter 3",
   "page_slug": "the-strangers-chapter-3",
   "last_checked": null,
@@ -2313,7 +2425,7 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-14",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-14",
   "figure": "none",
   "group": "EG00494473",
   "languages": [
@@ -2526,7 +2638,7 @@
  },
  "ET00506644": {
   "first_seen": "2026-12-09",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-14",
   "name": "Obsession (Preview)",
   "page_slug": "obsession-preview",
   "last_checked": null,
@@ -2597,7 +2709,7 @@
   "page_slug": "other-mommy",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-22",
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-14",
   "figure": "none",
   "group": "EG00503889",
   "languages": [
@@ -3143,8 +3255,8 @@
   "page_slug": "dorothy",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": null,
-  "figure": null
+  "last_checked": "2026-12-14",
+  "figure": "none"
  },
  "ET00518078": {
   "name": "Premane Oorilo",
@@ -4558,7 +4670,7 @@
  },
  "ET00526232": {
   "first_seen": "2026-11-20",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-14",
   "name": "You Can See Everything",
   "page_slug": "you-can-see-everything",
   "last_checked": null,
@@ -4998,7 +5110,7 @@
  },
  "ET00526434": {
   "first_seen": "2026-12-04",
-  "last_listed": "2026-12-12",
+  "last_listed": "2026-12-14",
   "name": "The Breaking News",
   "page_slug": "the-breaking-news",
   "last_checked": null,
@@ -5065,7 +5177,7 @@
  },
  "ET00526461": {
   "first_seen": "2026-12-08",
-  "last_listed": null,
+  "last_listed": "2026-12-14",
   "name": "Club Kid",
   "page_slug": "club-kid",
   "last_checked": null,
@@ -5111,6 +5223,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-04"
+ },
+ "ET00526483": {
+  "first_seen": "2026-12-14",
+  "last_listed": "2026-12-14",
+  "name": "The Weight",
+  "page_slug": "the-weight",
+  "last_checked": null,
+  "figure": null
  },
  "ET00526486": {
   "first_seen": "2026-12-13",

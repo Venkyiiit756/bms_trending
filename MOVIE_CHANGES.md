@@ -3,6 +3,31 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-14
+- added **Spider Man 2** (ET00001409), polled hourly
+- added **Cabin Fever** (ET00002998), polled hourly
+- added **Star Trek** (ET00003082), polled hourly
+- added **Universal Soldier Regeneration** (ET00004399), polled hourly
+- added **Universal Soldier Day Of Reckoning** (ET00012692), polled hourly
+- added **Transformers Age Of Extinction** (ET00022714), polled hourly
+- added **The Hunger Games Mockingjay Part 2** (ET00028054), polled hourly
+- added **Spider Man** (ET00300238), polled hourly
+- added **Assassins** (ET00308210), polled hourly
+- added **Star Trek Generations** (ET00310890), polled hourly
+- added **Transformers Rise Of The Beasts** (ET00346319), polled hourly
+- added **Madame Web 10 Minute Preview** (ET00392053), polled hourly
+- added **The Exorcism** (ET00397455), polled hourly
+- added **Bad Boys Legacy A Retrospective** (ET00405638), polled hourly
+- added **The Weight** (ET00526483), polled hourly
+- **Jack Ryan: Shadow Recruit** (ET00015663): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Obsession ** (ET00480914): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Pope's Exorcist** (ET00353346): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Thief Collector** (ET00373981): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Imaginary** (ET00387410): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Strangers: Chapter 3** (ET00484973): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Primate** (ET00471500): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-14
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-14
