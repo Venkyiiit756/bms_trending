@@ -3399,7 +3399,8 @@
     "csv": "data/ET00015663.csv",
     "headers_csv": "data/ET00015663_headers.csv",
     "every": 21600,
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "paused": true
   },
   {
     "key": "et00040397",
@@ -4693,7 +4694,7 @@
     "page_slug": "madanika",
     "csv": "data/ET00499216.csv",
     "headers_csv": "data/ET00499216_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4705,7 +4706,7 @@
     "page_slug": "navu-tumba-olleyavaru",
     "csv": "data/ET00524809.csv",
     "headers_csv": "data/ET00524809_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4717,7 +4718,7 @@
     "page_slug": "606",
     "csv": "data/ET00526297.csv",
     "headers_csv": "data/ET00526297_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4729,7 +4730,7 @@
     "page_slug": "ruby",
     "csv": "data/ET00526502.csv",
     "headers_csv": "data/ET00526502_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4741,7 +4742,7 @@
     "page_slug": "yadhbhavam-thadhbhavati",
     "csv": "data/ET00526503.csv",
     "headers_csv": "data/ET00526503_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4753,7 +4754,7 @@
     "page_slug": "the-mysterious-girl",
     "csv": "data/ET00526613.csv",
     "headers_csv": "data/ET00526613_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4765,7 +4766,7 @@
     "page_slug": "tarangaantaranga",
     "csv": "data/ET00526615.csv",
     "headers_csv": "data/ET00526615_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4777,7 +4778,7 @@
     "page_slug": "sonic-the-hedgehog",
     "csv": "data/ET00049705.csv",
     "headers_csv": "data/ET00049705_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4789,7 +4790,7 @@
     "page_slug": "ravenn",
     "csv": "data/ET00440473.csv",
     "headers_csv": "data/ET00440473_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4801,7 +4802,7 @@
     "page_slug": "kaaka",
     "csv": "data/ET00514022.csv",
     "headers_csv": "data/ET00514022_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-11"
   },
   {
@@ -4841,5 +4842,29 @@
     "headers_csv": "data/ET00526486_headers.csv",
     "every": 3600,
     "added": "2026-12-13"
+  },
+  {
+    "key": "et00479680",
+    "name": "Guns and Gangs",
+    "eventcode": "ET00479680",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "guns-and-gangs",
+    "csv": "data/ET00479680.csv",
+    "headers_csv": "data/ET00479680_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
+  },
+  {
+    "key": "et00526650",
+    "name": "Mohabbat",
+    "eventcode": "ET00526650",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mohabbat",
+    "csv": "data/ET00526650.csv",
+    "headers_csv": "data/ET00526650_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
   }
 ]

@@ -2,6 +2,22 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-14
+- added **Guns and Gangs** (ET00479680), polled hourly
+- added **Mohabbat** (ET00526650), polled hourly
+- **Jack Ryan: Shadow Recruit** (ET00015663): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Madanika** (ET00499216): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Navu Tumba Olleyavaru** (ET00524809): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **606** (ET00526297): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Ruby** (ET00526502): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Yadhbhavam Thadhbhavati** (ET00526503): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Mysterious Girl** (ET00526613): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Tarangaantaranga** (ET00526615): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Sonic The Hedgehog** (ET00049705): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Ravenn** (ET00440473): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Kaaka** (ET00514022): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-13
 - stopped tracking **Avengers Doomsday 3d** (ET00526289): same counters as **Avengers Doomsday Msinfinity Vsn 3d**
 - note: still above the 80 requests/hour budget after demotions
