@@ -4866,5 +4866,17 @@
     "headers_csv": "data/ET00526650_headers.csv",
     "every": 3600,
     "added": "2026-12-14"
+  },
+  {
+    "key": "et00003004",
+    "name": "Kabhi Khushi Kabhie Gham",
+    "eventcode": "ET00003004",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kabhi-khushi-kabhie-gham",
+    "csv": "data/ET00003004.csv",
+    "headers_csv": "data/ET00003004_headers.csv",
+    "every": 3600,
+    "added": "2026-12-14"
   }
 ]

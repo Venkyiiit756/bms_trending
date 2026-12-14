@@ -44,6 +44,15 @@
   "release": "Jan 12, 2007",
   "book": true
  },
+ "ET00003004": {
+  "first_seen": "2026-12-14",
+  "last_listed": null,
+  "name": "Kabhi Khushi Kabhie Gham",
+  "page_slug": "kabhi-khushi-kabhie-gham",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-14"
+ },
  "ET00003005": {
   "first_seen": "2026-11-28",
   "last_listed": "2026-12-14",
@@ -89,7 +98,7 @@
  },
  "ET00005079": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "The Expendables",
   "page_slug": "the-expendables",
   "last_checked": null,
@@ -122,7 +131,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -516,7 +525,7 @@
  },
  "ET00306985": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "Jaws 2",
   "page_slug": "jaws-2",
   "last_checked": null,
@@ -575,7 +584,7 @@
  },
  "ET00311119": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "The Ghost and the Darkness",
   "page_slug": "the-ghost-and-the-darkness",
   "last_checked": null,
@@ -623,7 +632,7 @@
  },
  "ET00311712": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "Uncharted",
   "page_slug": "uncharted",
   "last_checked": null,
@@ -670,7 +679,7 @@
  },
  "ET00312484": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-12",
+  "last_listed": "2026-12-14",
   "name": "The Balkan Line",
   "page_slug": "the-balkan-line",
   "last_checked": null,
@@ -818,7 +827,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-14",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -1431,7 +1440,7 @@
   "page_slug": "avengers-doomsday",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-10",
+  "upcoming": "2026-12-14",
   "group": "EG00437704",
   "languages": [
    "English",
@@ -1790,7 +1799,7 @@
   "page_slug": "fauzi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-13",
+  "upcoming": "2026-12-14",
   "group": "EG00465477",
   "languages": [
    "Telugu"
@@ -2297,7 +2306,7 @@
   "name": "Verity",
   "page_slug": "verity",
   "first_seen": "2026-10-18",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-14",
   "last_checked": "2026-12-09",
   "figure": "none",
   "group": "EG00494473",
@@ -3335,7 +3344,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-12",
+  "last_listed": "2026-12-14",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,

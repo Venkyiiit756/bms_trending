@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-14
+- added **Kabhi Khushi Kabhie Gham** (ET00003004), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-14
 - added **Guns and Gangs** (ET00479680), polled hourly
 - added **Mohabbat** (ET00526650), polled hourly
 - **Jack Ryan: Shadow Recruit** (ET00015663): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
