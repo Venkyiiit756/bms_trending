@@ -5184,5 +5184,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-14 20:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 7–8 PM (Mon 14 Dec)\n\n1. Avengers Doomsday Msinfinity Vsn 3d: 20.88K\n2. Eetha: 9.14K\n3. Idupu Kayitham: 5.11K\n\n#AvengersDoomsdayMsinfinityVsn3d #Eetha #BoxOffice",
+  "images": [
+   "posts/2026-12-14/2000/1.png",
+   "posts/2026-12-14/2000/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (7–8 PM, Mon 14 Dec), with change against the same hour yesterday: Avengers Doomsday Msinfinity Vsn 3d 20.88K; Eetha 9.14K; Idupu Kayitham 5.11K",
+   "Line chart of tickets booked in the last hour for Avengers Doomsday Msinfinity Vsn 3d through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
