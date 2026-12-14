@@ -117,3 +117,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-14 09:34:04+05:30,Arivu,24_hours,9.11K,9.11K tickets booked in last 24 hours,2026-12-14 08:38:41+05:30,change,2026-12-14 09:34:04+05:30
 2026-12-14 10:31:33+05:30,Arivu,24_hours,8.66K,8.66K tickets booked in last 24 hours,2026-12-14 09:34:04+05:30,change,2026-12-14 10:31:33+05:30
 2026-12-14 11:28:47+05:30,Arivu,24_hours,7.98K,7.98K tickets booked in last 24 hours,2026-12-14 10:31:33+05:30,change,2026-12-14 11:28:47+05:30
+2026-12-14 12:24:21+05:30,Arivu,24_hours,7.45K,7.45K tickets booked in last 24 hours,2026-12-14 11:28:47+05:30,change,2026-12-14 12:24:21+05:30
