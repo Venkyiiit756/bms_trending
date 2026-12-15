@@ -799,7 +799,9 @@
     "csv": "data/ET00439706.csv",
     "headers_csv": "data/ET00439706_headers.csv",
     "every": 3600,
-    "added": "2026-10-24"
+    "added": "2026-10-24",
+    "dup": true,
+    "paused": true
   },
   {
     "key": "et00452121",
@@ -4995,7 +4997,7 @@
   },
   {
     "key": "et00346319",
-    "name": "Transformers Rise Of The Beasts",
+    "name": "Transformers: Rise of the Beasts",
     "eventcode": "ET00346319",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5007,7 +5009,7 @@
   },
   {
     "key": "et00392053",
-    "name": "Madame Web 10 Minute Preview",
+    "name": "Madame Web (10 Minute Preview)",
     "eventcode": "ET00392053",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5031,7 +5033,7 @@
   },
   {
     "key": "et00405638",
-    "name": "Bad Boys Legacy A Retrospective",
+    "name": "Bad Boys: Legacy A Retrospective",
     "eventcode": "ET00405638",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5052,5 +5054,29 @@
     "headers_csv": "data/ET00526483_headers.csv",
     "every": 3600,
     "added": "2026-12-14"
+  },
+  {
+    "key": "et00526661",
+    "name": "Jaathakan",
+    "eventcode": "ET00526661",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jaathakan",
+    "csv": "data/ET00526661.csv",
+    "headers_csv": "data/ET00526661_headers.csv",
+    "every": 3600,
+    "added": "2026-12-15"
+  },
+  {
+    "key": "et00526662",
+    "name": "Kahi Dena Maya Hoge",
+    "eventcode": "ET00526662",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kahi-dena-maya-hoge",
+    "csv": "data/ET00526662.csv",
+    "headers_csv": "data/ET00526662_headers.csv",
+    "every": 3600,
+    "added": "2026-12-15"
   }
 ]

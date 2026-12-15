@@ -3,6 +3,12 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-15
+- added **Jaathakan** (ET00526661), polled hourly
+- added **Kahi Dena Maya Hoge** (ET00526662), polled hourly
+- stopped tracking **Avengers: Doomsday** (ET00439706): same counters as **Avengers Doomsday Msinfinity Vsn 3d**
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-15
 - **Avengers: Doomsday** (ET00439706): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
 - **Hanna** (ET00006899): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Mr & Mrs Rajahuli** (ET00526587): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)

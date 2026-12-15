@@ -155,7 +155,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-15",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -202,7 +202,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-15",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -275,7 +275,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-15",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -335,7 +335,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-15",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -462,7 +462,7 @@
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-15",
   "name": "Dora And The Lost City Of Gold",
   "page_slug": "dora-and-the-lost-city-of-gold",
   "last_checked": null,
@@ -568,7 +568,7 @@
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-15",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -644,7 +644,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-15",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -721,7 +721,13 @@
   "name": "Star Trek Generations",
   "page_slug": "star-trek-generations",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00310791",
+  "languages": [
+   "English"
+  ],
+  "release": "Nov 18, 1994",
+  "book": false
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
@@ -1011,10 +1017,19 @@
  "ET00346319": {
   "first_seen": "2026-12-14",
   "last_listed": "2026-12-14",
-  "name": "Transformers Rise Of The Beasts",
+  "name": "Transformers: Rise of the Beasts",
   "page_slug": "transformers-rise-of-the-beasts",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00345541",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Jun 08, 2023",
+  "book": false
  },
  "ET00353346": {
   "first_seen": "2026-12-03",
@@ -1231,10 +1246,16 @@
  "ET00392053": {
   "first_seen": "2026-12-14",
   "last_listed": "2026-12-14",
-  "name": "Madame Web 10 Minute Preview",
+  "name": "Madame Web (10 Minute Preview)",
   "page_slug": "madame-web-10-minute-preview",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00390585",
+  "languages": [
+   "English"
+  ],
+  "release": "Feb 16, 2024",
+  "book": false
  },
  "ET00392657": {
   "first_seen": "2026-12-01",
@@ -1306,7 +1327,13 @@
   "name": "The Exorcism",
   "page_slug": "the-exorcism",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00395937",
+  "languages": [
+   "English"
+  ],
+  "release": "Jun 21, 2024",
+  "book": false
  },
  "ET00398909": {
   "first_seen": "2026-11-27",
@@ -1355,10 +1382,16 @@
  "ET00405638": {
   "first_seen": "2026-12-14",
   "last_listed": "2026-12-14",
-  "name": "Bad Boys Legacy A Retrospective",
+  "name": "Bad Boys: Legacy A Retrospective",
   "page_slug": "bad-boys-legacy-a-retrospective",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00403979",
+  "languages": [
+   "English"
+  ],
+  "release": "Jul 23, 2024",
+  "book": false
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
@@ -5251,7 +5284,13 @@
   "page_slug": "club-kid",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-08"
+  "upcoming": "2026-12-08",
+  "group": "EG00526496",
+  "languages": [
+   "English"
+  ],
+  "release": "Dec 11, 2026",
+  "book": true
  },
  "ET00526465": {
   "first_seen": "2026-12-04",
@@ -5575,6 +5614,24 @@
   "last_listed": null,
   "name": "Mohabbat",
   "page_slug": "mohabbat",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-15"
+ },
+ "ET00526661": {
+  "first_seen": "2026-12-15",
+  "last_listed": null,
+  "name": "Jaathakan",
+  "page_slug": "jaathakan",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-15"
+ },
+ "ET00526662": {
+  "first_seen": "2026-12-15",
+  "last_listed": null,
+  "name": "Kahi Dena Maya Hoge",
+  "page_slug": "kahi-dena-maya-hoge",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-15"
