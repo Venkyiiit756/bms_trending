@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-15
+- added **Reality** (ET00526620), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-15
 - added **Jaathakan** (ET00526661), polled hourly
 - added **Kahi Dena Maya Hoge** (ET00526662), polled hourly
 - stopped tracking **Avengers: Doomsday** (ET00439706): same counters as **Avengers Doomsday Msinfinity Vsn 3d**

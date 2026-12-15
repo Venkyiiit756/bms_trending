@@ -5078,5 +5078,17 @@
     "headers_csv": "data/ET00526662_headers.csv",
     "every": 3600,
     "added": "2026-12-15"
+  },
+  {
+    "key": "et00526620",
+    "name": "Reality",
+    "eventcode": "ET00526620",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "reality",
+    "csv": "data/ET00526620.csv",
+    "headers_csv": "data/ET00526620_headers.csv",
+    "every": 3600,
+    "added": "2026-12-15"
   }
 ]
