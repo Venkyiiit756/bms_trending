@@ -2,6 +2,25 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-16
+- **Dune: Part Three** (ET00491771): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Hail Mary** (ET00526356): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Nanna Kutty** (ET00526417): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Bokshi** (ET00514204): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **It Comes at Night** (ET00053343): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Bodies Bodies Bodies** (ET00342623): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Violent Night 2** (ET00506950): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Love Lo Seetha** (ET00526519): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Out of Darkness** (ET00395295): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Out Come the Wolves** (ET00451085): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Demoness Aka Seducer** (ET00501534): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Nightborn** (ET00513763): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **San75 Pachattar** (ET00042495): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Black Phone 2** (ET00458682): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Seethannapetagate** (ET00526451): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Thimmakkana Makkalu** (ET00526486): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-15
 - added **Reality** (ET00526620), polled hourly
 - note: still above the 80 requests/hour budget after demotions

@@ -962,7 +962,7 @@
     "page_slug": "dune-part-three",
     "csv": "data/ET00491771.csv",
     "headers_csv": "data/ET00491771_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-10-25"
   },
   {
@@ -2476,7 +2476,8 @@
     "csv": "data/ET00526356.csv",
     "headers_csv": "data/ET00526356_headers.csv",
     "every": 21600,
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "paused": true
   },
   {
     "key": "et00519222",
@@ -2708,7 +2709,8 @@
     "csv": "data/ET00526417.csv",
     "headers_csv": "data/ET00526417_headers.csv",
     "every": 21600,
-    "added": "2026-11-26"
+    "added": "2026-11-26",
+    "paused": true
   },
   {
     "key": "et00526419",
@@ -2744,7 +2746,8 @@
     "csv": "data/ET00514204.csv",
     "headers_csv": "data/ET00514204_headers.csv",
     "every": 21600,
-    "added": "2026-11-27"
+    "added": "2026-11-27",
+    "paused": true
   },
   {
     "key": "et00518679",
@@ -3606,8 +3609,7 @@
     "csv": "data/ET00053343.csv",
     "headers_csv": "data/ET00053343_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00311715",
@@ -3645,7 +3647,8 @@
     "csv": "data/ET00342623.csv",
     "headers_csv": "data/ET00342623_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00363638",
@@ -3759,7 +3762,8 @@
     "csv": "data/ET00506950.csv",
     "headers_csv": "data/ET00506950_headers.csv",
     "every": 21600,
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "paused": true
   },
   {
     "key": "et00525664",
@@ -3820,7 +3824,8 @@
     "csv": "data/ET00526519.csv",
     "headers_csv": "data/ET00526519_headers.csv",
     "every": 21600,
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "paused": true
   },
   {
     "key": "et00524625",
@@ -3904,7 +3909,8 @@
     "csv": "data/ET00395295.csv",
     "headers_csv": "data/ET00395295_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00451085",
@@ -3916,8 +3922,7 @@
     "csv": "data/ET00451085.csv",
     "headers_csv": "data/ET00451085_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00461264",
@@ -3965,8 +3970,7 @@
     "csv": "data/ET00501534.csv",
     "headers_csv": "data/ET00501534_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00513763",
@@ -3978,7 +3982,8 @@
     "csv": "data/ET00513763.csv",
     "headers_csv": "data/ET00513763_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00522212",
@@ -4015,7 +4020,8 @@
     "csv": "data/ET00042495.csv",
     "headers_csv": "data/ET00042495_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00372010",
@@ -4053,7 +4059,8 @@
     "csv": "data/ET00458682.csv",
     "headers_csv": "data/ET00458682_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00471500",
@@ -4113,7 +4120,8 @@
     "csv": "data/ET00526451.csv",
     "headers_csv": "data/ET00526451_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00526500",
@@ -4836,7 +4844,7 @@
     "page_slug": "thimmakkana-makkalu",
     "csv": "data/ET00526486.csv",
     "headers_csv": "data/ET00526486_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-13"
   },
   {
