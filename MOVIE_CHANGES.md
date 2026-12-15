@@ -2,6 +2,12 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-15
+- **Avengers: Doomsday** (ET00439706): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Hanna** (ET00006899): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mr & Mrs Rajahuli** (ET00526587): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-14
 - added **Spider Man 2** (ET00001409), polled hourly
 - added **Cabin Fever** (ET00002998), polled hourly

@@ -798,7 +798,7 @@
     "page_slug": "avengers-doomsday",
     "csv": "data/ET00439706.csv",
     "headers_csv": "data/ET00439706_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-10-24"
   },
   {
@@ -3375,7 +3375,8 @@
     "csv": "data/ET00006899.csv",
     "headers_csv": "data/ET00006899_headers.csv",
     "every": 21600,
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "paused": true
   },
   {
     "key": "et00013821",
@@ -4821,7 +4822,7 @@
     "page_slug": "mr-mrs-rajahuli",
     "csv": "data/ET00526587.csv",
     "headers_csv": "data/ET00526587_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-12"
   },
   {
@@ -4874,7 +4875,7 @@
   },
   {
     "key": "et00001409",
-    "name": "Spider Man 2",
+    "name": "Spider-Man 2",
     "eventcode": "ET00001409",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4922,7 +4923,7 @@
   },
   {
     "key": "et00012692",
-    "name": "Universal Soldier Day Of Reckoning",
+    "name": "Universal Soldier: Day Of Reckoning",
     "eventcode": "ET00012692",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4934,7 +4935,7 @@
   },
   {
     "key": "et00022714",
-    "name": "Transformers Age Of Extinction",
+    "name": "Transformers: Age Of Extinction  ",
     "eventcode": "ET00022714",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4946,7 +4947,7 @@
   },
   {
     "key": "et00028054",
-    "name": "The Hunger Games Mockingjay Part 2",
+    "name": "The Hunger Games: Mockingjay - Part 2",
     "eventcode": "ET00028054",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -4958,7 +4959,7 @@
   },
   {
     "key": "et00300238",
-    "name": "Spider Man",
+    "name": "Spider-Man",
     "eventcode": "ET00300238",
     "region_code": "HYD",
     "region_slug": "hyderabad",
