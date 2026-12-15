@@ -5054,5 +5054,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-15 15:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 2–3 PM (Tue 15 Dec)\n\n1. Idupu Kayitham: 4K (▼6% vs Mon)\n2. Ramayana: 2.13K (▲16% vs Mon)\n\n#IdupuKayitham #Ramayana #BoxOffice",
+  "images": [
+   "posts/2026-12-15/1500/1.png",
+   "posts/2026-12-15/1500/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (2–3 PM, Tue 15 Dec), with change against the same hour yesterday: Idupu Kayitham 4K, ▼6% vs yesterday; Ramayana 2.13K, ▲16% vs yesterday",
+   "Table of tickets booked in the hour 2–3 PM on each of the last four days: Idupu Kayitham Sat 7.66K, Sun —, Mon 4.24K, Tue 4K; Ramayana Sat 5.83K, Sun —, Mon 1.84K, Tue 2.13K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
