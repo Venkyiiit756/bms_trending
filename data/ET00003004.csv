@@ -50,3 +50,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-16 13:26:18+05:30,Kabhi Khushi Kabhie Gham,24_hours,7.01K,7.01K tickets booked in last 24 hours,2026-12-16 12:31:18+05:30,change,2026-12-14 14:58:02+05:30
 2026-12-16 14:21:56+05:30,Kabhi Khushi Kabhie Gham,24_hours,7.01K,7.01K tickets booked in last 24 hours,,heartbeat,
 2026-12-16 15:17:11+05:30,Kabhi Khushi Kabhie Gham,24_hours,7.01K,7.01K tickets booked in last 24 hours,,heartbeat,
+2026-12-16 16:12:11+05:30,Kabhi Khushi Kabhie Gham,24_hours,7.01K,7.01K tickets booked in last 24 hours,,heartbeat,
