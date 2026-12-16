@@ -169,7 +169,7 @@
  },
  "ET00005079": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-15",
+  "last_listed": "2026-12-16",
   "name": "The Expendables",
   "page_slug": "the-expendables",
   "last_checked": null,
@@ -764,7 +764,7 @@
   "page_slug": "dragon",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-15",
+  "upcoming": "2026-12-16",
   "group": "EG00311151",
   "languages": [
    "Telugu",
@@ -1656,10 +1656,16 @@
  "ET00438379": {
   "first_seen": "2026-12-16",
   "last_listed": "2026-12-16",
-  "name": "Carol Doda Topless At The Condor",
+  "name": "Carol Doda Topless at the Condor",
   "page_slug": "carol-doda-topless-at-the-condor",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00436395",
+  "languages": [
+   "English"
+  ],
+  "release": "Nov 14, 2025",
+  "book": false
  },
  "ET00439706": {
   "first_seen": "2026-10-24",
@@ -1811,7 +1817,7 @@
   "release": "Nov 05, 2026",
   "book": true,
   "book_opened": "2026-10-23",
-  "upcoming": "2026-12-07"
+  "upcoming": "2026-12-16"
  },
  "ET00452034": {
   "first_seen": "2026-11-19",
@@ -5306,7 +5312,14 @@
   "name": "Love Bite",
   "page_slug": "love-bite",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00526524",
+  "languages": [
+   "Tamil"
+  ],
+  "release": "Dec 18, 2026",
+  "book": true,
+  "book_opened": "2026-12-16"
  },
  "ET00526465": {
   "first_seen": "2026-12-04",
@@ -5642,7 +5655,7 @@
  },
  "ET00526650": {
   "first_seen": "2026-12-14",
-  "last_listed": null,
+  "last_listed": "2026-12-16",
   "name": "Mohabbat",
   "page_slug": "mohabbat",
   "last_checked": null,
@@ -5666,6 +5679,23 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-16"
+ },
+ "ET00526669": {
+  "first_seen": "2026-12-16",
+  "last_listed": null,
+  "name": "Kshanam Oka Maranam",
+  "page_slug": "kshanam-oka-maranam",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-16"
+ },
+ "ET00526670": {
+  "first_seen": "2026-12-16",
+  "last_listed": "2026-12-16",
+  "name": "Tholi Prema Katha",
+  "page_slug": "tholi-prema-katha",
+  "last_checked": null,
+  "figure": null
  },
  "ET00526673": {
   "first_seen": "2026-12-16",

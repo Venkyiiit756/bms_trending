@@ -5097,7 +5097,7 @@
   },
   {
     "key": "et00438379",
-    "name": "Carol Doda Topless At The Condor",
+    "name": "Carol Doda Topless at the Condor",
     "eventcode": "ET00438379",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5128,6 +5128,30 @@
     "page_slug": "miss-kaalika-missing",
     "csv": "data/ET00526673.csv",
     "headers_csv": "data/ET00526673_headers.csv",
+    "every": 3600,
+    "added": "2026-12-16"
+  },
+  {
+    "key": "et00526669",
+    "name": "Kshanam Oka Maranam",
+    "eventcode": "ET00526669",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kshanam-oka-maranam",
+    "csv": "data/ET00526669.csv",
+    "headers_csv": "data/ET00526669_headers.csv",
+    "every": 3600,
+    "added": "2026-12-16"
+  },
+  {
+    "key": "et00526670",
+    "name": "Tholi Prema Katha",
+    "eventcode": "ET00526670",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "tholi-prema-katha",
+    "csv": "data/ET00526670.csv",
+    "headers_csv": "data/ET00526670_headers.csv",
     "every": 3600,
     "added": "2026-12-16"
   }

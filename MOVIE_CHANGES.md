@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-16
+- added **Kshanam Oka Maranam** (ET00526669), polled hourly
+- added **Tholi Prema Katha** (ET00526670), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-16
 - added **Carol Doda Topless At The Condor** (ET00438379), polled hourly
 - added **Love Bite** (ET00526464), polled hourly
 - added **Miss Kaalika Missing** (ET00526673), polled hourly
