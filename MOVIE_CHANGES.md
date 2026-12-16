@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-16
+- added **The Maze** (ET00526656), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-16
 - added **Kshanam Oka Maranam** (ET00526669), polled hourly
 - added **Tholi Prema Katha** (ET00526670), polled hourly
 - note: still above the 80 requests/hour budget after demotions

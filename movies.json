@@ -5154,5 +5154,17 @@
     "headers_csv": "data/ET00526670_headers.csv",
     "every": 3600,
     "added": "2026-12-16"
+  },
+  {
+    "key": "et00526656",
+    "name": "The Maze",
+    "eventcode": "ET00526656",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-maze",
+    "csv": "data/ET00526656.csv",
+    "headers_csv": "data/ET00526656_headers.csv",
+    "every": 3600,
+    "added": "2026-12-16"
   }
 ]

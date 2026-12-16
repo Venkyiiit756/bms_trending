@@ -840,7 +840,7 @@
  },
  "ET00312484": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-15",
+  "last_listed": "2026-12-16",
   "name": "The Balkan Line",
   "page_slug": "the-balkan-line",
   "last_checked": null,
@@ -5460,7 +5460,7 @@
  },
  "ET00526503": {
   "first_seen": "2026-12-11",
-  "last_listed": null,
+  "last_listed": "2026-12-16",
   "name": "Yadhbhavam Thadhbhavati",
   "page_slug": "yadhbhavam-thadhbhavati",
   "last_checked": null,
@@ -5660,6 +5660,22 @@
   "page_slug": "mohabbat",
   "last_checked": null,
   "figure": null,
+  "upcoming": "2026-12-16",
+  "group": "EG00529542",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 18, 2026",
+  "book": true,
+  "book_opened": "2026-12-16"
+ },
+ "ET00526656": {
+  "first_seen": "2026-12-16",
+  "last_listed": "2026-12-16",
+  "name": "The Maze",
+  "page_slug": "the-maze",
+  "last_checked": null,
+  "figure": null,
   "upcoming": "2026-12-16"
  },
  "ET00526661": {
@@ -5695,7 +5711,15 @@
   "name": "Tholi Prema Katha",
   "page_slug": "tholi-prema-katha",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "upcoming": "2026-12-16",
+  "group": "EG00529934",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 18, 2026",
+  "book": true,
+  "book_opened": "2026-12-16"
  },
  "ET00526673": {
   "first_seen": "2026-12-16",
