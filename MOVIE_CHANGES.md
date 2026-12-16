@@ -3,6 +3,16 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-16
+- added **Carol Doda Topless At The Condor** (ET00438379), polled hourly
+- added **Love Bite** (ET00526464), polled hourly
+- added **Miss Kaalika Missing** (ET00526673), polled hourly
+- **Scream (2022)** (ET00321654): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Talk To Me** (ET00363638): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Hokum** (ET00492368): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Black Phone 2** (ET00458682): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-16
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-16

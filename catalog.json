@@ -261,7 +261,7 @@
  },
  "ET00013821": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-11",
+  "last_listed": "2026-12-16",
   "name": "Snitch",
   "page_slug": "snitch",
   "last_checked": null,
@@ -335,7 +335,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-15",
+  "last_listed": "2026-12-16",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -352,7 +352,7 @@
  },
  "ET00040397": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-15",
+  "last_listed": "2026-12-16",
   "name": "Mission: Impossible - Fallout",
   "page_slug": "mission-impossible-fallout",
   "last_checked": null,
@@ -554,7 +554,7 @@
  },
  "ET00302176": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-16",
   "name": "The Birds",
   "page_slug": "the-birds",
   "last_checked": null,
@@ -568,7 +568,7 @@
  },
  "ET00302318": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-15",
+  "last_listed": "2026-12-16",
   "name": "Charlie`s Angels: Full Throttle",
   "page_slug": "charlies-angels-full-throttle",
   "last_checked": null,
@@ -644,7 +644,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-15",
+  "last_listed": "2026-12-16",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -703,7 +703,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-13",
+  "last_listed": "2026-12-16",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -731,7 +731,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-15",
+  "last_listed": "2026-12-16",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -944,7 +944,7 @@
  },
  "ET00321654": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-16",
   "name": "Scream (2022)",
   "page_slug": "scream-2022",
   "last_checked": null,
@@ -1098,7 +1098,7 @@
  },
  "ET00363638": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-16",
   "name": "Talk To Me",
   "page_slug": "talk-to-me",
   "last_checked": null,
@@ -1653,6 +1653,14 @@
   "release": "Nov 20, 2026",
   "book": false
  },
+ "ET00438379": {
+  "first_seen": "2026-12-16",
+  "last_listed": "2026-12-16",
+  "name": "Carol Doda Topless At The Condor",
+  "page_slug": "carol-doda-topless-at-the-condor",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00439706": {
   "first_seen": "2026-10-24",
   "last_listed": "2026-12-16",
@@ -1919,7 +1927,7 @@
  },
  "ET00458682": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-09",
+  "last_listed": "2026-12-16",
   "name": "The Black Phone 2",
   "page_slug": "the-black-phone-2",
   "last_checked": null,
@@ -1950,7 +1958,7 @@
  },
  "ET00461264": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-16",
   "name": "28 Years Later: The Bone Temple",
   "page_slug": "28-years-later-the-bone-temple",
   "last_checked": null,
@@ -2387,7 +2395,7 @@
  },
  "ET00492368": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-16",
   "name": "Hokum",
   "page_slug": "hokum",
   "last_checked": null,
@@ -5292,6 +5300,14 @@
   "release": "Dec 11, 2026",
   "book": true
  },
+ "ET00526464": {
+  "first_seen": "2026-12-16",
+  "last_listed": "2026-12-16",
+  "name": "Love Bite",
+  "page_slug": "love-bite",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00526465": {
   "first_seen": "2026-12-04",
   "last_listed": "2026-12-16",
@@ -5647,6 +5663,15 @@
   "last_listed": null,
   "name": "Kahi Dena Maya Hoge",
   "page_slug": "kahi-dena-maya-hoge",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-16"
+ },
+ "ET00526673": {
+  "first_seen": "2026-12-16",
+  "last_listed": null,
+  "name": "Miss Kaalika Missing",
+  "page_slug": "miss-kaalika-missing",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-16"

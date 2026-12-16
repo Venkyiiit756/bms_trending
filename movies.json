@@ -3634,8 +3634,7 @@
     "csv": "data/ET00321654.csv",
     "headers_csv": "data/ET00321654_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00342623",
@@ -3660,8 +3659,7 @@
     "csv": "data/ET00363638.csv",
     "headers_csv": "data/ET00363638_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00392657",
@@ -3723,8 +3721,7 @@
     "csv": "data/ET00492368.csv",
     "headers_csv": "data/ET00492368_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00504811",
@@ -4059,8 +4056,7 @@
     "csv": "data/ET00458682.csv",
     "headers_csv": "data/ET00458682_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00471500",
@@ -5098,5 +5094,41 @@
     "headers_csv": "data/ET00526620_headers.csv",
     "every": 3600,
     "added": "2026-12-15"
+  },
+  {
+    "key": "et00438379",
+    "name": "Carol Doda Topless At The Condor",
+    "eventcode": "ET00438379",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "carol-doda-topless-at-the-condor",
+    "csv": "data/ET00438379.csv",
+    "headers_csv": "data/ET00438379_headers.csv",
+    "every": 3600,
+    "added": "2026-12-16"
+  },
+  {
+    "key": "et00526464",
+    "name": "Love Bite",
+    "eventcode": "ET00526464",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "love-bite",
+    "csv": "data/ET00526464.csv",
+    "headers_csv": "data/ET00526464_headers.csv",
+    "every": 3600,
+    "added": "2026-12-16"
+  },
+  {
+    "key": "et00526673",
+    "name": "Miss Kaalika Missing",
+    "eventcode": "ET00526673",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "miss-kaalika-missing",
+    "csv": "data/ET00526673.csv",
+    "headers_csv": "data/ET00526673_headers.csv",
+    "every": 3600,
+    "added": "2026-12-16"
   }
 ]
