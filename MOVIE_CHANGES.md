@@ -3,6 +3,17 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-17
+- added **Jurassic World** (ET00024245), polled hourly
+- added **The Hunger Games Catching Fire** (ET00026277), polled hourly
+- added **Jurassic World Fallen Kingdom** (ET00058799), polled hourly
+- added **Morbius** (ET00078838), polled hourly
+- added **Spider Man No Way Home** (ET00310790), polled hourly
+- added **Spider Man No Way Home The Extended Version** (ET00338079), polled hourly
+- **Old** (ET00311715): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Nightborn** (ET00513763): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-17
 - **Yeh Prem Mol Liya** (ET00496261): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Train** (ET00522201): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - note: still above the 80 requests/hour budget after demotions

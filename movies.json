@@ -3621,8 +3621,7 @@
     "csv": "data/ET00311715.csv",
     "headers_csv": "data/ET00311715_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00321654",
@@ -3979,8 +3978,7 @@
     "csv": "data/ET00513763.csv",
     "headers_csv": "data/ET00513763_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00522212",
@@ -5176,5 +5174,77 @@
     "headers_csv": "data/ET00526656_headers.csv",
     "every": 3600,
     "added": "2026-12-16"
+  },
+  {
+    "key": "et00024245",
+    "name": "Jurassic World",
+    "eventcode": "ET00024245",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jurassic-world",
+    "csv": "data/ET00024245.csv",
+    "headers_csv": "data/ET00024245_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
+  },
+  {
+    "key": "et00026277",
+    "name": "The Hunger Games Catching Fire",
+    "eventcode": "ET00026277",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-hunger-games-catching-fire",
+    "csv": "data/ET00026277.csv",
+    "headers_csv": "data/ET00026277_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
+  },
+  {
+    "key": "et00058799",
+    "name": "Jurassic World Fallen Kingdom",
+    "eventcode": "ET00058799",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jurassic-world-fallen-kingdom",
+    "csv": "data/ET00058799.csv",
+    "headers_csv": "data/ET00058799_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
+  },
+  {
+    "key": "et00078838",
+    "name": "Morbius",
+    "eventcode": "ET00078838",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "morbius",
+    "csv": "data/ET00078838.csv",
+    "headers_csv": "data/ET00078838_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
+  },
+  {
+    "key": "et00310790",
+    "name": "Spider Man No Way Home",
+    "eventcode": "ET00310790",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "spider-man-no-way-home",
+    "csv": "data/ET00310790.csv",
+    "headers_csv": "data/ET00310790_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
+  },
+  {
+    "key": "et00338079",
+    "name": "Spider Man No Way Home The Extended Version",
+    "eventcode": "ET00338079",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "spider-man-no-way-home-the-extended-version",
+    "csv": "data/ET00338079.csv",
+    "headers_csv": "data/ET00338079_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
   }
 ]
