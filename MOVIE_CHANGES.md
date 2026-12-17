@@ -2,6 +2,36 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-17
+- **Above the Below** (ET00526500): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Zack Snyder`s Justice League** (ET00047164): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Heist Of The Century** (ET00300013): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Tunnel** (ET00303783): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Godzilla vs. Kong** (ET00305263): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mortal Kombat** (ET00308446): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Vivarium** (ET00312485): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Honest Thief** (ET00312642): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Oye Mamu!** (ET00313028): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Way Down** (ET00313057): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Guns and Gangs** (ET00479680): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Mohabbat** (ET00526650): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Spider-Man 2** (ET00001409): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Cabin Fever** (ET00002998): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Star Trek** (ET00003082): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Universal Soldier Regeneration** (ET00004399): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Universal Soldier: Day Of Reckoning** (ET00012692): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Transformers: Age Of Extinction  ** (ET00022714): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Hunger Games: Mockingjay - Part 2** (ET00028054): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Spider-Man** (ET00300238): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Assassins** (ET00308210): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Star Trek Generations** (ET00310890): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Transformers: Rise of the Beasts** (ET00346319): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Madame Web (10 Minute Preview)** (ET00392053): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Exorcism** (ET00397455): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Bad Boys: Legacy A Retrospective** (ET00405638): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Weight** (ET00526483): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-16
 - added **The Maze** (ET00526656), polled hourly
 - note: still above the 80 requests/hour budget after demotions

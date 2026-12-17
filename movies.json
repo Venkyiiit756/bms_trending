@@ -4129,7 +4129,8 @@
     "csv": "data/ET00526500.csv",
     "headers_csv": "data/ET00526500_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00526525",
@@ -4575,7 +4576,8 @@
     "csv": "data/ET00047164.csv",
     "headers_csv": "data/ET00047164_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00300013",
@@ -4587,7 +4589,8 @@
     "csv": "data/ET00300013.csv",
     "headers_csv": "data/ET00300013_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00303783",
@@ -4599,7 +4602,8 @@
     "csv": "data/ET00303783.csv",
     "headers_csv": "data/ET00303783_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00305263",
@@ -4611,7 +4615,8 @@
     "csv": "data/ET00305263.csv",
     "headers_csv": "data/ET00305263_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00308446",
@@ -4623,7 +4628,8 @@
     "csv": "data/ET00308446.csv",
     "headers_csv": "data/ET00308446_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00311251",
@@ -4647,7 +4653,8 @@
     "csv": "data/ET00312485.csv",
     "headers_csv": "data/ET00312485_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00312642",
@@ -4659,7 +4666,8 @@
     "csv": "data/ET00312642.csv",
     "headers_csv": "data/ET00312642_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00313028",
@@ -4671,7 +4679,8 @@
     "csv": "data/ET00313028.csv",
     "headers_csv": "data/ET00313028_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00313057",
@@ -4683,7 +4692,8 @@
     "csv": "data/ET00313057.csv",
     "headers_csv": "data/ET00313057_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00499216",
@@ -4852,7 +4862,7 @@
     "page_slug": "guns-and-gangs",
     "csv": "data/ET00479680.csv",
     "headers_csv": "data/ET00479680_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4864,7 +4874,7 @@
     "page_slug": "mohabbat",
     "csv": "data/ET00526650.csv",
     "headers_csv": "data/ET00526650_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4888,7 +4898,7 @@
     "page_slug": "spider-man-2",
     "csv": "data/ET00001409.csv",
     "headers_csv": "data/ET00001409_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4900,7 +4910,7 @@
     "page_slug": "cabin-fever",
     "csv": "data/ET00002998.csv",
     "headers_csv": "data/ET00002998_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4912,7 +4922,7 @@
     "page_slug": "star-trek",
     "csv": "data/ET00003082.csv",
     "headers_csv": "data/ET00003082_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4924,7 +4934,7 @@
     "page_slug": "universal-soldier-regeneration",
     "csv": "data/ET00004399.csv",
     "headers_csv": "data/ET00004399_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4936,7 +4946,7 @@
     "page_slug": "universal-soldier-day-of-reckoning",
     "csv": "data/ET00012692.csv",
     "headers_csv": "data/ET00012692_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4948,7 +4958,7 @@
     "page_slug": "transformers-age-of-extinction",
     "csv": "data/ET00022714.csv",
     "headers_csv": "data/ET00022714_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4960,7 +4970,7 @@
     "page_slug": "the-hunger-games-mockingjay-part-2",
     "csv": "data/ET00028054.csv",
     "headers_csv": "data/ET00028054_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4972,7 +4982,7 @@
     "page_slug": "spider-man",
     "csv": "data/ET00300238.csv",
     "headers_csv": "data/ET00300238_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4984,7 +4994,7 @@
     "page_slug": "assassins",
     "csv": "data/ET00308210.csv",
     "headers_csv": "data/ET00308210_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -4996,7 +5006,7 @@
     "page_slug": "star-trek-generations",
     "csv": "data/ET00310890.csv",
     "headers_csv": "data/ET00310890_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -5008,7 +5018,7 @@
     "page_slug": "transformers-rise-of-the-beasts",
     "csv": "data/ET00346319.csv",
     "headers_csv": "data/ET00346319_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -5020,7 +5030,7 @@
     "page_slug": "madame-web-10-minute-preview",
     "csv": "data/ET00392053.csv",
     "headers_csv": "data/ET00392053_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -5032,7 +5042,7 @@
     "page_slug": "the-exorcism",
     "csv": "data/ET00397455.csv",
     "headers_csv": "data/ET00397455_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -5044,7 +5054,7 @@
     "page_slug": "bad-boys-legacy-a-retrospective",
     "csv": "data/ET00405638.csv",
     "headers_csv": "data/ET00405638_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -5056,7 +5066,7 @@
     "page_slug": "the-weight",
     "csv": "data/ET00526483.csv",
     "headers_csv": "data/ET00526483_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
