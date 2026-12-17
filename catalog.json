@@ -261,7 +261,7 @@
  },
  "ET00013821": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-17",
   "name": "Snitch",
   "page_slug": "snitch",
   "last_checked": null,
@@ -307,15 +307,30 @@
   "name": "Jurassic World",
   "page_slug": "jurassic-world",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00000154",
+  "languages": [
+   "English"
+  ],
+  "release": "Jun 11, 2015",
+  "book": false
  },
  "ET00026277": {
   "first_seen": "2026-12-17",
   "last_listed": "2026-12-17",
-  "name": "The Hunger Games Catching Fire",
+  "name": "The Hunger Games: Catching Fire",
   "page_slug": "the-hunger-games-catching-fire",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00010589",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Dec 03, 2013",
+  "book": false
  },
  "ET00028054": {
   "first_seen": "2026-12-14",
@@ -434,10 +449,16 @@
  "ET00058799": {
   "first_seen": "2026-12-17",
   "last_listed": "2026-12-17",
-  "name": "Jurassic World Fallen Kingdom",
+  "name": "Jurassic World: Fallen Kingdom",
   "page_slug": "jurassic-world-fallen-kingdom",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00039620",
+  "languages": [
+   "English"
+  ],
+  "release": "Jun 07, 2018",
+  "book": false
  },
  "ET00078437": {
   "first_seen": "2026-11-29",
@@ -462,7 +483,16 @@
   "name": "Morbius",
   "page_slug": "morbius",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00058396",
+  "languages": [
+   "Hindi",
+   "English",
+   "Tamil",
+   "Telugu"
+  ],
+  "release": "Apr 01, 2022",
+  "book": false
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
@@ -750,10 +780,16 @@
  "ET00310790": {
   "first_seen": "2026-12-17",
   "last_listed": "2026-12-17",
-  "name": "Spider Man No Way Home",
+  "name": "Spider-Man: No Way Home",
   "page_slug": "spider-man-no-way-home",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00310691",
+  "languages": [
+   "English"
+  ],
+  "release": "Dec 16, 2021",
+  "book": false
  },
  "ET00310890": {
   "first_seen": "2026-12-14",
@@ -1043,10 +1079,16 @@
  "ET00338079": {
   "first_seen": "2026-12-17",
   "last_listed": "2026-12-17",
-  "name": "Spider Man No Way Home The Extended Version",
+  "name": "Spider-Man : No Way Home  The Extended Version",
   "page_slug": "spider-man-no-way-home-the-extended-version",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00337464",
+  "languages": [
+   "English"
+  ],
+  "release": "Sep 02, 2022",
+  "book": false
  },
  "ET00342623": {
   "first_seen": "2026-12-01",
@@ -1715,6 +1757,14 @@
   "release": "Nov 14, 2025",
   "book": false
  },
+ "ET00439318": {
+  "first_seen": "2026-12-17",
+  "last_listed": "2026-12-17",
+  "name": "Awarapan 2",
+  "page_slug": "awarapan-2",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00439706": {
   "first_seen": "2026-10-24",
   "last_listed": "2026-12-17",
@@ -1865,7 +1915,7 @@
   "release": "Nov 05, 2026",
   "book": true,
   "book_opened": "2026-10-23",
-  "upcoming": "2026-12-16"
+  "upcoming": "2026-12-17"
  },
  "ET00452034": {
   "first_seen": "2026-11-19",
@@ -2504,7 +2554,7 @@
   "page_slug": "jumanji-open-world",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-14"
+  "upcoming": "2026-12-17"
  },
  "ET00494565": {
   "first_seen": "2026-10-24",
@@ -3254,7 +3304,7 @@
   "languages": [
    "Telugu"
   ],
-  "release": "Dec 24, 2026",
+  "release": "Dec 31, 2027",
   "book": false,
   "listed_alert": "2026-12-06"
  },
@@ -5707,7 +5757,7 @@
   "page_slug": "reality",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-16"
+  "upcoming": "2026-12-17"
  },
  "ET00526650": {
   "first_seen": "2026-12-14",
@@ -5786,9 +5836,18 @@
  },
  "ET00526673": {
   "first_seen": "2026-12-16",
-  "last_listed": null,
+  "last_listed": "2026-12-17",
   "name": "Miss Kaalika Missing",
   "page_slug": "miss-kaalika-missing",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-17"
+ },
+ "ET00526677": {
+  "first_seen": "2026-12-17",
+  "last_listed": null,
+  "name": "A2A2A",
+  "page_slug": "a2a2a",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-17"

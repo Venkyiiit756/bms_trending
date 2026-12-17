@@ -3,6 +3,15 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-17
+- added **Awarapan 2** (ET00439318), polled hourly
+- added **A2A2A** (ET00526677), polled hourly
+- **AOT - Aakasamlo Oka Tara** (ET00482388): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Alias Rukmini** (ET00521603): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Arivu** (ET00526280): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Mohabbat** (ET00526650): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-17
 - added **Jurassic World** (ET00024245), polled hourly
 - added **The Hunger Games Catching Fire** (ET00026277), polled hourly
 - added **Jurassic World Fallen Kingdom** (ET00058799), polled hourly

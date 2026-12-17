@@ -1894,7 +1894,7 @@
     "page_slug": "aakasamlo-oka-tara",
     "csv": "data/ET00482388.csv",
     "headers_csv": "data/ET00482388_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-13"
   },
   {
@@ -2261,7 +2261,7 @@
     "page_slug": "alias-rukmini",
     "csv": "data/ET00521603.csv",
     "headers_csv": "data/ET00521603_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-19"
   },
   {
@@ -4463,7 +4463,7 @@
     "page_slug": "arivu",
     "csv": "data/ET00526280.csv",
     "headers_csv": "data/ET00526280_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-09"
   },
   {
@@ -4872,7 +4872,7 @@
     "page_slug": "mohabbat",
     "csv": "data/ET00526650.csv",
     "headers_csv": "data/ET00526650_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-14"
   },
   {
@@ -5189,7 +5189,7 @@
   },
   {
     "key": "et00026277",
-    "name": "The Hunger Games Catching Fire",
+    "name": "The Hunger Games: Catching Fire",
     "eventcode": "ET00026277",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5201,7 +5201,7 @@
   },
   {
     "key": "et00058799",
-    "name": "Jurassic World Fallen Kingdom",
+    "name": "Jurassic World: Fallen Kingdom",
     "eventcode": "ET00058799",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5225,7 +5225,7 @@
   },
   {
     "key": "et00310790",
-    "name": "Spider Man No Way Home",
+    "name": "Spider-Man: No Way Home",
     "eventcode": "ET00310790",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5237,13 +5237,37 @@
   },
   {
     "key": "et00338079",
-    "name": "Spider Man No Way Home The Extended Version",
+    "name": "Spider-Man : No Way Home  The Extended Version",
     "eventcode": "ET00338079",
     "region_code": "HYD",
     "region_slug": "hyderabad",
     "page_slug": "spider-man-no-way-home-the-extended-version",
     "csv": "data/ET00338079.csv",
     "headers_csv": "data/ET00338079_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
+  },
+  {
+    "key": "et00439318",
+    "name": "Awarapan 2",
+    "eventcode": "ET00439318",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "awarapan-2",
+    "csv": "data/ET00439318.csv",
+    "headers_csv": "data/ET00439318_headers.csv",
+    "every": 3600,
+    "added": "2026-12-17"
+  },
+  {
+    "key": "et00526677",
+    "name": "A2A2A",
+    "eventcode": "ET00526677",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "a2a2a",
+    "csv": "data/ET00526677.csv",
+    "headers_csv": "data/ET00526677_headers.csv",
     "every": 3600,
     "added": "2026-12-17"
   }
