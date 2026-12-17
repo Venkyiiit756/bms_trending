@@ -4870,5 +4870,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-17 18:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 5–6 PM (Thu 17 Dec)\n\n1. Eetha: 4.07K\n2. Dune: Part Three: 2.33K\n\n#Eetha #DunePartThree #BoxOffice",
+  "images": [
+   "posts/2026-12-17/1800/1.png",
+   "posts/2026-12-17/1800/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (5–6 PM, Thu 17 Dec), with change against the same hour yesterday: Eetha 4.07K; Dune: Part Three 2.33K",
+   "Table of tickets booked in the hour 5–6 PM on each of the last four days: Eetha Mon 7.9K, Tue 9.33K, Wed —, Thu 4.07K; Dune: Part Three Mon —, Tue —, Wed —, Thu 2.33K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
