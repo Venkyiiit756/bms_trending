@@ -224,3 +224,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-17 13:34:06+05:30,Idupu Kayitham,1_hour,2.48K,2.48K tickets booked in last 1 hour,2026-12-17 12:38:04+05:30,change,2026-12-17 13:34:06+05:30
 2026-12-17 14:29:07+05:30,Idupu Kayitham,1_hour,2.68K,2.68K tickets booked in last 1 hour,2026-12-17 13:34:06+05:30,change,2026-12-17 14:29:07+05:30
 2026-12-17 15:26:43+05:30,Idupu Kayitham,1_hour,2.24K,2.24K tickets booked in last 1 hour,2026-12-17 14:29:07+05:30,change,2026-12-17 15:26:43+05:30
+2026-12-17 16:27:12+05:30,Idupu Kayitham,1_hour,2.22K,2.22K tickets booked in last 1 hour,2026-12-17 15:26:43+05:30,change,2026-12-17 16:27:12+05:30
