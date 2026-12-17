@@ -4936,5 +4936,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-17 23:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 10–11 PM (Thu 17 Dec)\n\n1. Avengers Doomsday Msinfinity Vsn 3d: 44.73K\n2. Eetha: 3.95K\n3. Dune: Part Three: 2.91K\n\n#AvengersDoomsdayMsinfinityVsn3d #Eetha #BoxOffice",
+  "images": [
+   "posts/2026-12-17/2300/1.png",
+   "posts/2026-12-17/2300/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (10–11 PM, Thu 17 Dec), with change against the same hour yesterday: Avengers Doomsday Msinfinity Vsn 3d 44.73K; Eetha 3.95K; Dune: Part Three 2.91K",
+   "Line chart of tickets booked in the last hour for Avengers Doomsday Msinfinity Vsn 3d through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
