@@ -2609,7 +2609,7 @@
     "page_slug": "yeh-prem-mol-liya",
     "csv": "data/ET00496261.csv",
     "headers_csv": "data/ET00496261_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-25"
   },
   {
@@ -4091,7 +4091,7 @@
     "page_slug": "train",
     "csv": "data/ET00522201.csv",
     "headers_csv": "data/ET00522201_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-03"
   },
   {

@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-17
+- **Yeh Prem Mol Liya** (ET00496261): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Train** (ET00522201): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-17
 - **Above the Below** (ET00526500): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Zack Snyder`s Justice League** (ET00047164): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **The Heist Of The Century** (ET00300013): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
