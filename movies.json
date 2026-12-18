@@ -5377,5 +5377,17 @@
     "headers_csv": "data/ET00524961_headers.csv",
     "every": 3600,
     "added": "2026-12-18"
+  },
+  {
+    "key": "et00509640",
+    "name": "Rohini Aarane Taragathi",
+    "eventcode": "ET00509640",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "rohini-aarane-taragathi",
+    "csv": "data/ET00509640.csv",
+    "headers_csv": "data/ET00509640_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
   }
 ]
