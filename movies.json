@@ -5076,7 +5076,7 @@
     "page_slug": "jaathakan",
     "csv": "data/ET00526661.csv",
     "headers_csv": "data/ET00526661_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-15"
   },
   {
@@ -5088,7 +5088,7 @@
     "page_slug": "kahi-dena-maya-hoge",
     "csv": "data/ET00526662.csv",
     "headers_csv": "data/ET00526662_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-15"
   },
   {
@@ -5100,7 +5100,7 @@
     "page_slug": "reality",
     "csv": "data/ET00526620.csv",
     "headers_csv": "data/ET00526620_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-15"
   },
   {
@@ -5270,5 +5270,113 @@
     "headers_csv": "data/ET00526677_headers.csv",
     "every": 3600,
     "added": "2026-12-17"
+  },
+  {
+    "key": "et00300504",
+    "name": "Minus One",
+    "eventcode": "ET00300504",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "minus-one",
+    "csv": "data/ET00300504.csv",
+    "headers_csv": "data/ET00300504_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00482656",
+    "name": "Moonwalk (2026)",
+    "eventcode": "ET00482656",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "moonwalk-2026",
+    "csv": "data/ET00482656.csv",
+    "headers_csv": "data/ET00482656_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00488145",
+    "name": "Familywala",
+    "eventcode": "ET00488145",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "familywala",
+    "csv": "data/ET00488145.csv",
+    "headers_csv": "data/ET00488145_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00488629",
+    "name": "Tamma Sukhagamana Bayasuva",
+    "eventcode": "ET00488629",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "tamma-sukhagamana-bayasuva",
+    "csv": "data/ET00488629.csv",
+    "headers_csv": "data/ET00488629_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00503238",
+    "name": "Bike Ambulance Dada",
+    "eventcode": "ET00503238",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "bike-ambulance-dada",
+    "csv": "data/ET00503238.csv",
+    "headers_csv": "data/ET00503238_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00518465",
+    "name": "Raawadi",
+    "eventcode": "ET00518465",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "raawadi",
+    "csv": "data/ET00518465.csv",
+    "headers_csv": "data/ET00518465_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00523871",
+    "name": "Thagappan",
+    "eventcode": "ET00523871",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "thagappan",
+    "csv": "data/ET00523871.csv",
+    "headers_csv": "data/ET00523871_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00524933",
+    "name": "Athimanoharam",
+    "eventcode": "ET00524933",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "athimanoharam",
+    "csv": "data/ET00524933.csv",
+    "headers_csv": "data/ET00524933_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
+  },
+  {
+    "key": "et00524961",
+    "name": "Anna From Mexico",
+    "eventcode": "ET00524961",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "anna-from-mexico",
+    "csv": "data/ET00524961.csv",
+    "headers_csv": "data/ET00524961_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
   }
 ]

@@ -2,6 +2,21 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-18
+- added **Minus One** (ET00300504), polled hourly
+- added **Moonwalk (2026)** (ET00482656), polled hourly
+- added **Familywala** (ET00488145), polled hourly
+- added **Tamma Sukhagamana Bayasuva** (ET00488629), polled hourly
+- added **Bike Ambulance Dada** (ET00503238), polled hourly
+- added **Raawadi** (ET00518465), polled hourly
+- added **Thagappan** (ET00523871), polled hourly
+- added **Athimanoharam** (ET00524933), polled hourly
+- added **Anna From Mexico** (ET00524961), polled hourly
+- **Jaathakan** (ET00526661): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Kahi Dena Maya Hoge** (ET00526662): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Reality** (ET00526620): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-17
 - added **Awarapan 2** (ET00439318), polled hourly
 - added **A2A2A** (ET00526677), polled hourly
