@@ -4792,5 +4792,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-18 20:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 7–8 PM (Fri 18 Dec)\n\n1. Athimanoharam: 21.02K\n2. Dune: Part Three: 3.32K (▲17% vs Thu)\n\n#Athimanoharam #DunePartThree #BoxOffice",
+  "images": [
+   "posts/2026-12-18/2000/1.png",
+   "posts/2026-12-18/2000/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (7–8 PM, Fri 18 Dec), with change against the same hour yesterday: Athimanoharam 21.02K; Dune: Part Three 3.32K, ▲17% vs yesterday",
+   "Line chart of tickets booked in the last hour for Athimanoharam through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
