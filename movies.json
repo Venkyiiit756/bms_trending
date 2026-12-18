@@ -3380,8 +3380,7 @@
     "csv": "data/ET00006899.csv",
     "headers_csv": "data/ET00006899_headers.csv",
     "every": 21600,
-    "added": "2026-11-28",
-    "paused": true
+    "added": "2026-11-28"
   },
   {
     "key": "et00013821",

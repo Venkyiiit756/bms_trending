@@ -92,7 +92,7 @@
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Charlie`s Angels",
   "page_slug": "charlies-angels",
   "last_checked": null,
@@ -216,7 +216,7 @@
  },
  "ET00006899": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-08",
+  "last_listed": "2026-12-18",
   "name": "Hanna",
   "page_slug": "hanna",
   "last_checked": null,
@@ -261,7 +261,7 @@
  },
  "ET00013821": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Snitch",
   "page_slug": "snitch",
   "last_checked": null,
@@ -366,7 +366,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -510,7 +510,7 @@
  },
  "ET00087951": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Patriot Games",
   "page_slug": "patriot-games",
   "last_checked": null,
@@ -621,7 +621,13 @@
   "page_slug": "minus-one",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-18"
+  "upcoming": "2026-12-18",
+  "group": "EG00300496",
+  "languages": [
+   "Kannada"
+  ],
+  "release": "Dec 24, 2026",
+  "book": false
  },
  "ET00302176": {
   "first_seen": "2026-12-03",
@@ -1073,7 +1079,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -1541,7 +1547,7 @@
  },
  "ET00413291": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Gladiator II",
   "page_slug": "gladiator-ii",
   "last_checked": null,
@@ -1573,7 +1579,7 @@
  },
  "ET00419530": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Mission: Impossible - The Final Reckoning",
   "page_slug": "mission-impossible-the-final-reckoning",
   "last_checked": null,
@@ -1833,7 +1839,7 @@
   "name": "Spider-Man: Brand New Day",
   "page_slug": "spider-man-brand-new-day",
   "first_seen": "2026-10-18",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "last_checked": "2026-12-17",
   "figure": "none",
   "group": "EG00445652",
@@ -2025,10 +2031,13 @@
   "upcoming": "2026-12-18",
   "group": "EG00453178",
   "languages": [
-   "Hindi"
+   "Hindi",
+   "Telugu",
+   "Tamil"
   ],
   "release": "Dec 24, 2026",
-  "book": false
+  "book": true,
+  "book_opened": "2026-12-18"
  },
  "ET00456314": {
   "first_seen": "2026-11-27",
@@ -2287,7 +2296,7 @@
  },
  "ET00476556": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Turbulence",
   "page_slug": "turbulence",
   "last_checked": null,
@@ -2630,7 +2639,7 @@
  },
  "ET00496180": {
   "first_seen": "2026-11-17",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "The Hunger Games: Sunrise on the Reaping",
   "page_slug": "the-hunger-games-sunrise-on-the-reaping",
   "last_checked": null,
@@ -2681,7 +2690,7 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-18",
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-18",
   "figure": "none",
   "group": "EG00494473",
   "languages": [
@@ -3042,7 +3051,7 @@
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-18",
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,
@@ -3544,7 +3553,7 @@
   "page_slug": "ramayana-telugu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-18",
+  "upcoming": "2026-12-18",
   "group": "EG00449671"
  },
  "ET00518333": {
