@@ -4,3 +4,5 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-18 09:25:55+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-18 10:21:40+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-18 11:16:40+05:30,,error,200,no trending widget in response (failure 1),,error,
+2026-12-18 12:11:39+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-18 12:17:40+05:30,,error,200,no trending widget in response (failure 1),,error,
