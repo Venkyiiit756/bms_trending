@@ -479,3 +479,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-18 08:31:24+05:30,Eetha,24_hours,78.4K,78.4K tickets booked in last 24 hours,2026-12-18 07:35:31+05:30,change,2026-12-18 08:31:24+05:30
 2026-12-18 09:27:55+05:30,,error,429,HTTP 429 (failure 1),,error,
 2026-12-18 09:31:05+05:30,Eetha,1_hour,1.91K,1.91K tickets booked in last 1 hour,2026-12-18 08:31:24+05:30,change,2026-12-18 09:31:05+05:30
+2026-12-18 10:26:20+05:30,Eetha,1_hour,3.26K,3.26K tickets booked in last 1 hour,2026-12-18 09:31:05+05:30,change,2026-12-18 10:26:20+05:30
