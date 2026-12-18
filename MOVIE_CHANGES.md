@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-18
+- added **G2 (Goodachari 2)** (ET00092396), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-18
 - added **Rohini Aarane Taragathi** (ET00509640), polled hourly
 - note: still above the 80 requests/hour budget after demotions
 

@@ -522,6 +522,15 @@
   "release": "Jun 05, 1992",
   "book": false
  },
+ "ET00092396": {
+  "first_seen": "2026-12-18",
+  "last_listed": null,
+  "name": "G2 (Goodachari 2)",
+  "page_slug": "g2-goodachari-2",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-18"
+ },
  "ET00099589": {
   "first_seen": "2026-11-28",
   "last_listed": "2026-12-17",
@@ -822,7 +831,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -1170,7 +1179,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-18",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -2217,7 +2226,7 @@
   "page_slug": "varanasi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-17",
+  "upcoming": "2026-12-18",
   "group": "EG00468658",
   "languages": [
    "Telugu"

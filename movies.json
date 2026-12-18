@@ -5389,5 +5389,17 @@
     "headers_csv": "data/ET00509640_headers.csv",
     "every": 3600,
     "added": "2026-12-18"
+  },
+  {
+    "key": "et00092396",
+    "name": "G2 (Goodachari 2)",
+    "eventcode": "ET00092396",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "g2-goodachari-2",
+    "csv": "data/ET00092396.csv",
+    "headers_csv": "data/ET00092396_headers.csv",
+    "every": 3600,
+    "added": "2026-12-18"
   }
 ]
