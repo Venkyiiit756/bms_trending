@@ -1,199 +1,5 @@
 [
  {
-  "slot": "2026-11-17 08:00",
-  "text": "🎟️ Busiest hour on BookMyShow, Mon 16 Nov\n\n1. Ramayana: 31.32K (1–2 PM)\n2. Scene: 4.1K (6–7 PM)\n3. Bouma: 1.82K (6–7 PM)\n4. DNK: 1.01K (8:30–9:30 PM)\n\n#BoxOffice",
-  "images": [
-   "posts/2026-11-17/0800/2.png"
-  ],
-  "alt": [
-   "Table of each movie's busiest hour on Mon 16 Nov: Ramayana 31.32K (1–2 PM); Scene 4.1K (6–7 PM); Bouma 1.82K (6–7 PM); DNK 1.01K (8:30–9:30 PM)"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 10:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 9–10 AM (Tue 17 Nov)\n\n1. Ramayana: 12.14K (▼22% vs Mon)\n2. Scene: 1.37K (▲4% vs Mon)\n\n#Ramayana #Scene #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1000/1.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (9–10 AM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 12.14K, ▼22% vs yesterday; Scene 1.37K, ▲4% vs yesterday"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 11:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 10–11 AM (Tue 17 Nov)\n\n1. Ramayana: 18.66K (▼20% vs Mon)\n2. Scene: 2.48K (▲5% vs Mon)\n\n#Ramayana #Scene #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1100/1.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (10–11 AM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 18.66K, ▼20% vs yesterday; Scene 2.48K, ▲5% vs yesterday"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 12:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 11 AM–12 PM (Tue 17 Nov)\n\n1. Ramayana: 21.03K (▼22% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 6.81K\n3. Scene: 2.66K (▼5% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1200/1.png",
-   "posts/2026-11-17/1200/2.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (11 AM–12 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 21.03K, ▼22% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 6.81K; Scene 2.66K, ▼5% vs yesterday",
-   "Table of tickets booked in the hour 11 AM–12 PM on each of the last four days: Ramayana Sat 64.18K, Sun 58.98K, Mon 27.06K, Tue 21.03K; Avengers Doomsday… Sat —, Sun —, Mon —, Tue 6.81K; Scene Sat 12.09K, Sun 11.71K, Mon 2.79K, Tue 2.66K"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 13:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 12–1 PM (Tue 17 Nov)\n\n1. Ramayana: 22.28K (▼24% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 8.97K\n3. Scene: 2.54K (▼20% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1300/1.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (12–1 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 22.28K, ▼24% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 8.97K; Scene 2.54K, ▼20% vs yesterday"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 14:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 1–2 PM (Tue 17 Nov)\n\n1. Ramayana: 22.97K (▼23% vs Mon)\n2. Scene: 2.93K (▼15% vs Mon)\n\n#Ramayana #Scene #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1400/1.png",
-   "posts/2026-11-17/1400/2.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (1–2 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 22.97K, ▼23% vs yesterday; Scene 2.93K, ▼15% vs yesterday",
-   "Line chart of tickets booked in the last hour for Ramayana through the day, today against yesterday."
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 15:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 2–3 PM (Tue 17 Nov)\n\n1. Ramayana: 23.86K (▼19% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 9.4K\n3. Scene: 3.19K (▼13% vs Mon)\n4. Bouma: 1.06K\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1500/1.png",
-   "posts/2026-11-17/1500/2.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (2–3 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 23.86K, ▼19% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 9.4K; Scene 3.19K, ▼13% vs yesterday; Bouma 1.06K",
-   "Table of tickets booked in the hour 2–3 PM on each of the last four days: Ramayana Sat 60.43K, Sun 48.87K, Mon 29.44K, Tue 23.86K; Avengers Doomsday… Sat —, Sun —, Mon —, Tue 9.4K; Scene Sat 12.19K, Sun 10.91K, Mon 3.68K, Tue 3.19K; Bouma Sat —, Sun —, Mon —, Tue 1.06K"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 16:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 3–4 PM (Tue 17 Nov)\n\n1. Ramayana: 19.74K (▼25% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 8.09K\n3. Scene: 2.74K (▼14% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1600/1.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (3–4 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 19.74K, ▼25% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 8.09K; Scene 2.74K, ▼14% vs yesterday"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 17:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 4–5 PM (Tue 17 Nov)\n\n1. Ramayana: 20.19K (▼17% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 6.96K\n3. Scene: 2.61K (▼13% vs Mon)\n4. Bouma: 1.03K\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1700/1.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (4–5 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 20.19K, ▼17% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 6.96K; Scene 2.61K, ▼13% vs yesterday; Bouma 1.03K"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 18:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 5–6 PM (Tue 17 Nov)\n\n1. Ramayana: 21.71K (▼19% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 7.28K\n3. Scene: 3.11K (0% vs Mon)\n4. Bouma: 1.23K\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1800/1.png",
-   "posts/2026-11-17/1800/2.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (5–6 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 21.71K, ▼19% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 7.28K; Scene 3.11K, 0% vs yesterday; Bouma 1.23K",
-   "Table of tickets booked in the hour 5–6 PM on each of the last four days: Ramayana Sat —, Sun 35.21K, Mon 26.68K, Tue 21.71K; Avengers Doomsday… Sat —, Sun —, Mon —, Tue 7.28K; Scene Sat —, Sun 8.3K, Mon 3.1K, Tue 3.11K; Bouma Sat 1.98K, Sun 1.94K, Mon —, Tue 1.23K"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 19:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 6–7 PM (Tue 17 Nov)\n\n1. Ramayana: 21.62K (▼19% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 7.93K\n3. Scene: 3.51K (▼14% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/1900/1.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (6–7 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 21.62K, ▼19% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 7.93K; Scene 3.51K, ▼14% vs yesterday"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 20:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 7–8 PM (Tue 17 Nov)\n\n1. Ramayana: 21.28K (▼17% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 7.01K\n3. Scene: 3.25K (▼9% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/2000/1.png",
-   "posts/2026-11-17/2000/2.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (7–8 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 21.28K, ▼17% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 7.01K; Scene 3.25K, ▼9% vs yesterday",
-   "Line chart of tickets booked in the last hour for Ramayana through the day, today against yesterday."
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 21:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 8–9 PM (Tue 17 Nov)\n\n1. Ramayana: 21.27K (▼19% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 7.49K\n3. Scene: 2.69K (▼15% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/2100/1.png",
-   "posts/2026-11-17/2100/2.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (8–9 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 21.27K, ▼19% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 7.49K; Scene 2.69K, ▼15% vs yesterday",
-   "Table of tickets booked in the hour 8–9 PM on each of the last four days: Ramayana Sat 55.55K, Sun 26.34K, Mon 26.2K, Tue 21.27K; Avengers Doomsday… Sat —, Sun —, Mon —, Tue 7.49K; Scene Sat 13.12K, Sun 5.1K, Mon 3.15K, Tue 2.69K"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 22:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 9–10 PM (Tue 17 Nov)\n\n1. Ramayana: 21.52K (▼14% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 11.85K\n3. Scene: 2.79K (▼20% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/2200/1.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (9–10 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 21.52K, ▼14% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 11.85K; Scene 2.79K, ▼20% vs yesterday"
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
-  "slot": "2026-11-17 23:00",
-  "text": "🎟️ Tickets booked on BookMyShow, 10–11 PM (Tue 17 Nov)\n\n1. Ramayana: 14.42K (▼21% vs Mon)\n2. Avengers Doomsday Msinfinity Vsn 3d: 8.94K\n3. Scene: 1.83K (▼39% vs Mon)\n\n#Ramayana #AvengersDoomsdayMsinfinityVsn3d #BoxOffice",
-  "images": [
-   "posts/2026-11-17/2300/1.png",
-   "posts/2026-11-17/2300/2.png"
-  ],
-  "alt": [
-   "Table of tickets booked on BookMyShow in the last hour (10–11 PM, Tue 17 Nov), with change against the same hour yesterday: Ramayana 14.42K, ▼21% vs yesterday; Avengers Doomsday Msinfinity Vsn 3d 8.94K; Scene 1.83K, ▼39% vs yesterday",
-   "Line chart of tickets booked in the last hour for Ramayana through the day, today against yesterday."
-  ],
-  "status": "kit",
-  "tweet": null
- },
- {
   "slot": "2026-11-18 08:00",
   "text": "🎟️ Tickets booked on BookMyShow, 7–8 AM (Wed 18 Nov)\n\n1. Om Operation Mole (Telugu): 2.84K\n2. Ramayana: 2.67K\n3. Avengers Doomsday Msinfinity Vsn 3d: 1.6K\n\n#OmOperationMole #Ramayana #BoxOffice",
   "images": [
@@ -4947,6 +4753,18 @@
   "alt": [
    "Table of tickets booked on BookMyShow in the last hour (10–11 PM, Thu 17 Dec), with change against the same hour yesterday: Avengers Doomsday Msinfinity Vsn 3d 44.73K; Eetha 3.95K; Dune: Part Three 2.91K",
    "Line chart of tickets booked in the last hour for Avengers Doomsday Msinfinity Vsn 3d through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
+ },
+ {
+  "slot": "2026-12-18 08:00",
+  "text": "🎟️ Busiest hour on BookMyShow, Thu 17 Dec\n\n1. Avengers Doomsday Msinfinity Vsn 3d: 53.93K (11 AM–12 PM)\n2. Eetha: 5.24K (11 AM–12 PM)\n3. Dune: Part Three: 2.98K (8:30–9:30 PM)\n4. Idupu Kayitham: 2.96K (5–6 PM)\n5. Love Bite: 1.5K (8–9 PM)\n\n#BoxOffice",
+  "images": [
+   "posts/2026-12-18/0800/2.png"
+  ],
+  "alt": [
+   "Table of each movie's busiest hour on Thu 17 Dec: Avengers Doomsday Msinfinity Vsn 3d 53.93K (11 AM–12 PM); Eetha 5.24K (11 AM–12 PM); Dune: Part Three 2.98K (8:30–9:30 PM); Idupu Kayitham 2.96K (5–6 PM); Love Bite 1.5K (8–9 PM); Mayan - Beyond The Shadows 1.29K (7–8 PM)"
   ],
   "status": "kit",
   "tweet": null
