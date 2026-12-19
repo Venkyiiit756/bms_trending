@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-19
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-19
 - **ENE Repeat** (ET00506990): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Carol Doda Topless at the Condor** (ET00438379): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Miss Kaalika Missing** (ET00526673): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
