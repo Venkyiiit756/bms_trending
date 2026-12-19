@@ -4756,5 +4756,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-19 23:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 10–11 PM (Sat 19 Dec)\n\n1. Eetha: 6.9K (▲28% vs Fri)\n2. Athimanoharam: 3.42K\n\n#Eetha #Athimanoharam #BoxOffice",
+  "images": [
+   "posts/2026-12-19/2300/1.png",
+   "posts/2026-12-19/2300/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (10–11 PM, Sat 19 Dec), with change against the same hour yesterday: Eetha 6.9K, ▲28% vs yesterday; Athimanoharam 3.42K",
+   "Line chart of tickets booked in the last hour for Eetha through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
