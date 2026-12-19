@@ -736,3 +736,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-19 14:28:35+05:30,Sadhak Bamakhyapa,24_hours,8.48K,8.48K tickets booked in last 24 hours,2026-12-19 13:31:30+05:30,change,2026-12-19 14:28:35+05:30
 2026-12-19 15:23:35+05:30,Sadhak Bamakhyapa,24_hours,8.85K,8.85K tickets booked in last 24 hours,2026-12-19 14:28:35+05:30,change,2026-12-19 15:23:35+05:30
 2026-12-19 16:21:22+05:30,Sadhak Bamakhyapa,24_hours,9.1K,9.1K tickets booked in last 24 hours,2026-12-19 15:23:35+05:30,change,2026-12-19 16:21:22+05:30
+2026-12-19 17:25:30+05:30,Sadhak Bamakhyapa,24_hours,9.09K,9.09K tickets booked in last 24 hours,2026-12-19 16:21:22+05:30,change,2026-12-19 17:25:30+05:30
