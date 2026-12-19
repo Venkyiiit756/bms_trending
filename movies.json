@@ -1134,7 +1134,8 @@
     "csv": "data/ET00506990.csv",
     "headers_csv": "data/ET00506990_headers.csv",
     "every": 21600,
-    "added": "2026-10-29"
+    "added": "2026-10-29",
+    "paused": true
   },
   {
     "key": "et00524390",
@@ -5111,7 +5112,7 @@
     "page_slug": "carol-doda-topless-at-the-condor",
     "csv": "data/ET00438379.csv",
     "headers_csv": "data/ET00438379_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-16"
   },
   {
@@ -5135,7 +5136,7 @@
     "page_slug": "miss-kaalika-missing",
     "csv": "data/ET00526673.csv",
     "headers_csv": "data/ET00526673_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-16"
   },
   {
@@ -5147,7 +5148,7 @@
     "page_slug": "kshanam-oka-maranam",
     "csv": "data/ET00526669.csv",
     "headers_csv": "data/ET00526669_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-16"
   },
   {
@@ -5159,7 +5160,7 @@
     "page_slug": "tholi-prema-katha",
     "csv": "data/ET00526670.csv",
     "headers_csv": "data/ET00526670_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-16"
   },
   {
