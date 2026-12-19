@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-19T20:12+05:30",
- "as_of": "Sat 19 Dec 8:00 PM",
+ "generated_at": "2026-12-20T00:16+05:30",
+ "as_of": "Sun 20 Dec 12:00 AM",
  "mode": "template",
  "model": null,
- "headline": "No hourly forecast is available right now.",
- "bullets": [],
- "watch": [],
+ "headline": "Eetha is expected to see about 2.4K tickets in 12–1 AM (range 2.1K to 2.7K).",
+ "bullets": [
+  "Eetha: 2.4K expected in 12–1 AM."
+ ],
+ "watch": [
+  "Tomorrow is Sunday: weekend.",
+  "Signals (ratings, reviews, word of mouth) lean this film's forecast by -4%."
+ ],
  "usage": null
 }
