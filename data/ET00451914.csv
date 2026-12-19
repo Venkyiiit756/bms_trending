@@ -2493,3 +2493,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-19 21:09:41+05:30,Ramayana,24_hours,13.56K,13.56K tickets booked in last 24 hours,2026-12-19 19:05:01+05:30,change,2026-12-19 21:09:41+05:30
 2026-12-19 23:06:28+05:30,Ramayana,24_hours,13.68K,13.68K tickets booked in last 24 hours,2026-12-19 21:09:41+05:30,change,2026-12-19 23:06:28+05:30
 2026-12-20 00:59:14+05:30,Ramayana,24_hours,13.81K,13.81K tickets booked in last 24 hours,2026-12-19 23:06:28+05:30,change,2026-12-20 00:59:14+05:30
+2026-12-20 01:55:52+05:30,Ramayana,24_hours,13.82K,13.82K tickets booked in last 24 hours,2026-12-20 00:59:14+05:30,change,2026-12-20 01:55:52+05:30
