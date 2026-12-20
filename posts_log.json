@@ -4676,5 +4676,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-20 18:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 5–6 PM (Sun 20 Dec)\n\n1. Eetha: 5.87K\n2. Idupu Kayitham: 5.32K\n3. Mayan - Beyond The Shadows: 1.52K\n\n#Eetha #IdupuKayitham #BoxOffice",
+  "images": [
+   "posts/2026-12-20/1800/1.png",
+   "posts/2026-12-20/1800/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (5–6 PM, Sun 20 Dec), with change against the same hour yesterday: Eetha 5.87K; Idupu Kayitham 5.32K; Mayan - Beyond The Shadows 1.52K",
+   "Table of tickets booked in the hour 5–6 PM on each of the last four days: Eetha Thu 4.07K, Fri —, Sat —, Sun 5.87K; Idupu Kayitham Thu —, Fri —, Sat —, Sun 5.32K; Mayan - Beyond The… Thu —, Fri —, Sat —, Sun 1.52K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
