@@ -167,3 +167,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-21 02:55:49+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-21 02:58:19+05:30,Dune: Part Three,24_hours,55.7K,55.7K tickets booked in last 24 hours,2026-12-21 02:00:49+05:30,change,2026-12-21 02:58:19+05:30
 2026-12-21 03:40:11+05:30,Dune: Part Three,24_hours,55.64K,55.64K tickets booked in last 24 hours,2026-12-21 02:58:19+05:30,change,2026-12-21 03:40:11+05:30
+2026-12-21 03:55:15+05:30,Dune: Part Three,24_hours,55.64K,55.64K tickets booked in last 24 hours,,heartbeat,
