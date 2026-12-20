@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-20
+- added **Irandu Vaanam** (ET00518849), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-20
 - added **Golmaal 5** (ET00118953), polled hourly
 - added **January 12, Vidudala** (ET00519985), polled hourly
 - added **Imbu** (ET00526709), polled hourly

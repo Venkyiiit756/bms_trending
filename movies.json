@@ -5438,5 +5438,17 @@
     "headers_csv": "data/ET00526709_headers.csv",
     "every": 3600,
     "added": "2026-12-20"
+  },
+  {
+    "key": "et00518849",
+    "name": "Irandu Vaanam",
+    "eventcode": "ET00518849",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "irandu-vaanam",
+    "csv": "data/ET00518849.csv",
+    "headers_csv": "data/ET00518849_headers.csv",
+    "every": 3600,
+    "added": "2026-12-20"
   }
 ]

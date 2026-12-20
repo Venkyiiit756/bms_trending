@@ -572,7 +572,13 @@
   "page_slug": "golmaal-5",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-20"
+  "upcoming": "2026-12-20",
+  "group": "EG00094711",
+  "languages": [
+   "Hindi"
+  ],
+  "release": "Jan 08, 2027",
+  "book": false
  },
  "ET00122112": {
   "first_seen": "2026-12-03",
@@ -3158,7 +3164,7 @@
   "page_slug": "rohini-aarane-taragathi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-19"
+  "upcoming": "2026-12-20"
  },
  "ET00509728": {
   "first_seen": "2026-12-09",
@@ -3695,6 +3701,15 @@
   "last_listed": null,
   "last_checked": "2026-12-20",
   "figure": "none"
+ },
+ "ET00518849": {
+  "first_seen": "2026-12-20",
+  "last_listed": null,
+  "name": "Irandu Vaanam",
+  "page_slug": "irandu-vaanam",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-20"
  },
  "ET00518916": {
   "first_seen": "2026-10-22",
@@ -5963,7 +5978,7 @@
   "page_slug": "tholi-prema-katha",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-16",
+  "upcoming": "2026-12-20",
   "group": "EG00529934",
   "languages": [
    "Telugu"
