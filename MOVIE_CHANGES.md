@@ -2,6 +2,24 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-20
+- added **Golmaal 5** (ET00118953), polled hourly
+- added **January 12, Vidudala** (ET00519985), polled hourly
+- added **Imbu** (ET00526709), polled hourly
+- **MaatruBhumi: May War Rest in Peace** (ET00452351): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Makkal Kaavalan** (ET00519986): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Mohabbat** (ET00526650): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Maze** (ET00526656): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Jurassic World** (ET00024245): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Hunger Games: Catching Fire** (ET00026277): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Jurassic World: Fallen Kingdom** (ET00058799): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Morbius** (ET00078838): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Spider-Man: No Way Home** (ET00310790): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Spider-Man : No Way Home  The Extended Version** (ET00338079): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Awarapan 2** (ET00439318): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **A2A2A** (ET00526677): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-19
 - note: still above the 80 requests/hour budget after demotions
 

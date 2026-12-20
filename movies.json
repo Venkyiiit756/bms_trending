@@ -1721,7 +1721,7 @@
     "page_slug": "maatrubhumi-may-war-rest-in-peace",
     "csv": "data/ET00452351.csv",
     "headers_csv": "data/ET00452351_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-07"
   },
   {
@@ -2771,7 +2771,7 @@
     "page_slug": "makkal-kaavalan",
     "csv": "data/ET00519986.csv",
     "headers_csv": "data/ET00519986_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-27"
   },
   {
@@ -4872,7 +4872,7 @@
     "page_slug": "mohabbat",
     "csv": "data/ET00526650.csv",
     "headers_csv": "data/ET00526650_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -5172,7 +5172,7 @@
     "page_slug": "the-maze",
     "csv": "data/ET00526656.csv",
     "headers_csv": "data/ET00526656_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-16"
   },
   {
@@ -5184,7 +5184,7 @@
     "page_slug": "jurassic-world",
     "csv": "data/ET00024245.csv",
     "headers_csv": "data/ET00024245_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5196,7 +5196,7 @@
     "page_slug": "the-hunger-games-catching-fire",
     "csv": "data/ET00026277.csv",
     "headers_csv": "data/ET00026277_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5208,7 +5208,7 @@
     "page_slug": "jurassic-world-fallen-kingdom",
     "csv": "data/ET00058799.csv",
     "headers_csv": "data/ET00058799_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5220,7 +5220,7 @@
     "page_slug": "morbius",
     "csv": "data/ET00078838.csv",
     "headers_csv": "data/ET00078838_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5232,7 +5232,7 @@
     "page_slug": "spider-man-no-way-home",
     "csv": "data/ET00310790.csv",
     "headers_csv": "data/ET00310790_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5244,7 +5244,7 @@
     "page_slug": "spider-man-no-way-home-the-extended-version",
     "csv": "data/ET00338079.csv",
     "headers_csv": "data/ET00338079_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5256,7 +5256,7 @@
     "page_slug": "awarapan-2",
     "csv": "data/ET00439318.csv",
     "headers_csv": "data/ET00439318_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5268,7 +5268,7 @@
     "page_slug": "a2a2a",
     "csv": "data/ET00526677.csv",
     "headers_csv": "data/ET00526677_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-17"
   },
   {
@@ -5402,5 +5402,41 @@
     "headers_csv": "data/ET00092396_headers.csv",
     "every": 3600,
     "added": "2026-12-18"
+  },
+  {
+    "key": "et00118953",
+    "name": "Golmaal 5",
+    "eventcode": "ET00118953",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "golmaal-5",
+    "csv": "data/ET00118953.csv",
+    "headers_csv": "data/ET00118953_headers.csv",
+    "every": 3600,
+    "added": "2026-12-20"
+  },
+  {
+    "key": "et00519985",
+    "name": "January 12, Vidudala",
+    "eventcode": "ET00519985",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "january-12-vidudala",
+    "csv": "data/ET00519985.csv",
+    "headers_csv": "data/ET00519985_headers.csv",
+    "every": 3600,
+    "added": "2026-12-20"
+  },
+  {
+    "key": "et00526709",
+    "name": "Imbu",
+    "eventcode": "ET00526709",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "imbu",
+    "csv": "data/ET00526709.csv",
+    "headers_csv": "data/ET00526709_headers.csv",
+    "every": 3600,
+    "added": "2026-12-20"
   }
 ]
