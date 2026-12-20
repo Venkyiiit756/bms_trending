@@ -502,3 +502,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-20 05:24:22+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-20 05:28:38+05:30,Vrushakarma,24_hours,7.75K,7.75K tickets booked in last 24 hours,2026-12-20 04:20:49+05:30,change,2026-12-20 05:28:38+05:30
 2026-12-20 06:24:09+05:30,Vrushakarma,24_hours,7.75K,7.75K tickets booked in last 24 hours,,heartbeat,
+2026-12-20 07:19:09+05:30,Vrushakarma,24_hours,7.75K,7.75K tickets booked in last 24 hours,,heartbeat,
