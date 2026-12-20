@@ -4884,7 +4884,7 @@
     "page_slug": "kabhi-khushi-kabhie-gham",
     "csv": "data/ET00003004.csv",
     "headers_csv": "data/ET00003004_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-14"
   },
   {
@@ -5448,6 +5448,18 @@
     "page_slug": "irandu-vaanam",
     "csv": "data/ET00518849.csv",
     "headers_csv": "data/ET00518849_headers.csv",
+    "every": 3600,
+    "added": "2026-12-20"
+  },
+  {
+    "key": "et00526469",
+    "name": "Avira",
+    "eventcode": "ET00526469",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "avira",
+    "csv": "data/ET00526469.csv",
+    "headers_csv": "data/ET00526469_headers.csv",
     "every": 3600,
     "added": "2026-12-20"
   }

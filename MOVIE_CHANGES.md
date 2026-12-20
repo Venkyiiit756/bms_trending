@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-20
+- added **Avira** (ET00526469), polled hourly
+- **Kabhi Khushi Kabhie Gham** (ET00003004): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-20
 - added **Irandu Vaanam** (ET00518849), polled hourly
 - note: still above the 80 requests/hour budget after demotions
 

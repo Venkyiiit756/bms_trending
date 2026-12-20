@@ -3850,7 +3850,7 @@
  },
  "ET00519984": {
   "first_seen": "2026-11-18",
-  "last_listed": null,
+  "last_listed": "2026-12-20",
   "name": "Dada",
   "page_slug": "dada",
   "last_checked": null,
@@ -5589,6 +5589,15 @@
   "book": true,
   "book_opened": "2026-12-10"
  },
+ "ET00526469": {
+  "first_seen": "2026-12-20",
+  "last_listed": null,
+  "name": "Avira",
+  "page_slug": "avira",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-20"
+ },
  "ET00526481": {
   "first_seen": "2026-12-02",
   "last_listed": "2026-12-17",
@@ -5712,7 +5721,7 @@
  },
  "ET00526503": {
   "first_seen": "2026-12-11",
-  "last_listed": "2026-12-18",
+  "last_listed": "2026-12-20",
   "name": "Yadhbhavam Thadhbhavati",
   "page_slug": "yadhbhavam-thadhbhavati",
   "last_checked": null,
