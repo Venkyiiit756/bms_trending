@@ -3708,7 +3708,8 @@
     "csv": "data/ET00480914.csv",
     "headers_csv": "data/ET00480914_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00492368",
@@ -4200,7 +4201,8 @@
     "csv": "data/ET00526434.csv",
     "headers_csv": "data/ET00526434_headers.csv",
     "every": 21600,
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "paused": true
   },
   {
     "key": "et00526465",
@@ -4380,7 +4382,8 @@
     "csv": "data/ET00526574.csv",
     "headers_csv": "data/ET00526574_headers.csv",
     "every": 21600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00526589",
@@ -4550,7 +4553,8 @@
     "csv": "data/ET00524872.csv",
     "headers_csv": "data/ET00524872_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00526492",
@@ -4921,7 +4925,8 @@
     "csv": "data/ET00003082.csv",
     "headers_csv": "data/ET00003082_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00004399",
@@ -4933,7 +4938,8 @@
     "csv": "data/ET00004399.csv",
     "headers_csv": "data/ET00004399_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00012692",
@@ -4945,7 +4951,8 @@
     "csv": "data/ET00012692.csv",
     "headers_csv": "data/ET00012692_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00022714",
@@ -4957,7 +4964,8 @@
     "csv": "data/ET00022714.csv",
     "headers_csv": "data/ET00022714_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00028054",
@@ -4969,7 +4977,8 @@
     "csv": "data/ET00028054.csv",
     "headers_csv": "data/ET00028054_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00300238",
@@ -5005,7 +5014,8 @@
     "csv": "data/ET00310890.csv",
     "headers_csv": "data/ET00310890_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00346319",
@@ -5280,7 +5290,7 @@
     "page_slug": "minus-one",
     "csv": "data/ET00300504.csv",
     "headers_csv": "data/ET00300504_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5292,7 +5302,7 @@
     "page_slug": "moonwalk-2026",
     "csv": "data/ET00482656.csv",
     "headers_csv": "data/ET00482656_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5304,7 +5314,7 @@
     "page_slug": "familywala",
     "csv": "data/ET00488145.csv",
     "headers_csv": "data/ET00488145_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5316,7 +5326,7 @@
     "page_slug": "tamma-sukhagamana-bayasuva",
     "csv": "data/ET00488629.csv",
     "headers_csv": "data/ET00488629_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5328,7 +5338,7 @@
     "page_slug": "bike-ambulance-dada",
     "csv": "data/ET00503238.csv",
     "headers_csv": "data/ET00503238_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5340,7 +5350,7 @@
     "page_slug": "raawadi",
     "csv": "data/ET00518465.csv",
     "headers_csv": "data/ET00518465_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5352,7 +5362,7 @@
     "page_slug": "thagappan",
     "csv": "data/ET00523871.csv",
     "headers_csv": "data/ET00523871_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5376,7 +5386,7 @@
     "page_slug": "anna-from-mexico",
     "csv": "data/ET00524961.csv",
     "headers_csv": "data/ET00524961_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5388,7 +5398,7 @@
     "page_slug": "rohini-aarane-taragathi",
     "csv": "data/ET00509640.csv",
     "headers_csv": "data/ET00509640_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5400,7 +5410,7 @@
     "page_slug": "g2-goodachari-2",
     "csv": "data/ET00092396.csv",
     "headers_csv": "data/ET00092396_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-18"
   },
   {
@@ -5462,5 +5472,29 @@
     "headers_csv": "data/ET00526469_headers.csv",
     "every": 3600,
     "added": "2026-12-20"
+  },
+  {
+    "key": "et00302393",
+    "name": "Jumanji",
+    "eventcode": "ET00302393",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jumanji",
+    "csv": "data/ET00302393.csv",
+    "headers_csv": "data/ET00302393_headers.csv",
+    "every": 3600,
+    "added": "2026-12-21"
+  },
+  {
+    "key": "et00526671",
+    "name": "Venkatalakshmi Tho Yadadhi Kindhata",
+    "eventcode": "ET00526671",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "venkatalakshmi-tho-yadadhi-kindhata",
+    "csv": "data/ET00526671.csv",
+    "headers_csv": "data/ET00526671_headers.csv",
+    "every": 3600,
+    "added": "2026-12-21"
   }
 ]

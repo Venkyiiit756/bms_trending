@@ -2,6 +2,31 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-21
+- added **Jumanji** (ET00302393), polled hourly
+- added **Venkatalakshmi Tho Yadadhi Kindhata** (ET00526671), polled hourly
+- **Obsession ** (ET00480914): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Breaking News** (ET00526434): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Train (Telugu)** (ET00526574): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Devi Vigyanam** (ET00524872): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Star Trek** (ET00003082): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Universal Soldier Regeneration** (ET00004399): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Universal Soldier: Day Of Reckoning** (ET00012692): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Transformers: Age Of Extinction  ** (ET00022714): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Hunger Games: Mockingjay - Part 2** (ET00028054): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Star Trek Generations** (ET00310890): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Minus One** (ET00300504): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Moonwalk (2026)** (ET00482656): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Familywala** (ET00488145): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Tamma Sukhagamana Bayasuva** (ET00488629): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Bike Ambulance Dada** (ET00503238): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Raawadi** (ET00518465): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Thagappan** (ET00523871): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Anna From Mexico** (ET00524961): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Rohini Aarane Taragathi** (ET00509640): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **G2 (Goodachari 2)** (ET00092396): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-20
 - added **Avira** (ET00526469), polled hourly
 - **Kabhi Khushi Kabhie Gham** (ET00003004): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
