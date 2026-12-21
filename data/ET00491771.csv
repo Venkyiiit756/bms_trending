@@ -170,3 +170,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-21 03:55:15+05:30,Dune: Part Three,24_hours,55.64K,55.64K tickets booked in last 24 hours,,heartbeat,
 2026-12-21 04:50:15+05:30,Dune: Part Three,24_hours,55.51K,55.51K tickets booked in last 24 hours,2026-12-21 03:55:15+05:30,change,2026-12-21 04:50:15+05:30
 2026-12-21 05:45:15+05:30,Dune: Part Three,24_hours,55.38K,55.38K tickets booked in last 24 hours,2026-12-21 04:50:15+05:30,change,2026-12-21 05:45:15+05:30
+2026-12-21 06:40:27+05:30,Dune: Part Three,24_hours,55.31K,55.31K tickets booked in last 24 hours,2026-12-21 05:45:15+05:30,change,2026-12-21 06:40:27+05:30
