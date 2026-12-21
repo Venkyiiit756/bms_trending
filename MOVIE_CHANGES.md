@@ -9,6 +9,9 @@ Written automatically by update_movies.py (daily).
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-21
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-21
 - added **Jumanji** (ET00302393), polled hourly
 - added **Venkatalakshmi Tho Yadadhi Kindhata** (ET00526671), polled hourly
 - **Obsession ** (ET00480914): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
