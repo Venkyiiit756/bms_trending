@@ -5295,7 +5295,7 @@
   },
   {
     "key": "et00482656",
-    "name": "Moonwalk (2026)",
+    "name": "Moonwalk",
     "eventcode": "ET00482656",
     "region_code": "HYD",
     "region_slug": "hyderabad",
@@ -5518,6 +5518,30 @@
     "page_slug": "rendu-aakashalu",
     "csv": "data/ET00526713.csv",
     "headers_csv": "data/ET00526713_headers.csv",
+    "every": 3600,
+    "added": "2026-12-22"
+  },
+  {
+    "key": "et00418117",
+    "name": "Jai Hanuman",
+    "eventcode": "ET00418117",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jai-hanuman",
+    "csv": "data/ET00418117.csv",
+    "headers_csv": "data/ET00418117_headers.csv",
+    "every": 3600,
+    "added": "2026-12-22"
+  },
+  {
+    "key": "et00526717",
+    "name": "Co 2 Go",
+    "eventcode": "ET00526717",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "co-2-go",
+    "csv": "data/ET00526717.csv",
+    "headers_csv": "data/ET00526717_headers.csv",
     "every": 3600,
     "added": "2026-12-22"
   }

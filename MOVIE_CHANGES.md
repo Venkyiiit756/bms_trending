@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-22
+- added **Jai Hanuman** (ET00418117), polled hourly
+- added **Co 2 Go** (ET00526717), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-22
 - added **Chiranjeevi Hanuman: The Eternal** (ET00458982), polled hourly
 - added **Rendu Aakashalu** (ET00526713), polled hourly
 - note: still above the 80 requests/hour budget after demotions

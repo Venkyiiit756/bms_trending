@@ -462,7 +462,7 @@
  },
  "ET00078437": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-20",
+  "last_listed": "2026-12-22",
   "name": "Spider-Man: Far From Home",
   "page_slug": "spider-man-far-from-home",
   "last_checked": null,
@@ -1124,7 +1124,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -1592,7 +1592,7 @@
  },
  "ET00413291": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "Gladiator II",
   "page_slug": "gladiator-ii",
   "last_checked": null,
@@ -1621,6 +1621,15 @@
   ],
   "release": "Sep 04, 2026",
   "book": true
+ },
+ "ET00418117": {
+  "first_seen": "2026-12-22",
+  "last_listed": null,
+  "name": "Jai Hanuman",
+  "page_slug": "jai-hanuman",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-22"
  },
  "ET00419530": {
   "first_seen": "2026-11-27",
@@ -1884,7 +1893,7 @@
   "name": "Spider-Man: Brand New Day",
   "page_slug": "spider-man-brand-new-day",
   "first_seen": "2026-10-18",
-  "last_listed": "2026-12-18",
+  "last_listed": "2026-12-22",
   "last_checked": "2026-12-17",
   "figure": "none",
   "group": "EG00445652",
@@ -2209,7 +2218,7 @@
   "page_slug": "fauzi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-18",
+  "upcoming": "2026-12-22",
   "group": "EG00465477",
   "languages": [
    "Telugu"
@@ -2480,7 +2489,7 @@
  "ET00482656": {
   "first_seen": "2026-12-18",
   "last_listed": null,
-  "name": "Moonwalk (2026)",
+  "name": "Moonwalk",
   "page_slug": "moonwalk-2026",
   "last_checked": null,
   "figure": null,
@@ -2693,7 +2702,7 @@
  },
  "ET00496180": {
   "first_seen": "2026-11-17",
-  "last_listed": "2026-12-20",
+  "last_listed": "2026-12-22",
   "name": "The Hunger Games: Sunrise on the Reaping",
   "page_slug": "the-hunger-games-sunrise-on-the-reaping",
   "last_checked": null,
@@ -2744,7 +2753,7 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-22",
-  "last_checked": "2026-12-18",
+  "last_checked": "2026-12-22",
   "figure": "none",
   "group": "EG00494473",
   "languages": [
@@ -3616,7 +3625,7 @@
   "page_slug": "ramayana-telugu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-19",
+  "upcoming": "2026-12-22",
   "group": "EG00449671"
  },
  "ET00518333": {
@@ -3728,7 +3737,7 @@
  },
  "ET00518849": {
   "first_seen": "2026-12-20",
-  "last_listed": null,
+  "last_listed": "2026-12-22",
   "name": "Irandu Vaanam",
   "page_slug": "irandu-vaanam",
   "last_checked": null,
@@ -4399,7 +4408,7 @@
  },
  "ET00523105": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "Zip Wire",
   "page_slug": "zip-wire",
   "last_checked": null,
@@ -4760,16 +4769,16 @@
  },
  "ET00524933": {
   "first_seen": "2026-12-18",
-  "last_listed": null,
+  "last_listed": "2026-12-22",
   "name": "Athimanoharam",
   "page_slug": "athimanoharam",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-20"
+  "upcoming": "2026-12-22"
  },
  "ET00524961": {
   "first_seen": "2026-12-18",
-  "last_listed": null,
+  "last_listed": "2026-12-22",
   "name": "Anna From Mexico",
   "page_slug": "anna-from-mexico",
   "last_checked": null,
@@ -6074,6 +6083,15 @@
   "last_listed": null,
   "name": "Rendu Aakashalu",
   "page_slug": "rendu-aakashalu",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-22"
+ },
+ "ET00526717": {
+  "first_seen": "2026-12-22",
+  "last_listed": null,
+  "name": "Co 2 Go",
+  "page_slug": "co-2-go",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-22"
