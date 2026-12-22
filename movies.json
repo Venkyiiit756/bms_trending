@@ -1331,7 +1331,7 @@
     "page_slug": "king",
     "csv": "data/ET00455480.csv",
     "headers_csv": "data/ET00455480_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-10-31"
   },
   {
@@ -2163,7 +2163,7 @@
     "page_slug": "dada",
     "csv": "data/ET00519984.csv",
     "headers_csv": "data/ET00519984_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-11-18"
   },
   {
