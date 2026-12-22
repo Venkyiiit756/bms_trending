@@ -230,7 +230,7 @@
  },
  "ET00009835": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "Men In Black 3",
   "page_slug": "men-in-black-3",
   "last_checked": null,
@@ -539,7 +539,7 @@
  },
  "ET00099589": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "Dora And The Lost City Of Gold",
   "page_slug": "dora-and-the-lost-city-of-gold",
   "last_checked": null,
@@ -867,7 +867,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -881,7 +881,7 @@
  },
  "ET00311119": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-19",
+  "last_listed": "2026-12-22",
   "name": "The Ghost and the Darkness",
   "page_slug": "the-ghost-and-the-darkness",
   "last_checked": null,
@@ -1215,7 +1215,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -2040,7 +2040,7 @@
   "page_slug": "gunmaaster-g9",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-19",
+  "upcoming": "2026-12-22",
   "group": "EG00450646",
   "languages": [
    "Hindi"
@@ -2112,6 +2112,15 @@
   ],
   "release": "Oct 31, 2025",
   "book": false
+ },
+ "ET00458982": {
+  "first_seen": "2026-12-22",
+  "last_listed": null,
+  "name": "Chiranjeevi Hanuman: The Eternal",
+  "page_slug": "chiranjeevi-hanuman-the-eternal",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-22"
  },
  "ET00460536": {
   "first_seen": "2026-11-01",
@@ -2341,7 +2350,7 @@
  },
  "ET00476556": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-22",
   "name": "Turbulence",
   "page_slug": "turbulence",
   "last_checked": null,
@@ -3886,7 +3895,7 @@
   "page_slug": "january-12-vidudala",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-20"
+  "upcoming": "2026-12-22"
  },
  "ET00519986": {
   "first_seen": "2026-11-27",
@@ -6059,5 +6068,14 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-20"
+ },
+ "ET00526713": {
+  "first_seen": "2026-12-22",
+  "last_listed": null,
+  "name": "Rendu Aakashalu",
+  "page_slug": "rendu-aakashalu",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-22"
  }
 }

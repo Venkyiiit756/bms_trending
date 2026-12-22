@@ -5496,5 +5496,29 @@
     "headers_csv": "data/ET00526671_headers.csv",
     "every": 3600,
     "added": "2026-12-21"
+  },
+  {
+    "key": "et00458982",
+    "name": "Chiranjeevi Hanuman: The Eternal",
+    "eventcode": "ET00458982",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "chiranjeevi-hanuman-the-eternal",
+    "csv": "data/ET00458982.csv",
+    "headers_csv": "data/ET00458982_headers.csv",
+    "every": 3600,
+    "added": "2026-12-22"
+  },
+  {
+    "key": "et00526713",
+    "name": "Rendu Aakashalu",
+    "eventcode": "ET00526713",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "rendu-aakashalu",
+    "csv": "data/ET00526713.csv",
+    "headers_csv": "data/ET00526713_headers.csv",
+    "every": 3600,
+    "added": "2026-12-22"
   }
 ]

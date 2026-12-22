@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-22
+- added **Chiranjeevi Hanuman: The Eternal** (ET00458982), polled hourly
+- added **Rendu Aakashalu** (ET00526713), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-22
 - **King** (ET00455480): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
 - **Dada** (ET00519984): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
 - note: still above the 80 requests/hour budget after demotions
