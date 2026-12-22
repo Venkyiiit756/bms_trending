@@ -110,3 +110,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-22 18:46:13+05:30,Athimanoharam,1_hour,2.83K,2.83K tickets booked in last 1 hour,2026-12-22 17:49:09+05:30,change,2026-12-22 18:46:13+05:30
 2026-12-22 19:46:13+05:30,Athimanoharam,1_hour,3.75K,3.75K tickets booked in last 1 hour,2026-12-22 18:46:13+05:30,change,2026-12-22 19:46:13+05:30
 2026-12-22 20:46:14+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-22 20:50:42+05:30,Athimanoharam,1_hour,4.34K,4.34K tickets booked in last 1 hour,2026-12-22 19:46:13+05:30,change,2026-12-22 20:50:42+05:30
