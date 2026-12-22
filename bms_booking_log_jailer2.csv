@@ -5710,3 +5710,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-22 09:26:18+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-22 10:20:28+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-22 10:41:18+05:30,,error,200,no trending widget in response (failure 1),,error,
+2026-12-22 10:48:30+05:30,,error,200,no trending widget in response (failure 1),,error,
