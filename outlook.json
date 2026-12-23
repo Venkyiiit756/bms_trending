@@ -1,10 +1,16 @@
 {
- "generated_at": "2026-12-23T02:01+05:30",
- "as_of": "Wed 23 Dec 2:00 AM",
+ "generated_at": "2026-12-23T11:15+05:30",
+ "as_of": "Wed 23 Dec 11:00 AM",
  "mode": "template",
  "model": null,
- "headline": "No hourly forecast is available right now.",
- "bullets": [],
- "watch": [],
+ "headline": "Avengers Doomsday…: busiest hour still ahead is 9–10 PM, about 21K expected (range 10.7K to 31.4K).",
+ "bullets": [
+  "Avengers Doomsday…: 13.4K expected in 11 AM–12 PM.",
+  "Eetha: 2.5K expected in 11 AM–12 PM."
+ ],
+ "watch": [
+  "Tomorrow is weekday.",
+  "Review and word-of-mouth information is only collected for films switched on, not this one."
+ ],
  "usage": null
 }
