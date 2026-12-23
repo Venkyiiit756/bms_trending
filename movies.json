@@ -5565,5 +5565,41 @@
     "headers_csv": "data/ET00526717_headers.csv",
     "every": 3600,
     "added": "2026-12-22"
+  },
+  {
+    "key": "et00343280",
+    "name": "13 (Tamil)",
+    "eventcode": "ET00343280",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "13-tamil",
+    "csv": "data/ET00343280.csv",
+    "headers_csv": "data/ET00343280_headers.csv",
+    "every": 3600,
+    "added": "2026-12-23"
+  },
+  {
+    "key": "et00482012",
+    "name": "Yellamma",
+    "eventcode": "ET00482012",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "yellamma",
+    "csv": "data/ET00482012.csv",
+    "headers_csv": "data/ET00482012_headers.csv",
+    "every": 3600,
+    "added": "2026-12-23"
+  },
+  {
+    "key": "et00515273",
+    "name": "The Angry Birds Movie 3",
+    "eventcode": "ET00515273",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "the-angry-birds-movie-3",
+    "csv": "data/ET00515273.csv",
+    "headers_csv": "data/ET00515273_headers.csv",
+    "every": 3600,
+    "added": "2026-12-23"
   }
 ]

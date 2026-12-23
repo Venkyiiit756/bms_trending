@@ -651,7 +651,7 @@
   "page_slug": "minus-one",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-20",
+  "upcoming": "2026-12-23",
   "group": "EG00300496",
   "languages": [
    "Kannada"
@@ -1163,6 +1163,15 @@
   ],
   "release": "Nov 25, 2022",
   "book": false
+ },
+ "ET00343280": {
+  "first_seen": "2026-12-23",
+  "last_listed": null,
+  "name": "13 (Tamil)",
+  "page_slug": "13-tamil",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-23"
  },
  "ET00346319": {
   "first_seen": "2026-12-14",
@@ -2017,7 +2026,7 @@
   "page_slug": "spirit",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-22",
+  "upcoming": "2026-12-23",
   "group": "EG00449868",
   "languages": [
    "Hindi",
@@ -2280,7 +2289,7 @@
   "page_slug": "varanasi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-21",
+  "upcoming": "2026-12-23",
   "group": "EG00468658",
   "languages": [
    "Telugu"
@@ -2469,6 +2478,15 @@
   "release": "Dec 08, 2022",
   "book": false
  },
+ "ET00482012": {
+  "first_seen": "2026-12-23",
+  "last_listed": null,
+  "name": "Yellamma",
+  "page_slug": "yellamma",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-23"
+ },
  "ET00482388": {
   "first_seen": "2026-11-13",
   "last_listed": "2026-12-23",
@@ -2566,7 +2584,7 @@
   "page_slug": "familywala",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-20"
+  "upcoming": "2026-12-23"
  },
  "ET00488629": {
   "first_seen": "2026-12-18",
@@ -3423,6 +3441,15 @@
   "release": "Jan 01, 2027",
   "book": false,
   "listed_alert": "2026-11-02"
+ },
+ "ET00515273": {
+  "first_seen": "2026-12-23",
+  "last_listed": null,
+  "name": "The Angry Birds Movie 3",
+  "page_slug": "the-angry-birds-movie-3",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-23"
  },
  "ET00515445": {
   "first_seen": "2026-12-06",

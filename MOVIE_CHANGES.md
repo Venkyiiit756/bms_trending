@@ -3,6 +3,12 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-23
+- added **13 (Tamil)** (ET00343280), polled hourly
+- added **Yellamma** (ET00482012), polled hourly
+- added **The Angry Birds Movie 3** (ET00515273), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-23
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-23
