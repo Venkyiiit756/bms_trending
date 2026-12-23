@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-23
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-23
 - **Godzilla Minus Zero** (ET00524518): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **You Can See Everything** (ET00526232): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Yeh Prem Mol Liya** (ET00496261): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
