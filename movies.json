@@ -1269,7 +1269,8 @@
     "csv": "data/ET00524518.csv",
     "headers_csv": "data/ET00524518_headers.csv",
     "every": 21600,
-    "added": "2026-10-30"
+    "added": "2026-10-30",
+    "paused": true
   },
   {
     "key": "et00451881",
@@ -2429,7 +2430,8 @@
     "csv": "data/ET00526232.csv",
     "headers_csv": "data/ET00526232_headers.csv",
     "every": 21600,
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "paused": true
   },
   {
     "key": "et00526257",
@@ -2611,7 +2613,8 @@
     "csv": "data/ET00496261.csv",
     "headers_csv": "data/ET00496261_headers.csv",
     "every": 21600,
-    "added": "2026-11-25"
+    "added": "2026-11-25",
+    "paused": true
   },
   {
     "key": "et00524729",
@@ -3633,7 +3636,8 @@
     "csv": "data/ET00321654.csv",
     "headers_csv": "data/ET00321654_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00342623",
@@ -3658,7 +3662,8 @@
     "csv": "data/ET00363638.csv",
     "headers_csv": "data/ET00363638_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00392657",
@@ -3721,7 +3726,8 @@
     "csv": "data/ET00492368.csv",
     "headers_csv": "data/ET00492368_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00504811",
@@ -3858,7 +3864,8 @@
     "csv": "data/ET00302176.csv",
     "headers_csv": "data/ET00302176_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00353346",
@@ -3894,7 +3901,8 @@
     "csv": "data/ET00387410.csv",
     "headers_csv": "data/ET00387410_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00395295",
@@ -3931,7 +3939,8 @@
     "csv": "data/ET00461264.csv",
     "headers_csv": "data/ET00461264_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00471093",
@@ -3955,7 +3964,8 @@
     "csv": "data/ET00484973.csv",
     "headers_csv": "data/ET00484973_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00501534",
@@ -3967,7 +3977,8 @@
     "csv": "data/ET00501534.csv",
     "headers_csv": "data/ET00501534_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00513763",
@@ -4004,7 +4015,8 @@
     "csv": "data/ET00004278.csv",
     "headers_csv": "data/ET00004278_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00042495",
@@ -4055,7 +4067,8 @@
     "csv": "data/ET00458682.csv",
     "headers_csv": "data/ET00458682_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00471500",
@@ -4189,7 +4202,8 @@
     "csv": "data/ET00524682.csv",
     "headers_csv": "data/ET00524682_headers.csv",
     "every": 21600,
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "paused": true
   },
   {
     "key": "et00526434",
@@ -4214,7 +4228,8 @@
     "csv": "data/ET00526465.csv",
     "headers_csv": "data/ET00526465_headers.csv",
     "every": 21600,
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "paused": true
   },
   {
     "key": "et00526482",
@@ -4370,7 +4385,8 @@
     "csv": "data/ET00526461.csv",
     "headers_csv": "data/ET00526461_headers.csv",
     "every": 21600,
-    "added": "2026-12-08"
+    "added": "2026-12-08",
+    "paused": true
   },
   {
     "key": "et00526574",
@@ -4455,7 +4471,8 @@
     "csv": "data/ET00525360.csv",
     "headers_csv": "data/ET00525360_headers.csv",
     "every": 21600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00526280",
@@ -4491,7 +4508,8 @@
     "csv": "data/ET00390813.csv",
     "headers_csv": "data/ET00390813_headers.csv",
     "every": 21600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00506644",
@@ -4913,7 +4931,8 @@
     "csv": "data/ET00002998.csv",
     "headers_csv": "data/ET00002998_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00003082",
@@ -5075,7 +5094,8 @@
     "csv": "data/ET00526483.csv",
     "headers_csv": "data/ET00526483_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00526661",
@@ -5123,7 +5143,8 @@
     "csv": "data/ET00438379.csv",
     "headers_csv": "data/ET00438379_headers.csv",
     "every": 21600,
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "paused": true
   },
   {
     "key": "et00526464",
@@ -5422,7 +5443,7 @@
     "page_slug": "golmaal-5",
     "csv": "data/ET00118953.csv",
     "headers_csv": "data/ET00118953_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-20"
   },
   {
@@ -5434,7 +5455,7 @@
     "page_slug": "january-12-vidudala",
     "csv": "data/ET00519985.csv",
     "headers_csv": "data/ET00519985_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-20"
   },
   {
@@ -5446,7 +5467,7 @@
     "page_slug": "imbu",
     "csv": "data/ET00526709.csv",
     "headers_csv": "data/ET00526709_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-20"
   },
   {
@@ -5458,7 +5479,7 @@
     "page_slug": "irandu-vaanam",
     "csv": "data/ET00518849.csv",
     "headers_csv": "data/ET00518849_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-20"
   },
   {
@@ -5470,7 +5491,7 @@
     "page_slug": "avira",
     "csv": "data/ET00526469.csv",
     "headers_csv": "data/ET00526469_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-20"
   },
   {

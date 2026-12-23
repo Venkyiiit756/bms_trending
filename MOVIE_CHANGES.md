@@ -2,6 +2,35 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-23
+- **Godzilla Minus Zero** (ET00524518): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **You Can See Everything** (ET00526232): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Yeh Prem Mol Liya** (ET00496261): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Scream (2022)** (ET00321654): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Talk To Me** (ET00363638): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Hokum** (ET00492368): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Birds** (ET00302176): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Imaginary** (ET00387410): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **28 Years Later: The Bone Temple** (ET00461264): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Strangers: Chapter 3** (ET00484973): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Demoness Aka Seducer** (ET00501534): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Wolfman** (ET00004278): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Black Phone 2** (ET00458682): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Rayavalasa** (ET00524682): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Paradox Harikatha** (ET00526465): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Club Kid** (ET00526461): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mr & Mrs Grey** (ET00525360): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **A Quiet Place - Day One** (ET00390813): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Cabin Fever** (ET00002998): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Weight** (ET00526483): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Carol Doda Topless at the Condor** (ET00438379): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Golmaal 5** (ET00118953): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **January 12, Vidudala** (ET00519985): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Imbu** (ET00526709): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Irandu Vaanam** (ET00518849): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Avira** (ET00526469): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-22
 - added **Jai Hanuman** (ET00418117), polled hourly
 - added **Co 2 Go** (ET00526717), polled hourly
