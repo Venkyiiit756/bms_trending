@@ -127,3 +127,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-23 09:30:26+05:30,Athimanoharam,1_hour,3.18K,3.18K tickets booked in last 1 hour,2026-12-23 08:34:36+05:30,change,2026-12-23 09:30:26+05:30
 2026-12-23 10:30:43+05:30,Athimanoharam,1_hour,4.21K,4.21K tickets booked in last 1 hour,2026-12-23 09:30:26+05:30,change,2026-12-23 10:30:43+05:30
 2026-12-23 11:30:42+05:30,Athimanoharam,1_hour,4.85K,4.85K tickets booked in last 1 hour,2026-12-23 10:30:43+05:30,change,2026-12-23 11:30:42+05:30
+2026-12-23 12:38:00+05:30,Athimanoharam,1_hour,5.23K,5.23K tickets booked in last 1 hour,2026-12-23 11:30:42+05:30,change,2026-12-23 12:38:00+05:30
