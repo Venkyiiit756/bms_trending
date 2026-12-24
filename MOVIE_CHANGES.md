@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-24
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-24
 - added **Karnan (Malayalam)** (ET00009264), polled hourly
 - added **Rosie: The Saffron Chapter** (ET00136444), polled hourly
 - added **Kataana** (ET00409595), polled hourly
