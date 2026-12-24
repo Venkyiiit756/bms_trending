@@ -6659,3 +6659,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-24 23:04:07+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-24 23:49:41+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-24 23:56:20+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-25 00:02:45+05:30,,error,200,no trending widget in response (failure 1),,error,
