@@ -69,3 +69,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-21 07:01:50+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-24 03:13:26+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-24 03:58:30+05:30,,error,200,no trending widget in response (failure 4),,error,
+2026-12-25 03:36:22+05:30,Anna From Mexico,24_hours,12.49K,12.49K tickets booked in last 24 hours,,start,2026-12-25 03:36:22+05:30
