@@ -873,3 +873,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-25 01:31:27+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-25 01:43:01+05:30,Sadhak Bamakhyapa,24_hours,8.28K,8.28K tickets booked in last 24 hours,2026-12-25 00:35:12+05:30,change,2026-12-25 01:43:01+05:30
 2026-12-25 02:38:01+05:30,Sadhak Bamakhyapa,24_hours,8.3K,8.3K tickets booked in last 24 hours,2026-12-25 01:43:01+05:30,change,2026-12-25 02:38:01+05:30
+2026-12-25 03:33:01+05:30,Sadhak Bamakhyapa,24_hours,8.3K,8.3K tickets booked in last 24 hours,,heartbeat,
