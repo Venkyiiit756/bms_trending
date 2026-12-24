@@ -155,7 +155,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -169,7 +169,7 @@
  },
  "ET00005079": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "The Expendables",
   "page_slug": "the-expendables",
   "last_checked": null,
@@ -228,9 +228,18 @@
   "release": "Jun 03, 2011",
   "book": false
  },
+ "ET00009264": {
+  "first_seen": "2026-12-24",
+  "last_listed": null,
+  "name": "Karnan (Malayalam)",
+  "page_slug": "karnan-malayalam",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-24"
+ },
  "ET00009835": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "Men In Black 3",
   "page_slug": "men-in-black-3",
   "last_checked": null,
@@ -275,7 +284,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-24",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -366,7 +375,7 @@
  },
  "ET00038221": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Poseidon Rex",
   "page_slug": "poseidon-rex",
   "last_checked": null,
@@ -510,7 +519,7 @@
  },
  "ET00087951": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-24",
   "name": "Patriot Games",
   "page_slug": "patriot-games",
   "last_checked": null,
@@ -529,7 +538,7 @@
   "page_slug": "g2-goodachari-2",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00070520",
   "languages": [
    "Telugu"
@@ -613,6 +622,15 @@
   "release": "Oct 22, 2021",
   "book": true
  },
+ "ET00136444": {
+  "first_seen": "2026-12-24",
+  "last_listed": null,
+  "name": "Rosie: The Saffron Chapter",
+  "page_slug": "rosie-the-saffron-chapter",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-24"
+ },
  "ET00300013": {
   "first_seen": "2026-12-10",
   "last_listed": "2026-12-10",
@@ -694,7 +712,7 @@
   "page_slug": "jumanji",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00302373",
   "languages": [
    "English"
@@ -704,7 +722,7 @@
  },
  "ET00302706": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Gatecrash",
   "page_slug": "gatecrash",
   "last_checked": null,
@@ -752,7 +770,7 @@
  },
  "ET00306876": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Trash",
   "page_slug": "trash",
   "last_checked": null,
@@ -780,7 +798,7 @@
  },
  "ET00306985": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "Jaws 2",
   "page_slug": "jaws-2",
   "last_checked": null,
@@ -825,7 +843,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-24",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -867,7 +885,7 @@
  },
  "ET00311114": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "Vertical Limit",
   "page_slug": "vertical-limit",
   "last_checked": null,
@@ -929,7 +947,7 @@
  },
  "ET00311712": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "Uncharted",
   "page_slug": "uncharted",
   "last_checked": null,
@@ -1052,7 +1070,7 @@
  },
  "ET00314240": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Night Drive",
   "page_slug": "night-drive",
   "last_checked": null,
@@ -1066,7 +1084,7 @@
  },
  "ET00316141": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "The Sister - Season 1",
   "page_slug": "the-sister-season-1",
   "last_checked": null,
@@ -1124,7 +1142,7 @@
  },
  "ET00335492": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "Vivo",
   "page_slug": "vivo",
   "last_checked": null,
@@ -1171,7 +1189,7 @@
   "page_slug": "13-tamil",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00346319": {
   "first_seen": "2026-12-14",
@@ -1224,7 +1242,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -1239,7 +1257,7 @@
  },
  "ET00363558": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Lost and Found",
   "page_slug": "lost-and-found",
   "last_checked": null,
@@ -1274,7 +1292,7 @@
  },
  "ET00365790": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Stories Not to Be Told",
   "page_slug": "stories-not-to-be-told",
   "last_checked": null,
@@ -1324,7 +1342,7 @@
  },
  "ET00375433": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Wrong Place",
   "page_slug": "wrong-place",
   "last_checked": null,
@@ -1354,7 +1372,7 @@
  },
  "ET00386198": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Immaculate",
   "page_slug": "immaculate",
   "last_checked": null,
@@ -1496,7 +1514,7 @@
  },
  "ET00398909": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Ghostbusters: Past, Present and Future",
   "page_slug": "ghostbusters-past-present-and-future",
   "last_checked": null,
@@ -1568,12 +1586,21 @@
   "release": "Jul 17, 2018",
   "book": false
  },
+ "ET00409595": {
+  "first_seen": "2026-12-24",
+  "last_listed": null,
+  "name": "Kataana",
+  "page_slug": "kataana",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-24"
+ },
  "ET00412717": {
   "name": "Premada Oorali",
   "page_slug": "premada-oorali",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00410984",
   "languages": [
@@ -1642,7 +1669,7 @@
  },
  "ET00419530": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Mission: Impossible - The Final Reckoning",
   "page_slug": "mission-impossible-the-final-reckoning",
   "last_checked": null,
@@ -1707,7 +1734,7 @@
  },
  "ET00424768": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Butcher`s Crossing",
   "page_slug": "butchers-crossing",
   "last_checked": null,
@@ -1743,7 +1770,7 @@
   "page_slug": "rajini-the-jailer-2",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00427297",
   "languages": [
@@ -1770,7 +1797,7 @@
  },
  "ET00430332": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "The Monkey",
   "page_slug": "the-monkey",
   "last_checked": null,
@@ -1790,7 +1817,7 @@
   "page_slug": "the-paradise",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00434659",
   "languages": [
@@ -1851,7 +1878,7 @@
  },
  "ET00439706": {
   "first_seen": "2026-10-24",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Avengers: Doomsday",
   "page_slug": "avengers-doomsday",
   "last_checked": null,
@@ -1871,7 +1898,7 @@
  },
  "ET00439747": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "A Meek One",
   "page_slug": "a-meek-one",
   "last_checked": null,
@@ -1920,7 +1947,7 @@
  },
  "ET00448295": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Together",
   "page_slug": "together",
   "last_checked": null,
@@ -1934,7 +1961,7 @@
  },
  "ET00449281": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Whiteout",
   "page_slug": "whiteout",
   "last_checked": null,
@@ -1983,7 +2010,7 @@
  },
  "ET00451914": {
   "first_seen": "2026-10-22",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Ramayana",
   "page_slug": "namit-malhotras-ramayana",
   "last_checked": null,
@@ -2026,7 +2053,7 @@
   "page_slug": "spirit",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00449868",
   "languages": [
    "Hindi",
@@ -2053,7 +2080,7 @@
  },
  "ET00452908": {
   "first_seen": "2026-11-24",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Gunmaaster G9",
   "page_slug": "gunmaaster-g9",
   "last_checked": null,
@@ -2086,12 +2113,12 @@
  },
  "ET00455480": {
   "first_seen": "2026-10-31",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "King",
   "page_slug": "king",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00453178",
   "languages": [
    "Hindi",
@@ -2104,7 +2131,7 @@
  },
  "ET00456314": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Splitsville",
   "page_slug": "splitsville",
   "last_checked": null,
@@ -2176,7 +2203,7 @@
   "page_slug": "baa-baa-black-sheep",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00462826",
   "languages": [
@@ -2219,6 +2246,15 @@
   ],
   "release": "Dec 31, 2027",
   "book": false
+ },
+ "ET00466771": {
+  "first_seen": "2026-12-24",
+  "last_listed": null,
+  "name": "Hailesso",
+  "page_slug": "hailesso",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-24"
  },
  "ET00467913": {
   "first_seen": "2026-10-24",
@@ -2289,7 +2325,7 @@
   "page_slug": "varanasi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00468658",
   "languages": [
    "Telugu"
@@ -2314,7 +2350,7 @@
  },
  "ET00472260": {
   "first_seen": "2026-11-24",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Vrushakarma",
   "page_slug": "vrushakarma",
   "last_checked": null,
@@ -2399,7 +2435,7 @@
   "page_slug": "drishyam-the-conclusion",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00475391",
   "languages": [
@@ -2452,7 +2488,7 @@
   "page_slug": "street-fighter",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-28",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00479093",
   "languages": [
@@ -2466,7 +2502,7 @@
  },
  "ET00481740": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Rogue Agent",
   "page_slug": "rogue-agent",
   "last_checked": null,
@@ -2485,7 +2521,7 @@
   "page_slug": "yellamma",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00482388": {
   "first_seen": "2026-11-13",
@@ -2518,7 +2554,7 @@
   "page_slug": "ranabaali",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00480978",
   "languages": [
@@ -2614,12 +2650,12 @@
  },
  "ET00491771": {
   "first_seen": "2026-10-25",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Dune: Part Three",
   "page_slug": "dune-part-three",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00489079",
   "languages": [
    "English",
@@ -2686,7 +2722,7 @@
   "page_slug": "jumanji-open-world",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00494565": {
   "first_seen": "2026-10-24",
@@ -2720,7 +2756,7 @@
  },
  "ET00496180": {
   "first_seen": "2026-11-17",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "The Hunger Games: Sunrise on the Reaping",
   "page_slug": "the-hunger-games-sunrise-on-the-reaping",
   "last_checked": null,
@@ -2840,12 +2876,12 @@
  },
  "ET00502500": {
   "first_seen": "2026-10-31",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Eetha",
   "page_slug": "eetha",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00499608",
   "languages": [
    "Hindi"
@@ -2967,7 +3003,7 @@
   "page_slug": "heart-of-the-beast",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00501924",
   "languages": [
@@ -3109,8 +3145,8 @@
   "name": "Doraemon: Castle of the Undersea Devil",
   "page_slug": "doraemon-castle-of-the-undersea-devil",
   "first_seen": "2026-10-18",
-  "last_listed": "2026-12-23",
-  "last_checked": "2026-12-23",
+  "last_listed": "2026-12-24",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00504262",
   "languages": [
@@ -3149,7 +3185,7 @@
   "page_slug": "hanuman-ansh",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-25",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00504662",
   "languages": [
@@ -3215,7 +3251,7 @@
   "page_slug": "rohini-aarane-taragathi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00509728": {
   "first_seen": "2026-12-09",
@@ -3348,7 +3384,7 @@
   "page_slug": "kaaka",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00514068": {
   "first_seen": "2026-10-28",
@@ -3371,7 +3407,7 @@
   "page_slug": "avengers-endgame-encore",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00511006",
   "languages": [
@@ -3429,7 +3465,7 @@
   "page_slug": "mysaa",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00511916",
   "languages": [
    "Telugu",
@@ -3449,7 +3485,7 @@
   "page_slug": "the-angry-birds-movie-3",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00515445": {
   "first_seen": "2026-12-06",
@@ -3458,7 +3494,7 @@
   "page_slug": "king-100",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00512274",
   "languages": [
    "Telugu"
@@ -3472,7 +3508,7 @@
   "page_slug": "baththa",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-22",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00512348",
   "languages": [
@@ -3636,7 +3672,7 @@
   "page_slug": "premane-oorilo",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-22",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00515048",
   "languages": [
@@ -3723,7 +3759,7 @@
   "page_slug": "jailer-2",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-12",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00515691",
   "languages": [
@@ -3759,17 +3795,17 @@
   "page_slug": "thella-kaagitham",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none"
  },
  "ET00518849": {
   "first_seen": "2026-12-20",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Irandu Vaanam",
   "page_slug": "irandu-vaanam",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-22",
+  "upcoming": "2026-12-24",
   "group": "EG00515877",
   "languages": [
    "Tamil"
@@ -3849,7 +3885,7 @@
   "page_slug": "comrade-kalyan",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00516643",
   "languages": [
@@ -3877,7 +3913,7 @@
   "page_slug": "dorothy-telugu",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-21",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00516889",
   "languages": [
@@ -3917,12 +3953,12 @@
  },
  "ET00519984": {
   "first_seen": "2026-11-18",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Dada",
   "page_slug": "dada",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00517104",
   "languages": [
    "Telugu"
@@ -3974,7 +4010,7 @@
   "page_slug": "mayookha",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00517184",
   "languages": [
@@ -4025,7 +4061,7 @@
   "page_slug": "garividi-lakshmi",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "upcoming": "2026-10-29",
   "group": "EG00517795",
@@ -4069,7 +4105,7 @@
   "page_slug": "crazy-kalyanam",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-28",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "figure": "none",
   "group": "EG00518328",
   "languages": [
@@ -4442,7 +4478,7 @@
  },
  "ET00523105": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Zip Wire",
   "page_slug": "zip-wire",
   "last_checked": null,
@@ -4803,12 +4839,12 @@
  },
  "ET00524933": {
   "first_seen": "2026-12-18",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Athimanoharam",
   "page_slug": "athimanoharam",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00522558",
   "languages": [
    "Malayalam"
@@ -5317,7 +5353,7 @@
   "page_slug": "avengers-doomsday-msinfinity-vsn-3d",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-11"
+  "upcoming": "2026-12-24"
  },
  "ET00526318": {
   "first_seen": "2026-11-17",
@@ -5684,7 +5720,7 @@
   "page_slug": "avira",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00526481": {
   "first_seen": "2026-12-02",
@@ -5867,12 +5903,12 @@
  },
  "ET00526528": {
   "first_seen": "2026-12-04",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Idupu Kayitham",
   "page_slug": "idupu-kayitham",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23",
+  "upcoming": "2026-12-24",
   "group": "EG00527627",
   "languages": [
    "Telugu"
@@ -5982,6 +6018,15 @@
   "figure": null,
   "upcoming": "2026-12-10"
  },
+ "ET00526610": {
+  "first_seen": "2026-12-24",
+  "last_listed": null,
+  "name": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+  "page_slug": "bts-world-tour-arirang-in-jakarta-live-viewing",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-24"
+ },
  "ET00526613": {
   "first_seen": "2026-12-11",
   "last_listed": null,
@@ -6002,12 +6047,12 @@
  },
  "ET00526620": {
   "first_seen": "2026-12-15",
-  "last_listed": null,
+  "last_listed": "2026-12-24",
   "name": "Reality",
   "page_slug": "reality",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00526650": {
   "first_seen": "2026-12-14",
@@ -6070,7 +6115,7 @@
  },
  "ET00526670": {
   "first_seen": "2026-12-16",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Tholi Prema Katha",
   "page_slug": "tholi-prema-katha",
   "last_checked": null,
@@ -6091,7 +6136,7 @@
   "page_slug": "venkatalakshmi-tho-yadadhi-kindhata",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00526673": {
   "first_seen": "2026-12-16",
@@ -6128,12 +6173,12 @@
  },
  "ET00526713": {
   "first_seen": "2026-12-22",
-  "last_listed": null,
+  "last_listed": "2026-12-24",
   "name": "Rendu Aakashalu",
   "page_slug": "rendu-aakashalu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  },
  "ET00526717": {
   "first_seen": "2026-12-22",
@@ -6142,6 +6187,6 @@
   "page_slug": "co-2-go",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-24"
  }
 }

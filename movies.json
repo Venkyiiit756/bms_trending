@@ -1723,7 +1723,8 @@
     "csv": "data/ET00452351.csv",
     "headers_csv": "data/ET00452351_headers.csv",
     "every": 21600,
-    "added": "2026-11-07"
+    "added": "2026-11-07",
+    "paused": true
   },
   {
     "key": "et00524561",
@@ -2068,7 +2069,8 @@
     "csv": "data/ET00526300.csv",
     "headers_csv": "data/ET00526300_headers.csv",
     "every": 21600,
-    "added": "2026-11-16"
+    "added": "2026-11-16",
+    "paused": true
   },
   {
     "key": "et00526306",
@@ -2775,7 +2777,8 @@
     "csv": "data/ET00519986.csv",
     "headers_csv": "data/ET00519986_headers.csv",
     "every": 21600,
-    "added": "2026-11-27"
+    "added": "2026-11-27",
+    "paused": true
   },
   {
     "key": "et00521250",
@@ -3612,7 +3615,8 @@
     "csv": "data/ET00053343.csv",
     "headers_csv": "data/ET00053343_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00311715",
@@ -3624,7 +3628,8 @@
     "csv": "data/ET00311715.csv",
     "headers_csv": "data/ET00311715_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00321654",
@@ -3688,7 +3693,8 @@
     "csv": "data/ET00421026.csv",
     "headers_csv": "data/ET00421026_headers.csv",
     "every": 21600,
-    "added": "2026-12-01"
+    "added": "2026-12-01",
+    "paused": true
   },
   {
     "key": "et00429656",
@@ -3852,7 +3858,8 @@
     "csv": "data/ET00122112.csv",
     "headers_csv": "data/ET00122112_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00302176",
@@ -3877,7 +3884,8 @@
     "csv": "data/ET00353346.csv",
     "headers_csv": "data/ET00353346_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00373981",
@@ -3889,7 +3897,8 @@
     "csv": "data/ET00373981.csv",
     "headers_csv": "data/ET00373981_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00387410",
@@ -3927,7 +3936,8 @@
     "csv": "data/ET00451085.csv",
     "headers_csv": "data/ET00451085_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00461264",
@@ -3990,7 +4000,8 @@
     "csv": "data/ET00513763.csv",
     "headers_csv": "data/ET00513763_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00522212",
@@ -4080,7 +4091,8 @@
     "csv": "data/ET00471500.csv",
     "headers_csv": "data/ET00471500_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00493813",
@@ -4301,7 +4313,8 @@
     "csv": "data/ET00526534.csv",
     "headers_csv": "data/ET00526534_headers.csv",
     "every": 21600,
-    "added": "2026-12-04"
+    "added": "2026-12-04",
+    "paused": true
   },
   {
     "key": "et00526489",
@@ -4447,7 +4460,8 @@
     "csv": "data/ET00509728.csv",
     "headers_csv": "data/ET00509728_headers.csv",
     "every": 3600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00521927",
@@ -4459,7 +4473,8 @@
     "csv": "data/ET00521927.csv",
     "headers_csv": "data/ET00521927_headers.csv",
     "every": 21600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00525360",
@@ -4484,7 +4499,8 @@
     "csv": "data/ET00526280.csv",
     "headers_csv": "data/ET00526280_headers.csv",
     "every": 21600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00526583",
@@ -4496,7 +4512,8 @@
     "csv": "data/ET00526583.csv",
     "headers_csv": "data/ET00526583_headers.csv",
     "every": 21600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00390813",
@@ -4521,7 +4538,8 @@
     "csv": "data/ET00506644.csv",
     "headers_csv": "data/ET00506644_headers.csv",
     "every": 21600,
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "paused": true
   },
   {
     "key": "et00509730",
@@ -4559,7 +4577,8 @@
     "csv": "data/ET00521409.csv",
     "headers_csv": "data/ET00521409_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00524872",
@@ -4584,7 +4603,8 @@
     "csv": "data/ET00526492.csv",
     "headers_csv": "data/ET00526492_headers.csv",
     "every": 21600,
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "paused": true
   },
   {
     "key": "et00047164",
@@ -4919,7 +4939,8 @@
     "csv": "data/ET00001409.csv",
     "headers_csv": "data/ET00001409_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00002998",
@@ -5009,7 +5030,8 @@
     "csv": "data/ET00300238.csv",
     "headers_csv": "data/ET00300238_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00308210",
@@ -5021,7 +5043,8 @@
     "csv": "data/ET00308210.csv",
     "headers_csv": "data/ET00308210_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00310890",
@@ -5046,7 +5069,8 @@
     "csv": "data/ET00346319.csv",
     "headers_csv": "data/ET00346319_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00392053",
@@ -5058,7 +5082,8 @@
     "csv": "data/ET00392053.csv",
     "headers_csv": "data/ET00392053_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00397455",
@@ -5070,7 +5095,8 @@
     "csv": "data/ET00397455.csv",
     "headers_csv": "data/ET00397455_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00405638",
@@ -5082,7 +5108,8 @@
     "csv": "data/ET00405638.csv",
     "headers_csv": "data/ET00405638_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00526483",
@@ -5168,7 +5195,8 @@
     "csv": "data/ET00526673.csv",
     "headers_csv": "data/ET00526673_headers.csv",
     "every": 21600,
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "paused": true
   },
   {
     "key": "et00526669",
@@ -5216,7 +5244,8 @@
     "csv": "data/ET00024245.csv",
     "headers_csv": "data/ET00024245_headers.csv",
     "every": 21600,
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "paused": true
   },
   {
     "key": "et00026277",
@@ -5228,7 +5257,8 @@
     "csv": "data/ET00026277.csv",
     "headers_csv": "data/ET00026277_headers.csv",
     "every": 21600,
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "paused": true
   },
   {
     "key": "et00058799",
@@ -5240,7 +5270,8 @@
     "csv": "data/ET00058799.csv",
     "headers_csv": "data/ET00058799_headers.csv",
     "every": 21600,
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "paused": true
   },
   {
     "key": "et00078838",
@@ -5252,7 +5283,8 @@
     "csv": "data/ET00078838.csv",
     "headers_csv": "data/ET00078838_headers.csv",
     "every": 21600,
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "paused": true
   },
   {
     "key": "et00310790",
@@ -5264,7 +5296,8 @@
     "csv": "data/ET00310790.csv",
     "headers_csv": "data/ET00310790_headers.csv",
     "every": 21600,
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "paused": true
   },
   {
     "key": "et00338079",
@@ -5276,7 +5309,8 @@
     "csv": "data/ET00338079.csv",
     "headers_csv": "data/ET00338079_headers.csv",
     "every": 21600,
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "paused": true
   },
   {
     "key": "et00439318",
@@ -5503,7 +5537,7 @@
     "page_slug": "jumanji",
     "csv": "data/ET00302393.csv",
     "headers_csv": "data/ET00302393_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-21"
   },
   {
@@ -5515,7 +5549,7 @@
     "page_slug": "venkatalakshmi-tho-yadadhi-kindhata",
     "csv": "data/ET00526671.csv",
     "headers_csv": "data/ET00526671_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-21"
   },
   {
@@ -5601,5 +5635,65 @@
     "headers_csv": "data/ET00515273_headers.csv",
     "every": 3600,
     "added": "2026-12-23"
+  },
+  {
+    "key": "et00009264",
+    "name": "Karnan (Malayalam)",
+    "eventcode": "ET00009264",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "karnan-malayalam",
+    "csv": "data/ET00009264.csv",
+    "headers_csv": "data/ET00009264_headers.csv",
+    "every": 3600,
+    "added": "2026-12-24"
+  },
+  {
+    "key": "et00136444",
+    "name": "Rosie: The Saffron Chapter",
+    "eventcode": "ET00136444",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "rosie-the-saffron-chapter",
+    "csv": "data/ET00136444.csv",
+    "headers_csv": "data/ET00136444_headers.csv",
+    "every": 3600,
+    "added": "2026-12-24"
+  },
+  {
+    "key": "et00409595",
+    "name": "Kataana",
+    "eventcode": "ET00409595",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kataana",
+    "csv": "data/ET00409595.csv",
+    "headers_csv": "data/ET00409595_headers.csv",
+    "every": 3600,
+    "added": "2026-12-24"
+  },
+  {
+    "key": "et00466771",
+    "name": "Hailesso",
+    "eventcode": "ET00466771",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "hailesso",
+    "csv": "data/ET00466771.csv",
+    "headers_csv": "data/ET00466771_headers.csv",
+    "every": 3600,
+    "added": "2026-12-24"
+  },
+  {
+    "key": "et00526610",
+    "name": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+    "eventcode": "ET00526610",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "bts-world-tour-arirang-in-jakarta-live-viewing",
+    "csv": "data/ET00526610.csv",
+    "headers_csv": "data/ET00526610_headers.csv",
+    "every": 3600,
+    "added": "2026-12-24"
   }
 ]

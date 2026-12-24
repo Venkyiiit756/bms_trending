@@ -2,6 +2,50 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-24
+- added **Karnan (Malayalam)** (ET00009264), polled hourly
+- added **Rosie: The Saffron Chapter** (ET00136444), polled hourly
+- added **Kataana** (ET00409595), polled hourly
+- added **Hailesso** (ET00466771), polled hourly
+- added **BTS World Tour 'Arirang' in Jakarta: Live Viewing** (ET00526610), polled hourly
+- **MaatruBhumi: May War Rest in Peace** (ET00452351): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Badmash Pottey Returns** (ET00526300): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Makkal Kaavalan** (ET00519986): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **It Comes at Night** (ET00053343): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Old** (ET00311715): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Witch Revenge** (ET00421026): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **A Quiet Place - Part 2** (ET00122112): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Pope's Exorcist** (ET00353346): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Thief Collector** (ET00373981): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Out Come the Wolves** (ET00451085): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Nightborn** (ET00513763): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Primate** (ET00471500): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Metro Lover** (ET00526534): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mr Bhaarath** (ET00509728): hourly -> paused (best hourly figure in 24 h: 0.0K)
+- **Ganesh: Dust to Stardust** (ET00521927): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Arivu** (ET00526280): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Oo Torture Prema** (ET00526583): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Obsession (Preview)** (ET00506644): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Game Over** (ET00521409): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Pyaade** (ET00526492): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Spider-Man 2** (ET00001409): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Spider-Man** (ET00300238): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Assassins** (ET00308210): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Transformers: Rise of the Beasts** (ET00346319): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Madame Web (10 Minute Preview)** (ET00392053): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Exorcism** (ET00397455): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Bad Boys: Legacy A Retrospective** (ET00405638): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Miss Kaalika Missing** (ET00526673): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Jurassic World** (ET00024245): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Hunger Games: Catching Fire** (ET00026277): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Jurassic World: Fallen Kingdom** (ET00058799): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Morbius** (ET00078838): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Spider-Man: No Way Home** (ET00310790): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Spider-Man : No Way Home  The Extended Version** (ET00338079): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Jumanji** (ET00302393): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Venkatalakshmi Tho Yadadhi Kindhata** (ET00526671): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-23
 - added **13 (Tamil)** (ET00343280), polled hourly
 - added **Yellamma** (ET00482012), polled hourly
