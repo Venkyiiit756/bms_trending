@@ -4558,5 +4558,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-24 21:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 8–9 PM (Thu 24 Dec)\n\n1. King: 39.83K (▲72% vs Wed)\n2. Athimanoharam: 23.26K (▲126% vs Wed)\n3. Eetha: 2.76K (▲10% vs Wed)\n4. Dune: Part Three: 2.07K (▼19% vs Wed)\n\n#King #Athimanoharam #BoxOffice",
+  "images": [
+   "posts/2026-12-24/2100/1.png",
+   "posts/2026-12-24/2100/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (8–9 PM, Thu 24 Dec), with change against the same hour yesterday: King 39.83K, ▲72% vs yesterday; Athimanoharam 23.26K, ▲126% vs yesterday; Eetha 2.76K, ▲10% vs yesterday; Dune: Part Three 2.07K, ▼19% vs yesterday",
+   "Table of tickets booked in the hour 8–9 PM on each of the last four days: King Mon —, Tue 9.04K, Wed 23.11K, Thu 39.83K; Athimanoharam Mon 3.15K, Tue 4.34K, Wed 10.29K, Thu 23.26K; Eetha Mon —, Tue 3.78K, Wed 2.51K, Thu 2.76K; Dune: Part Three Mon —, Tue 2.26K, Wed 2.54K, Thu 2.07K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
