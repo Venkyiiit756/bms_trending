@@ -5157,7 +5157,7 @@
     "page_slug": "reality",
     "csv": "data/ET00526620.csv",
     "headers_csv": "data/ET00526620_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-15"
   },
   {

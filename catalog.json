@@ -216,7 +216,7 @@
  },
  "ET00006899": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-24",
   "name": "Hanna",
   "page_slug": "hanna",
   "last_checked": null,
@@ -235,7 +235,13 @@
   "page_slug": "karnan-malayalam",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-24"
+  "upcoming": "2026-12-24",
+  "group": "EG00008988",
+  "languages": [
+   "Malayalam"
+  ],
+  "release": "Dec 31, 2026",
+  "book": false
  },
  "ET00009835": {
   "first_seen": "2026-11-27",
@@ -392,7 +398,7 @@
  },
  "ET00040397": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Mission: Impossible - Fallout",
   "page_slug": "mission-impossible-fallout",
   "last_checked": null,
@@ -505,7 +511,7 @@
  },
  "ET00087702": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "Kursk",
   "page_slug": "kursk",
   "last_checked": null,
@@ -1128,7 +1134,7 @@
  },
  "ET00325459": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-24",
   "name": "The Lost City",
   "page_slug": "the-lost-city",
   "last_checked": null,
@@ -1572,7 +1578,7 @@
  },
  "ET00405822": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "The Good The Bad The Weird",
   "page_slug": "the-good-the-bad-the-weird",
   "last_checked": null,
@@ -2404,7 +2410,7 @@
  },
  "ET00476556": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Turbulence",
   "page_slug": "turbulence",
   "last_checked": null,
@@ -3168,7 +3174,7 @@
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-23",
+  "last_listed": "2026-12-24",
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,
@@ -3896,7 +3902,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-21",
+  "last_listed": "2026-12-24",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -6052,7 +6058,14 @@
   "page_slug": "reality",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-24"
+  "upcoming": "2026-12-24",
+  "group": "EG00528959",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 25, 2026",
+  "book": true,
+  "book_opened": "2026-12-24"
  },
  "ET00526650": {
   "first_seen": "2026-12-14",
@@ -6178,7 +6191,14 @@
   "page_slug": "rendu-aakashalu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-24"
+  "upcoming": "2026-12-24",
+  "group": "EG00531355",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Dec 25, 2026",
+  "book": true,
+  "book_opened": "2026-12-24"
  },
  "ET00526717": {
   "first_seen": "2026-12-22",
