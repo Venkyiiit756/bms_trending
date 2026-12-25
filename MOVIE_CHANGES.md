@@ -6,6 +6,9 @@ Written automatically by update_movies.py (daily).
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-25
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-25
 - added **Gyarah** (ET00048217), polled hourly
 - added **Gurubrahma** (ET00131916), polled hourly
 - added **Gobar** (ET00310513), polled hourly
