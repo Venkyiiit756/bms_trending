@@ -223,3 +223,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-25 11:03:28+05:30,Love Bite,1_hour,4.34K,4.34K tickets booked in last 1 hour,2026-12-25 10:08:28+05:30,change,2026-12-25 11:03:28+05:30
 2026-12-25 11:58:28+05:30,Love Bite,1_hour,4.82K,4.82K tickets booked in last 1 hour,2026-12-25 11:03:28+05:30,change,2026-12-25 11:58:28+05:30
 2026-12-25 12:53:28+05:30,Love Bite,1_hour,4.34K,4.34K tickets booked in last 1 hour,2026-12-25 11:58:28+05:30,change,2026-12-25 12:53:28+05:30
+2026-12-25 13:48:28+05:30,,error,403,HTTP 403 (failure 1),,error,
