@@ -151,3 +151,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-26 02:33:50+05:30,Dada,24_hours,73.05K,73.05K tickets booked in last 24 hours,2026-12-25 23:30:52+05:30,change,2026-12-26 02:33:50+05:30
 2026-12-26 03:07:44+05:30,Dada,24_hours,73.03K,73.03K tickets booked in last 24 hours,2026-12-26 02:33:50+05:30,change,2026-12-26 03:07:44+05:30
 2026-12-26 03:56:15+05:30,Dada,24_hours,73K,73K tickets booked in last 24 hours,2026-12-26 03:07:44+05:30,change,2026-12-26 03:56:15+05:30
+2026-12-26 04:53:01+05:30,Dada,24_hours,72.94K,72.94K tickets booked in last 24 hours,2026-12-26 03:56:15+05:30,change,2026-12-26 04:53:01+05:30
