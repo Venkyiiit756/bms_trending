@@ -71,3 +71,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-24 03:58:30+05:30,,error,200,no trending widget in response (failure 4),,error,
 2026-12-25 03:36:22+05:30,Anna From Mexico,24_hours,12.49K,12.49K tickets booked in last 24 hours,,start,2026-12-25 03:36:22+05:30
 2026-12-25 07:27:24+05:30,Anna From Mexico,24_hours,12.56K,12.56K tickets booked in last 24 hours,2026-12-25 03:36:22+05:30,change,2026-12-25 07:27:24+05:30
+2026-12-25 08:24:13+05:30,Anna From Mexico,24_hours,12.69K,12.69K tickets booked in last 24 hours,2026-12-25 07:27:24+05:30,change,2026-12-25 08:24:13+05:30
