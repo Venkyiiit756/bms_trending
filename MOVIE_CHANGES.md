@@ -2,6 +2,26 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-25
+- added **Gyarah** (ET00048217), polled hourly
+- added **Gurubrahma** (ET00131916), polled hourly
+- added **Gobar** (ET00310513), polled hourly
+- added **Kallapart** (ET00320967), polled hourly
+- added **Guest Unwanted** (ET00325728), polled hourly
+- added **Ghe Double** (ET00338879), polled hourly
+- added **Gajaman (3D)** (ET00345077), polled hourly
+- added **Premaku Namaskaram** (ET00526696), polled hourly
+- added **Avengers: Secret Wars** (ET00526718), polled hourly
+- **MaatruBhumi: May War Rest in Peace** (ET00452351): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Vrushakarma** (ET00472260): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Anna From Mexico** (ET00524961): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Irandu Vaanam** (ET00518849): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Chiranjeevi Hanuman: The Eternal** (ET00458982): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Rendu Aakashalu** (ET00526713): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Jai Hanuman** (ET00418117): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Co 2 Go** (ET00526717): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-24
 - **Reality** (ET00526620): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
 - note: still above the 80 requests/hour budget after demotions

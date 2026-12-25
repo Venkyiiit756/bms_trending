@@ -1723,8 +1723,7 @@
     "csv": "data/ET00452351.csv",
     "headers_csv": "data/ET00452351_headers.csv",
     "every": 21600,
-    "added": "2026-11-07",
-    "paused": true
+    "added": "2026-11-07"
   },
   {
     "key": "et00524561",
@@ -2590,7 +2589,7 @@
     "page_slug": "vrushakarma",
     "csv": "data/ET00472260.csv",
     "headers_csv": "data/ET00472260_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-11-24"
   },
   {
@@ -5441,7 +5440,7 @@
     "page_slug": "anna-from-mexico",
     "csv": "data/ET00524961.csv",
     "headers_csv": "data/ET00524961_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-18"
   },
   {
@@ -5513,7 +5512,7 @@
     "page_slug": "irandu-vaanam",
     "csv": "data/ET00518849.csv",
     "headers_csv": "data/ET00518849_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-20"
   },
   {
@@ -5561,7 +5560,7 @@
     "page_slug": "chiranjeevi-hanuman-the-eternal",
     "csv": "data/ET00458982.csv",
     "headers_csv": "data/ET00458982_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-22"
   },
   {
@@ -5573,7 +5572,7 @@
     "page_slug": "rendu-aakashalu",
     "csv": "data/ET00526713.csv",
     "headers_csv": "data/ET00526713_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-22"
   },
   {
@@ -5585,7 +5584,7 @@
     "page_slug": "jai-hanuman",
     "csv": "data/ET00418117.csv",
     "headers_csv": "data/ET00418117_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-22"
   },
   {
@@ -5597,7 +5596,7 @@
     "page_slug": "co-2-go",
     "csv": "data/ET00526717.csv",
     "headers_csv": "data/ET00526717_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-22"
   },
   {
@@ -5695,5 +5694,113 @@
     "headers_csv": "data/ET00526610_headers.csv",
     "every": 3600,
     "added": "2026-12-24"
+  },
+  {
+    "key": "et00048217",
+    "name": "Gyarah",
+    "eventcode": "ET00048217",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "gyarah",
+    "csv": "data/ET00048217.csv",
+    "headers_csv": "data/ET00048217_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00131916",
+    "name": "Gurubrahma",
+    "eventcode": "ET00131916",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "gurubrahma",
+    "csv": "data/ET00131916.csv",
+    "headers_csv": "data/ET00131916_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00310513",
+    "name": "Gobar",
+    "eventcode": "ET00310513",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "gobar",
+    "csv": "data/ET00310513.csv",
+    "headers_csv": "data/ET00310513_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00320967",
+    "name": "Kallapart",
+    "eventcode": "ET00320967",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kallapart",
+    "csv": "data/ET00320967.csv",
+    "headers_csv": "data/ET00320967_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00325728",
+    "name": "Guest Unwanted",
+    "eventcode": "ET00325728",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "guest-unwanted",
+    "csv": "data/ET00325728.csv",
+    "headers_csv": "data/ET00325728_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00338879",
+    "name": "Ghe Double",
+    "eventcode": "ET00338879",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "ghe-double",
+    "csv": "data/ET00338879.csv",
+    "headers_csv": "data/ET00338879_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00345077",
+    "name": "Gajaman (3D)",
+    "eventcode": "ET00345077",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "gajaman-3d",
+    "csv": "data/ET00345077.csv",
+    "headers_csv": "data/ET00345077_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00526696",
+    "name": "Premaku Namaskaram",
+    "eventcode": "ET00526696",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "premaku-namaskaram",
+    "csv": "data/ET00526696.csv",
+    "headers_csv": "data/ET00526696_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
+  },
+  {
+    "key": "et00526718",
+    "name": "Avengers: Secret Wars",
+    "eventcode": "ET00526718",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "avengers-secret-wars",
+    "csv": "data/ET00526718.csv",
+    "headers_csv": "data/ET00526718_headers.csv",
+    "every": 3600,
+    "added": "2026-12-25"
   }
 ]
