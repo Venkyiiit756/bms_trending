@@ -4418,5 +4418,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-25 15:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 2–3 PM (Fri 25 Dec)\n\n1. King: 36.99K\n2. Irandu Vaanam: 9.47K\n3. Dada: 5.46K (▼42% vs Thu)\n\n#King #IranduVaanam #BoxOffice",
+  "images": [
+   "posts/2026-12-25/1500/1.png",
+   "posts/2026-12-25/1500/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (2–3 PM, Fri 25 Dec), with change against the same hour yesterday: King 36.99K; Irandu Vaanam 9.47K; Dada 5.46K, ▼42% vs yesterday",
+   "Table of tickets booked in the hour 2–3 PM on each of the last four days: King Tue 6.33K, Wed 11.46K, Thu —, Fri 36.99K; Irandu Vaanam Tue —, Wed —, Thu —, Fri 9.47K; Dada Tue 3K, Wed 4.99K, Thu 9.4K, Fri 5.46K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
