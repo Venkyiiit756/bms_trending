@@ -5572,7 +5572,7 @@
     "page_slug": "rendu-aakashalu",
     "csv": "data/ET00526713.csv",
     "headers_csv": "data/ET00526713_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-22"
   },
   {
@@ -5608,7 +5608,7 @@
     "page_slug": "13-tamil",
     "csv": "data/ET00343280.csv",
     "headers_csv": "data/ET00343280_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-23"
   },
   {
@@ -5620,7 +5620,7 @@
     "page_slug": "yellamma",
     "csv": "data/ET00482012.csv",
     "headers_csv": "data/ET00482012_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-23"
   },
   {
@@ -5632,7 +5632,7 @@
     "page_slug": "the-angry-birds-movie-3",
     "csv": "data/ET00515273.csv",
     "headers_csv": "data/ET00515273_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-23"
   },
   {
@@ -5802,5 +5802,101 @@
     "headers_csv": "data/ET00526718_headers.csv",
     "every": 3600,
     "added": "2026-12-25"
+  },
+  {
+    "key": "et00501318",
+    "name": "Jhimma 3",
+    "eventcode": "ET00501318",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jhimma-3",
+    "csv": "data/ET00501318.csv",
+    "headers_csv": "data/ET00501318_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
+  },
+  {
+    "key": "et00509869",
+    "name": "Werwulf",
+    "eventcode": "ET00509869",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "werwulf",
+    "csv": "data/ET00509869.csv",
+    "headers_csv": "data/ET00509869_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
+  },
+  {
+    "key": "et00510068",
+    "name": "Reunion (2026)",
+    "eventcode": "ET00510068",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "reunion-2026",
+    "csv": "data/ET00510068.csv",
+    "headers_csv": "data/ET00510068_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
+  },
+  {
+    "key": "et00520775",
+    "name": "Sangeetha Bar & Restaurant",
+    "eventcode": "ET00520775",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "sangeetha-bar-restaurant",
+    "csv": "data/ET00520775.csv",
+    "headers_csv": "data/ET00520775_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
+  },
+  {
+    "key": "et00522495",
+    "name": "De Gaulle: Part 2 - Liberte",
+    "eventcode": "ET00522495",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "de-gaulle-part-2-liberte",
+    "csv": "data/ET00522495.csv",
+    "headers_csv": "data/ET00522495_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
+  },
+  {
+    "key": "et00524929",
+    "name": "Life of Nitin",
+    "eventcode": "ET00524929",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "life-of-nitin",
+    "csv": "data/ET00524929.csv",
+    "headers_csv": "data/ET00524929_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
+  },
+  {
+    "key": "et00526694",
+    "name": "Nayak",
+    "eventcode": "ET00526694",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "nayak",
+    "csv": "data/ET00526694.csv",
+    "headers_csv": "data/ET00526694_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
+  },
+  {
+    "key": "et00526735",
+    "name": "Ondu Mara Mooru Kombegalu",
+    "eventcode": "ET00526735",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "ondu-mara-mooru-kombegalu",
+    "csv": "data/ET00526735.csv",
+    "headers_csv": "data/ET00526735_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
   }
 ]

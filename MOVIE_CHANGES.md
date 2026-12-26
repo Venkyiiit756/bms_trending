@@ -2,6 +2,21 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-26
+- added **Jhimma 3** (ET00501318), polled hourly
+- added **Werwulf** (ET00509869), polled hourly
+- added **Reunion (2026)** (ET00510068), polled hourly
+- added **Sangeetha Bar & Restaurant** (ET00520775), polled hourly
+- added **De Gaulle: Part 2 - Liberte** (ET00522495), polled hourly
+- added **Life of Nitin** (ET00524929), polled hourly
+- added **Nayak** (ET00526694), polled hourly
+- added **Ondu Mara Mooru Kombegalu** (ET00526735), polled hourly
+- **Rendu Aakashalu** (ET00526713): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **13 (Tamil)** (ET00343280): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Yellamma** (ET00482012): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Angry Birds Movie 3** (ET00515273): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-25
 - note: still above the 80 requests/hour budget after demotions
 
