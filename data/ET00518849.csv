@@ -98,3 +98,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-26 14:24:50+05:30,Irandu Vaanam,1_hour,15.08K,15.08K tickets booked in last 1 hour,2026-12-26 13:25:04+05:30,change,2026-12-26 14:24:50+05:30
 2026-12-26 15:21:36+05:30,Irandu Vaanam,1_hour,14.03K,14.03K tickets booked in last 1 hour,2026-12-26 14:24:50+05:30,change,2026-12-26 15:21:36+05:30
 2026-12-26 16:19:08+05:30,Irandu Vaanam,1_hour,13.27K,13.27K tickets booked in last 1 hour,2026-12-26 15:21:36+05:30,change,2026-12-26 16:19:08+05:30
+2026-12-26 18:03:09+05:30,Irandu Vaanam,1_hour,12.22K,12.22K tickets booked in last 1 hour,2026-12-26 16:19:08+05:30,change,2026-12-26 18:03:09+05:30
