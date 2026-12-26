@@ -167,3 +167,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-26 04:54:15+05:30,King,24_hours,555.49K,555.49K tickets booked in last 24 hours,2026-12-26 03:55:30+05:30,change,2026-12-26 04:54:15+05:30
 2026-12-26 05:51:25+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-26 06:10:01+05:30,King,24_hours,554.88K,554.88K tickets booked in last 24 hours,2026-12-26 04:54:15+05:30,change,2026-12-26 06:10:01+05:30
+2026-12-26 07:05:01+05:30,King,24_hours,553.73K,553.73K tickets booked in last 24 hours,2026-12-26 06:10:01+05:30,change,2026-12-26 07:05:01+05:30
