@@ -5910,5 +5910,17 @@
     "headers_csv": "data/ET00526514_headers.csv",
     "every": 3600,
     "added": "2026-12-26"
+  },
+  {
+    "key": "et00002028",
+    "name": "Shrek The Third",
+    "eventcode": "ET00002028",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "shrek-the-third",
+    "csv": "data/ET00002028.csv",
+    "headers_csv": "data/ET00002028_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
   }
 ]

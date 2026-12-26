@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-26
+- added **Shrek The Third** (ET00002028), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-26
 - added **Dildar** (ET00526514), polled hourly
 - note: still above the 80 requests/hour budget after demotions
 

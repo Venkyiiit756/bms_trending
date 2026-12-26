@@ -43,6 +43,15 @@
   "release": "Jul 23, 2004",
   "book": false
  },
+ "ET00002028": {
+  "first_seen": "2026-12-26",
+  "last_listed": null,
+  "name": "Shrek The Third",
+  "page_slug": "shrek-the-third",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-26"
+ },
  "ET00002682": {
   "first_seen": "2026-11-22",
   "last_listed": null,
@@ -4082,7 +4091,7 @@
   "page_slug": "january-12-vidudala",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-23"
+  "upcoming": "2026-12-26"
  },
  "ET00519986": {
   "first_seen": "2026-11-27",
