@@ -453,3 +453,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-27 00:01:48+05:30,Idupu Kayitham,24_hours,31.64K,31.64K tickets booked in last 24 hours,2026-12-26 18:07:54+05:30,change,2026-12-27 00:01:48+05:30
 2026-12-27 02:21:44+05:30,Idupu Kayitham,24_hours,31.66K,31.66K tickets booked in last 24 hours,2026-12-27 00:01:48+05:30,change,2026-12-27 02:21:44+05:30
 2026-12-27 03:07:23+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-27 03:55:23+05:30,Idupu Kayitham,24_hours,31.63K,31.63K tickets booked in last 24 hours,2026-12-27 02:21:44+05:30,change,2026-12-27 03:55:23+05:30
