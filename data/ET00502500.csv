@@ -681,3 +681,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-26 08:54:02+05:30,Eetha,1_hour,1.09K,1.09K tickets booked in last 1 hour,2026-12-26 07:59:02+05:30,change,2026-12-26 08:54:02+05:30
 2026-12-26 09:50:05+05:30,Eetha,1_hour,2.31K,2.31K tickets booked in last 1 hour,2026-12-26 08:54:02+05:30,change,2026-12-26 09:50:05+05:30
 2026-12-26 10:45:05+05:30,Eetha,1_hour,3.78K,3.78K tickets booked in last 1 hour,2026-12-26 09:50:05+05:30,change,2026-12-26 10:45:05+05:30
+2026-12-26 11:41:07+05:30,Eetha,1_hour,4.7K,4.7K tickets booked in last 1 hour,2026-12-26 10:45:05+05:30,change,2026-12-26 11:41:07+05:30
