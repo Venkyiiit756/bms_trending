@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-26
+- added **Dildar** (ET00526514), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-26
 - added **Jhimma 3** (ET00501318), polled hourly
 - added **Werwulf** (ET00509869), polled hourly
 - added **Reunion (2026)** (ET00510068), polled hourly

@@ -2922,7 +2922,7 @@
   "page_slug": "madanika",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-11"
+  "upcoming": "2026-12-26"
  },
  "ET00501318": {
   "first_seen": "2026-12-26",
@@ -6002,6 +6002,15 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-10"
+ },
+ "ET00526514": {
+  "first_seen": "2026-12-26",
+  "last_listed": null,
+  "name": "Dildar",
+  "page_slug": "dildar",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-26"
  },
  "ET00526519": {
   "first_seen": "2026-12-02",

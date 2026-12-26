@@ -5898,5 +5898,17 @@
     "headers_csv": "data/ET00526735_headers.csv",
     "every": 3600,
     "added": "2026-12-26"
+  },
+  {
+    "key": "et00526514",
+    "name": "Dildar",
+    "eventcode": "ET00526514",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "dildar",
+    "csv": "data/ET00526514.csv",
+    "headers_csv": "data/ET00526514_headers.csv",
+    "every": 3600,
+    "added": "2026-12-26"
   }
 ]
