@@ -4318,5 +4318,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-27 15:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 2–3 PM (Sun 27 Dec)\n\n1. Irandu Vaanam: 15.93K\n2. Rendu Aakashalu: 2.37K\n3. Anna From Mexico: 1.85K\n\n#IranduVaanam #RenduAakashalu #BoxOffice",
+  "images": [
+   "posts/2026-12-27/1500/1.png",
+   "posts/2026-12-27/1500/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (2–3 PM, Sun 27 Dec), with change against the same hour yesterday: Irandu Vaanam 15.93K; Rendu Aakashalu 2.37K; Anna From Mexico 1.85K",
+   "Table of tickets booked in the hour 2–3 PM on each of the last four days: Irandu Vaanam Thu —, Fri 9.47K, Sat —, Sun 15.93K; Rendu Aakashalu Thu —, Fri —, Sat —, Sun 2.37K; Anna From Mexico Thu —, Fri —, Sat —, Sun 1.85K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
