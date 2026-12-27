@@ -6107,3 +6107,5 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-27 20:08:56+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-27 20:17:22+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-27 20:24:00+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-27 20:28:38+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-27 20:31:09+05:30,,error,200,no trending widget in response (failure 1),,error,
