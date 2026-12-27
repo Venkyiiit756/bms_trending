@@ -5644,7 +5644,7 @@
     "page_slug": "karnan-malayalam",
     "csv": "data/ET00009264.csv",
     "headers_csv": "data/ET00009264_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-24"
   },
   {
@@ -5656,7 +5656,7 @@
     "page_slug": "rosie-the-saffron-chapter",
     "csv": "data/ET00136444.csv",
     "headers_csv": "data/ET00136444_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-24"
   },
   {
@@ -5668,7 +5668,7 @@
     "page_slug": "kataana",
     "csv": "data/ET00409595.csv",
     "headers_csv": "data/ET00409595_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-24"
   },
   {
@@ -5680,7 +5680,7 @@
     "page_slug": "hailesso",
     "csv": "data/ET00466771.csv",
     "headers_csv": "data/ET00466771_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-24"
   },
   {
@@ -5692,7 +5692,7 @@
     "page_slug": "bts-world-tour-arirang-in-jakarta-live-viewing",
     "csv": "data/ET00526610.csv",
     "headers_csv": "data/ET00526610_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-24"
   },
   {

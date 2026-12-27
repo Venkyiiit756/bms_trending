@@ -2,6 +2,14 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-27
+- **Karnan (Malayalam)** (ET00009264): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Rosie: The Saffron Chapter** (ET00136444): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Kataana** (ET00409595): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Hailesso** (ET00466771): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **BTS World Tour 'Arirang' in Jakarta: Live Viewing** (ET00526610): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-26
 - added **Shrek The Third** (ET00002028), polled hourly
 - note: still above the 80 requests/hour budget after demotions
