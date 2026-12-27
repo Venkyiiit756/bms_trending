@@ -3,6 +3,21 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-27
+- added **Bad Hair** (ET00301109), polled hourly
+- **Tarot** (ET00392657): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Witch Revenge** (ET00421026): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Obsession ** (ET00480914): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **A Quiet Place - Part 2** (ET00122112): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Birds** (ET00302176): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Strangers: Chapter 3** (ET00484973): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Demoness Aka Seducer** (ET00501534): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Night Swim** (ET00372010): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Black Phone 2** (ET00458682): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Cabin Fever** (ET00002998): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Carol Doda Topless at the Condor** (ET00438379): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-27
 - **Karnan (Malayalam)** (ET00009264): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Rosie: The Saffron Chapter** (ET00136444): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Kataana** (ET00409595): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)

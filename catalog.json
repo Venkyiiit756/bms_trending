@@ -75,7 +75,7 @@
  },
  "ET00002998": {
   "first_seen": "2026-12-14",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-27",
   "name": "Cabin Fever",
   "page_slug": "cabin-fever",
   "last_checked": null,
@@ -107,7 +107,7 @@
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-25",
+  "last_listed": "2026-12-27",
   "name": "Charlie`s Angels",
   "page_slug": "charlies-angels",
   "last_checked": null,
@@ -170,7 +170,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-24",
+  "last_listed": "2026-12-27",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -184,7 +184,7 @@
  },
  "ET00005079": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-26",
+  "last_listed": "2026-12-27",
   "name": "The Expendables",
   "page_slug": "the-expendables",
   "last_checked": null,
@@ -627,7 +627,7 @@
  },
  "ET00122112": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-27",
   "name": "A Quiet Place - Part 2",
   "page_slug": "a-quiet-place-part-2",
   "last_checked": null,
@@ -728,9 +728,17 @@
   "release": "Dec 24, 2026",
   "book": false
  },
+ "ET00301109": {
+  "first_seen": "2026-12-27",
+  "last_listed": "2026-12-27",
+  "name": "Bad Hair",
+  "page_slug": "bad-hair",
+  "last_checked": null,
+  "figure": null
+ },
  "ET00302176": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-27",
   "name": "The Birds",
   "page_slug": "the-birds",
   "last_checked": null,
@@ -835,7 +843,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-25",
+  "last_listed": "2026-12-27",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -849,7 +857,7 @@
  },
  "ET00306985": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-26",
+  "last_listed": "2026-12-27",
   "name": "Jaws 2",
   "page_slug": "jaws-2",
   "last_checked": null,
@@ -1007,7 +1015,7 @@
  },
  "ET00311712": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-26",
+  "last_listed": "2026-12-27",
   "name": "Uncharted",
   "page_slug": "uncharted",
   "last_checked": null,
@@ -1042,7 +1050,7 @@
   "page_slug": "varsham-telugu",
   "first_seen": "2026-10-18",
   "last_listed": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-27",
   "figure": "none",
   "group": "EG00312207",
   "languages": [
@@ -1338,7 +1346,7 @@
  },
  "ET00360023": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-25",
+  "last_listed": "2026-12-27",
   "name": "The Swan Princess: A Fairytale Is Born",
   "page_slug": "the-swan-princess-a-fairytale-is-born",
   "last_checked": null,
@@ -1406,7 +1414,7 @@
  },
  "ET00372010": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-03",
+  "last_listed": "2026-12-27",
   "name": "Night Swim",
   "page_slug": "night-swim",
   "last_checked": null,
@@ -1532,7 +1540,7 @@
  },
  "ET00392657": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-01",
+  "last_listed": "2026-12-27",
   "name": "Tarot",
   "page_slug": "tarot",
   "last_checked": null,
@@ -1796,7 +1804,7 @@
  },
  "ET00421026": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-17",
+  "last_listed": "2026-12-27",
   "name": "The Witch Revenge",
   "page_slug": "the-witch-revenge",
   "last_checked": null,
@@ -1946,7 +1954,7 @@
  },
  "ET00438379": {
   "first_seen": "2026-12-16",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-27",
   "name": "Carol Doda Topless at the Condor",
   "page_slug": "carol-doda-topless-at-the-condor",
   "last_checked": null,
@@ -2241,7 +2249,7 @@
  },
  "ET00458682": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-27",
   "name": "The Black Phone 2",
   "page_slug": "the-black-phone-2",
   "last_checked": null,
@@ -2566,7 +2574,7 @@
  },
  "ET00480914": {
   "first_seen": "2026-12-01",
-  "last_listed": "2026-12-14",
+  "last_listed": "2026-12-27",
   "name": "Obsession ",
   "page_slug": "obsession",
   "last_checked": null,
@@ -2666,7 +2674,7 @@
  },
  "ET00484973": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-27",
   "name": "The Strangers: Chapter 3",
   "page_slug": "the-strangers-chapter-3",
   "last_checked": null,
@@ -2903,7 +2911,7 @@
   "page_slug": "verity",
   "first_seen": "2026-10-18",
   "last_listed": "2026-12-27",
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-27",
   "figure": "none",
   "group": "EG00494473",
   "languages": [
@@ -2950,7 +2958,7 @@
  },
  "ET00501534": {
   "first_seen": "2026-12-03",
-  "last_listed": "2026-12-16",
+  "last_listed": "2026-12-27",
   "name": "The Demoness Aka Seducer",
   "page_slug": "the-demoness-aka-seducer",
   "last_checked": null,
@@ -3205,7 +3213,7 @@
   "page_slug": "other-mommy",
   "first_seen": "2026-10-18",
   "last_listed": "2026-10-22",
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-27",
   "figure": "none",
   "group": "EG00503889",
   "languages": [
@@ -4019,7 +4027,7 @@
  },
  "ET00519574": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-25",
+  "last_listed": "2026-12-27",
   "name": "One Last Shot",
   "page_slug": "one-last-shot",
   "last_checked": null,
@@ -4619,7 +4627,7 @@
  },
  "ET00523105": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-26",
+  "last_listed": "2026-12-27",
   "name": "Zip Wire",
   "page_slug": "zip-wire",
   "last_checked": null,
@@ -6277,7 +6285,7 @@
   "page_slug": "kshanam-oka-maranam",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-17"
+  "upcoming": "2026-12-27"
  },
  "ET00526670": {
   "first_seen": "2026-12-16",

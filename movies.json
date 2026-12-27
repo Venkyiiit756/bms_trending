@@ -3679,8 +3679,7 @@
     "csv": "data/ET00392657.csv",
     "headers_csv": "data/ET00392657_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00421026",
@@ -3692,8 +3691,7 @@
     "csv": "data/ET00421026.csv",
     "headers_csv": "data/ET00421026_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00429656",
@@ -3718,8 +3716,7 @@
     "csv": "data/ET00480914.csv",
     "headers_csv": "data/ET00480914_headers.csv",
     "every": 21600,
-    "added": "2026-12-01",
-    "paused": true
+    "added": "2026-12-01"
   },
   {
     "key": "et00492368",
@@ -3857,8 +3854,7 @@
     "csv": "data/ET00122112.csv",
     "headers_csv": "data/ET00122112_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00302176",
@@ -3870,8 +3866,7 @@
     "csv": "data/ET00302176.csv",
     "headers_csv": "data/ET00302176_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00353346",
@@ -3973,8 +3968,7 @@
     "csv": "data/ET00484973.csv",
     "headers_csv": "data/ET00484973_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00501534",
@@ -3986,8 +3980,7 @@
     "csv": "data/ET00501534.csv",
     "headers_csv": "data/ET00501534_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00513763",
@@ -4051,8 +4044,7 @@
     "csv": "data/ET00372010.csv",
     "headers_csv": "data/ET00372010_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00452913",
@@ -4077,8 +4069,7 @@
     "csv": "data/ET00458682.csv",
     "headers_csv": "data/ET00458682_headers.csv",
     "every": 21600,
-    "added": "2026-12-03",
-    "paused": true
+    "added": "2026-12-03"
   },
   {
     "key": "et00471500",
@@ -4951,8 +4942,7 @@
     "csv": "data/ET00002998.csv",
     "headers_csv": "data/ET00002998_headers.csv",
     "every": 21600,
-    "added": "2026-12-14",
-    "paused": true
+    "added": "2026-12-14"
   },
   {
     "key": "et00003082",
@@ -5169,8 +5159,7 @@
     "csv": "data/ET00438379.csv",
     "headers_csv": "data/ET00438379_headers.csv",
     "every": 21600,
-    "added": "2026-12-16",
-    "paused": true
+    "added": "2026-12-16"
   },
   {
     "key": "et00526464",
@@ -5922,5 +5911,17 @@
     "headers_csv": "data/ET00002028_headers.csv",
     "every": 3600,
     "added": "2026-12-26"
+  },
+  {
+    "key": "et00301109",
+    "name": "Bad Hair",
+    "eventcode": "ET00301109",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "bad-hair",
+    "csv": "data/ET00301109.csv",
+    "headers_csv": "data/ET00301109_headers.csv",
+    "every": 3600,
+    "added": "2026-12-27"
   }
 ]
