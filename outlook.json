@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-27T20:11+05:30",
- "as_of": "Sun 27 Dec 8:00 PM",
+ "generated_at": "2026-12-28T00:37+05:30",
+ "as_of": "Mon 28 Dec 12:00 AM",
  "mode": "template",
  "model": null,
- "headline": "No hourly forecast is available right now.",
- "bullets": [],
- "watch": [],
+ "headline": "Avengers Doomsday… is expected to see about 2.5K tickets in 12–1 AM (range 2.2K to 2.8K).",
+ "bullets": [
+  "Avengers Doomsday…: 2.5K expected in 12–1 AM."
+ ],
+ "watch": [
+  "Tomorrow is weekday.",
+  "Review and word-of-mouth information is only collected for films switched on, not this one."
+ ],
  "usage": null
 }
