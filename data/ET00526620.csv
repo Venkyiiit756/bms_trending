@@ -117,3 +117,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-27 03:09:24+05:30,Reality,24_hours,154.75K,154.75K tickets booked in last 24 hours,2026-12-27 02:51:39+05:30,change,2026-12-27 03:09:24+05:30
 2026-12-27 04:04:24+05:30,Reality,24_hours,154.71K,154.71K tickets booked in last 24 hours,2026-12-27 03:09:24+05:30,change,2026-12-27 04:04:24+05:30
 2026-12-27 04:59:25+05:30,Reality,24_hours,154.68K,154.68K tickets booked in last 24 hours,2026-12-27 04:04:24+05:30,change,2026-12-27 04:59:25+05:30
+2026-12-27 05:54:25+05:30,Reality,24_hours,154.63K,154.63K tickets booked in last 24 hours,2026-12-27 04:59:25+05:30,change,2026-12-27 05:54:25+05:30
