@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-27
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-27
 - added **Jumanji Open World 3d** (ET00526622), polled hourly
 - added **VISA: Vintara Saradaga** (ET00526720), polled hourly
 - note: still above the 80 requests/hour budget after demotions
