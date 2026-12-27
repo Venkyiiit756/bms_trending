@@ -217,7 +217,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-25",
+  "last_listed": "2026-12-27",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -305,7 +305,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-24",
+  "last_listed": "2026-12-27",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -734,7 +734,13 @@
   "name": "Bad Hair",
   "page_slug": "bad-hair",
   "last_checked": null,
-  "figure": null
+  "figure": null,
+  "group": "EG00301093",
+  "languages": [
+   "English"
+  ],
+  "release": "Oct 23, 2020",
+  "book": false
  },
  "ET00302176": {
   "first_seen": "2026-12-03",
@@ -902,7 +908,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-25",
+  "last_listed": "2026-12-27",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -1205,7 +1211,7 @@
  },
  "ET00325459": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-26",
+  "last_listed": "2026-12-27",
   "name": "The Lost City",
   "page_slug": "the-lost-city",
   "last_checked": null,
@@ -2821,7 +2827,7 @@
  },
  "ET00493813": {
   "first_seen": "2026-12-03",
-  "last_listed": null,
+  "last_listed": "2026-12-27",
   "name": "Jumanji: Open World",
   "page_slug": "jumanji-open-world",
   "last_checked": null,
@@ -3281,7 +3287,7 @@
  },
  "ET00507639": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-26",
+  "last_listed": "2026-12-27",
   "name": "Hunting Jessica Brok",
   "page_slug": "hunting-jessica-brok",
   "last_checked": null,
@@ -6228,6 +6234,15 @@
   "book": true,
   "book_opened": "2026-12-24"
  },
+ "ET00526622": {
+  "first_seen": "2026-12-27",
+  "last_listed": null,
+  "name": "Jumanji Open World 3d",
+  "page_slug": "jumanji-open-world-3d",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-27"
+ },
  "ET00526650": {
   "first_seen": "2026-12-14",
   "last_listed": "2026-12-23",
@@ -6399,6 +6414,15 @@
   "last_listed": null,
   "name": "Avengers: Secret Wars",
   "page_slug": "avengers-secret-wars",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-27"
+ },
+ "ET00526720": {
+  "first_seen": "2026-12-27",
+  "last_listed": null,
+  "name": "VISA: Vintara Saradaga",
+  "page_slug": "visa-vintara-saradaga",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-27"

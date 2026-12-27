@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-27
+- added **Jumanji Open World 3d** (ET00526622), polled hourly
+- added **VISA: Vintara Saradaga** (ET00526720), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-27
 - added **Bad Hair** (ET00301109), polled hourly
 - **Tarot** (ET00392657): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **The Witch Revenge** (ET00421026): paused -> every 6 h (best hourly figure in 24 h: 0.0K)

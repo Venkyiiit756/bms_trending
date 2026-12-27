@@ -5923,5 +5923,29 @@
     "headers_csv": "data/ET00301109_headers.csv",
     "every": 3600,
     "added": "2026-12-27"
+  },
+  {
+    "key": "et00526622",
+    "name": "Jumanji Open World 3d",
+    "eventcode": "ET00526622",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "jumanji-open-world-3d",
+    "csv": "data/ET00526622.csv",
+    "headers_csv": "data/ET00526622_headers.csv",
+    "every": 3600,
+    "added": "2026-12-27"
+  },
+  {
+    "key": "et00526720",
+    "name": "VISA: Vintara Saradaga",
+    "eventcode": "ET00526720",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "visa-vintara-saradaga",
+    "csv": "data/ET00526720.csv",
+    "headers_csv": "data/ET00526720_headers.csv",
+    "every": 3600,
+    "added": "2026-12-27"
   }
 ]
