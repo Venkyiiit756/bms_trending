@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-28
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-28
 - **Gyarah** (ET00048217): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Gurubrahma** (ET00131916): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - **Gobar** (ET00310513): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
