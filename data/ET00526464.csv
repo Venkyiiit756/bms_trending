@@ -288,3 +288,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-28 11:40:42+05:30,Love Bite,1_hour,1.01K,1.01K tickets booked in last 1 hour,2026-12-28 10:45:42+05:30,change,2026-12-28 11:40:42+05:30
 2026-12-28 12:37:35+05:30,Love Bite,24_hours,27.68K,27.68K tickets booked in last 24 hours,2026-12-28 11:40:42+05:30,change,2026-12-28 12:37:35+05:30
 2026-12-28 13:33:34+05:30,Love Bite,1_hour,1.08K,1.08K tickets booked in last 1 hour,2026-12-28 12:37:35+05:30,change,2026-12-28 13:33:34+05:30
+2026-12-28 14:29:34+05:30,Love Bite,1_hour,1.03K,1.03K tickets booked in last 1 hour,2026-12-28 13:33:34+05:30,change,2026-12-28 14:29:34+05:30
