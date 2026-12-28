@@ -136,3 +136,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-28 09:41:37+05:30,Anna From Mexico,24_hours,17.5K,17.5K tickets booked in last 24 hours,2026-12-28 08:34:37+05:30,change,2026-12-28 09:41:37+05:30
 2026-12-28 10:37:06+05:30,Anna From Mexico,24_hours,16.7K,16.7K tickets booked in last 24 hours,2026-12-28 09:41:37+05:30,change,2026-12-28 10:37:06+05:30
 2026-12-28 11:33:07+05:30,Anna From Mexico,24_hours,15.42K,15.42K tickets booked in last 24 hours,2026-12-28 10:37:06+05:30,change,2026-12-28 11:33:07+05:30
+2026-12-28 12:34:19+05:30,Anna From Mexico,24_hours,13.99K,13.99K tickets booked in last 24 hours,2026-12-28 11:33:07+05:30,change,2026-12-28 12:34:19+05:30
