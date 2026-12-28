@@ -2,6 +2,18 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-28
+- **Gyarah** (ET00048217): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Gurubrahma** (ET00131916): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Gobar** (ET00310513): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Kallapart** (ET00320967): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Guest Unwanted** (ET00325728): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Ghe Double** (ET00338879): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Gajaman (3D)** (ET00345077): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Premaku Namaskaram** (ET00526696): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Avengers: Secret Wars** (ET00526718): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-27
 - note: still above the 80 requests/hour budget after demotions
 

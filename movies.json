@@ -5693,7 +5693,7 @@
     "page_slug": "gyarah",
     "csv": "data/ET00048217.csv",
     "headers_csv": "data/ET00048217_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5705,7 +5705,7 @@
     "page_slug": "gurubrahma",
     "csv": "data/ET00131916.csv",
     "headers_csv": "data/ET00131916_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5717,7 +5717,7 @@
     "page_slug": "gobar",
     "csv": "data/ET00310513.csv",
     "headers_csv": "data/ET00310513_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5729,7 +5729,7 @@
     "page_slug": "kallapart",
     "csv": "data/ET00320967.csv",
     "headers_csv": "data/ET00320967_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5741,7 +5741,7 @@
     "page_slug": "guest-unwanted",
     "csv": "data/ET00325728.csv",
     "headers_csv": "data/ET00325728_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5753,7 +5753,7 @@
     "page_slug": "ghe-double",
     "csv": "data/ET00338879.csv",
     "headers_csv": "data/ET00338879_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5765,7 +5765,7 @@
     "page_slug": "gajaman-3d",
     "csv": "data/ET00345077.csv",
     "headers_csv": "data/ET00345077_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5777,7 +5777,7 @@
     "page_slug": "premaku-namaskaram",
     "csv": "data/ET00526696.csv",
     "headers_csv": "data/ET00526696_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
@@ -5789,7 +5789,7 @@
     "page_slug": "avengers-secret-wars",
     "csv": "data/ET00526718.csv",
     "headers_csv": "data/ET00526718_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-25"
   },
   {
