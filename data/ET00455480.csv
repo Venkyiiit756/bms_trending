@@ -217,3 +217,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-28 12:33:04+05:30,King,1_hour,12.32K,12.32K tickets booked in last 1 hour,2026-12-28 11:37:06+05:30,change,2026-12-28 12:33:04+05:30
 2026-12-28 13:28:11+05:30,King,1_hour,13.52K,13.52K tickets booked in last 1 hour,2026-12-28 12:33:04+05:30,change,2026-12-28 13:28:11+05:30
 2026-12-28 14:23:11+05:30,King,1_hour,13.76K,13.76K tickets booked in last 1 hour,2026-12-28 13:28:11+05:30,change,2026-12-28 14:23:11+05:30
+2026-12-28 15:18:11+05:30,King,1_hour,13.54K,13.54K tickets booked in last 1 hour,2026-12-28 14:23:11+05:30,change,2026-12-28 15:18:11+05:30
