@@ -3506,7 +3506,8 @@
     "csv": "data/ET00413291.csv",
     "headers_csv": "data/ET00413291_headers.csv",
     "every": 21600,
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "paused": true
   },
   {
     "key": "et00078437",
@@ -4093,7 +4094,7 @@
     "page_slug": "jumanji-open-world",
     "csv": "data/ET00493813.csv",
     "headers_csv": "data/ET00493813_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-03"
   },
   {
@@ -5801,7 +5802,7 @@
     "page_slug": "jhimma-3",
     "csv": "data/ET00501318.csv",
     "headers_csv": "data/ET00501318_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5813,7 +5814,7 @@
     "page_slug": "werwulf",
     "csv": "data/ET00509869.csv",
     "headers_csv": "data/ET00509869_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5825,7 +5826,7 @@
     "page_slug": "reunion-2026",
     "csv": "data/ET00510068.csv",
     "headers_csv": "data/ET00510068_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5837,7 +5838,7 @@
     "page_slug": "sangeetha-bar-restaurant",
     "csv": "data/ET00520775.csv",
     "headers_csv": "data/ET00520775_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5849,7 +5850,7 @@
     "page_slug": "de-gaulle-part-2-liberte",
     "csv": "data/ET00522495.csv",
     "headers_csv": "data/ET00522495_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5861,7 +5862,7 @@
     "page_slug": "life-of-nitin",
     "csv": "data/ET00524929.csv",
     "headers_csv": "data/ET00524929_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5873,7 +5874,7 @@
     "page_slug": "nayak",
     "csv": "data/ET00526694.csv",
     "headers_csv": "data/ET00526694_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5885,7 +5886,7 @@
     "page_slug": "ondu-mara-mooru-kombegalu",
     "csv": "data/ET00526735.csv",
     "headers_csv": "data/ET00526735_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5897,7 +5898,7 @@
     "page_slug": "dildar",
     "csv": "data/ET00526514.csv",
     "headers_csv": "data/ET00526514_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5909,7 +5910,7 @@
     "page_slug": "shrek-the-third",
     "csv": "data/ET00002028.csv",
     "headers_csv": "data/ET00002028_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-26"
   },
   {
@@ -5947,5 +5948,17 @@
     "headers_csv": "data/ET00526720_headers.csv",
     "every": 3600,
     "added": "2026-12-27"
+  },
+  {
+    "key": "et00526743",
+    "name": "Hari Hara Putra",
+    "eventcode": "ET00526743",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "hari-hara-putra",
+    "csv": "data/ET00526743.csv",
+    "headers_csv": "data/ET00526743_headers.csv",
+    "every": 3600,
+    "added": "2026-12-29"
   }
 ]

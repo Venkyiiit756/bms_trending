@@ -2,6 +2,22 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-29
+- added **Hari Hara Putra** (ET00526743), polled hourly
+- **Gladiator II** (ET00413291): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Jumanji: Open World** (ET00493813): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Jhimma 3** (ET00501318): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Werwulf** (ET00509869): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Reunion (2026)** (ET00510068): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Sangeetha Bar & Restaurant** (ET00520775): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **De Gaulle: Part 2 - Liberte** (ET00522495): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Life of Nitin** (ET00524929): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Nayak** (ET00526694): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Ondu Mara Mooru Kombegalu** (ET00526735): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Dildar** (ET00526514): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Shrek The Third** (ET00002028): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-28
 - note: still above the 80 requests/hour budget after demotions
 
