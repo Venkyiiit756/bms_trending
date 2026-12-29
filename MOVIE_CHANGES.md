@@ -3,6 +3,11 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-29
+- added **Monster (2027)** (ET00526754), polled hourly
+- added **Marriage Story** (ET00526772), polled hourly
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-29
 - **Ramayana** (ET00451914): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
 - note: still above the 80 requests/hour budget after demotions
 

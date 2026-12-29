@@ -5960,5 +5960,29 @@
     "headers_csv": "data/ET00526743_headers.csv",
     "every": 3600,
     "added": "2026-12-29"
+  },
+  {
+    "key": "et00526754",
+    "name": "Monster (2027)",
+    "eventcode": "ET00526754",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "monster-2027",
+    "csv": "data/ET00526754.csv",
+    "headers_csv": "data/ET00526754_headers.csv",
+    "every": 3600,
+    "added": "2026-12-29"
+  },
+  {
+    "key": "et00526772",
+    "name": "Marriage Story",
+    "eventcode": "ET00526772",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "marriage-story",
+    "csv": "data/ET00526772.csv",
+    "headers_csv": "data/ET00526772_headers.csv",
+    "every": 3600,
+    "added": "2026-12-29"
   }
 ]
