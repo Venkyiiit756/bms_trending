@@ -57,3 +57,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-29 23:44:58+05:30,Jumanji Open World 3d,24_hours,5.94K,5.94K tickets booked in last 24 hours,2026-12-29 22:49:46+05:30,change,2026-12-29 23:44:58+05:30
 2026-12-30 00:41:59+05:30,Jumanji Open World 3d,24_hours,6.64K,6.64K tickets booked in last 24 hours,2026-12-29 23:44:58+05:30,change,2026-12-30 00:41:59+05:30
 2026-12-30 01:43:59+05:30,Jumanji Open World 3d,24_hours,6.99K,6.99K tickets booked in last 24 hours,2026-12-30 00:41:59+05:30,change,2026-12-30 01:43:59+05:30
+2026-12-30 02:43:57+05:30,Jumanji Open World 3d,24_hours,7.23K,7.23K tickets booked in last 24 hours,2026-12-30 01:43:59+05:30,change,2026-12-30 02:43:57+05:30
