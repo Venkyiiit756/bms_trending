@@ -579,7 +579,7 @@
   "languages": [
    "Telugu"
   ],
-  "release": "Feb 05, 2027",
+  "release": "Mar 25, 2027",
   "book": false
  },
  "ET00099589": {
@@ -1880,7 +1880,7 @@
   "page_slug": "rajini-the-jailer-2",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "figure": "none",
   "group": "EG00427297",
   "languages": [
@@ -1988,7 +1988,7 @@
  },
  "ET00439706": {
   "first_seen": "2026-10-24",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Avengers: Doomsday",
   "page_slug": "avengers-doomsday",
   "last_checked": null,
@@ -2223,7 +2223,7 @@
  },
  "ET00455480": {
   "first_seen": "2026-10-31",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "King",
   "page_slug": "king",
   "last_checked": null,
@@ -2545,7 +2545,7 @@
   "page_slug": "drishyam-the-conclusion",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "figure": "none",
   "group": "EG00475391",
   "languages": [
@@ -2576,7 +2576,7 @@
   "page_slug": "guns-and-gangs",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-28"
+  "upcoming": "2026-12-29"
  },
  "ET00480914": {
   "first_seen": "2026-12-01",
@@ -2664,7 +2664,7 @@
   "page_slug": "ranabaali",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "figure": "none",
   "group": "EG00480978",
   "languages": [
@@ -2760,7 +2760,7 @@
  },
  "ET00491771": {
   "first_seen": "2026-10-25",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Dune: Part Three",
   "page_slug": "dune-part-three",
   "last_checked": null,
@@ -2832,7 +2832,7 @@
   "page_slug": "jumanji-open-world",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-28",
+  "upcoming": "2026-12-29",
   "group": "EG00491075",
   "languages": [
    "English",
@@ -3005,7 +3005,7 @@
  },
  "ET00502500": {
   "first_seen": "2026-10-31",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Eetha",
   "page_slug": "eetha",
   "last_checked": null,
@@ -3616,10 +3616,10 @@
   "group": "EG00511916",
   "languages": [
    "Telugu",
+   "Hindi",
    "Malayalam",
    "Kannada",
-   "Tamil",
-   "Hindi"
+   "Tamil"
   ],
   "release": "Jan 01, 2027",
   "book": false,
@@ -3906,7 +3906,7 @@
   "page_slug": "jailer-2",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-12",
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "figure": "none",
   "group": "EG00515691",
   "languages": [
@@ -3947,7 +3947,7 @@
  },
  "ET00518849": {
   "first_seen": "2026-12-20",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Irandu Vaanam",
   "page_slug": "irandu-vaanam",
   "last_checked": null,
@@ -4032,7 +4032,7 @@
   "page_slug": "comrade-kalyan",
   "first_seen": "2026-10-18",
   "last_listed": "2026-11-03",
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "figure": "none",
   "group": "EG00516643",
   "languages": [
@@ -4100,7 +4100,7 @@
  },
  "ET00519984": {
   "first_seen": "2026-11-18",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Dada",
   "page_slug": "dada",
   "last_checked": null,
@@ -5013,7 +5013,7 @@
  },
  "ET00524933": {
   "first_seen": "2026-12-18",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Athimanoharam",
   "page_slug": "athimanoharam",
   "last_checked": null,
@@ -6086,7 +6086,7 @@
  },
  "ET00526528": {
   "first_seen": "2026-12-04",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Idupu Kayitham",
   "page_slug": "idupu-kayitham",
   "last_checked": null,
@@ -6230,7 +6230,7 @@
  },
  "ET00526620": {
   "first_seen": "2026-12-15",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Reality",
   "page_slug": "reality",
   "last_checked": null,
@@ -6396,7 +6396,7 @@
  },
  "ET00526713": {
   "first_seen": "2026-12-22",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-29",
   "name": "Rendu Aakashalu",
   "page_slug": "rendu-aakashalu",
   "last_checked": null,

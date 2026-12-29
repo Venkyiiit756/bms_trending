@@ -467,7 +467,7 @@
     "page_slug": "namit-malhotras-ramayana",
     "csv": "data/ET00451914.csv",
     "headers_csv": "data/ET00451914_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-10-22"
   },
   {

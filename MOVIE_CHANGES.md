@@ -3,6 +3,10 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-29
+- **Ramayana** (ET00451914): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-29
 - added **Hari Hara Putra** (ET00526743), polled hourly
 - **Gladiator II** (ET00413291): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
 - **Jumanji: Open World** (ET00493813): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
