@@ -4240,5 +4240,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2026-12-29 15:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 2–3 PM (Tue 29 Dec)\n\n1. Eetha: 3.97K\n2. Rendu Aakashalu: 2.96K\n3. Dune: Part Three: 1.42K\n\n#Eetha #RenduAakashalu #BoxOffice",
+  "images": [
+   "posts/2026-12-29/1500/1.png",
+   "posts/2026-12-29/1500/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (2–3 PM, Tue 29 Dec), with change against the same hour yesterday: Eetha 3.97K; Rendu Aakashalu 2.96K; Dune: Part Three 1.42K",
+   "Table of tickets booked in the hour 2–3 PM on each of the last four days: Eetha Sat 4.31K, Sun —, Mon —, Tue 3.97K; Rendu Aakashalu Sat —, Sun 2.37K, Mon —, Tue 2.96K; Dune: Part Three Sat —, Sun —, Mon —, Tue 1.42K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
