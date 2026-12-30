@@ -3,6 +3,12 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-30
+- added **Super Kaand** (ET00513419), polled hourly
+- added **Mugguru Kothulu** (ET00526787), polled hourly
+- **Gladiator II** (ET00413291): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-30
 - note: still above the 80 requests/hour budget after demotions
 
 ## 2026-12-30

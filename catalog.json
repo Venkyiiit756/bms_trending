@@ -617,7 +617,7 @@
   "page_slug": "golmaal-5",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-22",
+  "upcoming": "2026-12-30",
   "group": "EG00094711",
   "languages": [
    "Hindi"
@@ -783,7 +783,7 @@
   "page_slug": "jumanji",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-29",
+  "upcoming": "2026-12-30",
   "group": "EG00302373",
   "languages": [
    "English"
@@ -1744,7 +1744,7 @@
  },
  "ET00413291": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-22",
+  "last_listed": "2026-12-30",
   "name": "Gladiator II",
   "page_slug": "gladiator-ii",
   "last_checked": null,
@@ -2582,7 +2582,7 @@
   "page_slug": "guns-and-gangs",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-29"
+  "upcoming": "2026-12-30"
  },
  "ET00480914": {
   "first_seen": "2026-12-01",
@@ -2794,7 +2794,7 @@
   ],
   "release": "May 15, 2026",
   "book": false,
-  "upcoming": "2026-12-27"
+  "upcoming": "2026-12-30"
  },
  "ET00493076": {
   "first_seen": "2026-10-24",
@@ -3496,6 +3496,15 @@
   "book": true,
   "upcoming": "2026-10-28"
  },
+ "ET00513419": {
+  "first_seen": "2026-12-30",
+  "last_listed": null,
+  "name": "Super Kaand",
+  "page_slug": "super-kaand",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-30"
+ },
  "ET00513613": {
   "first_seen": "2026-11-03",
   "last_listed": "2026-11-16",
@@ -3898,7 +3907,14 @@
   "page_slug": "dear-astronaut",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-11-27"
+  "upcoming": "2026-11-27",
+  "group": "EG00515551",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Jan 01, 2027",
+  "book": true,
+  "book_opened": "2026-12-30"
  },
  "ET00518647": {
   "first_seen": "2026-10-31",
@@ -4666,7 +4682,7 @@
  },
  "ET00523105": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-30",
   "name": "Zip Wire",
   "page_slug": "zip-wire",
   "last_checked": null,
@@ -6401,7 +6417,7 @@
  },
  "ET00526696": {
   "first_seen": "2026-12-25",
-  "last_listed": null,
+  "last_listed": "2026-12-30",
   "name": "Premaku Namaskaram",
   "page_slug": "premaku-namaskaram",
   "last_checked": null,
@@ -6458,7 +6474,14 @@
   "page_slug": "visa-vintara-saradaga",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-30"
+  "upcoming": "2026-12-30",
+  "group": "EG00531514",
+  "languages": [
+   "Telugu"
+  ],
+  "release": "Jan 01, 2027",
+  "book": true,
+  "book_opened": "2026-12-30"
  },
  "ET00526735": {
   "first_seen": "2026-12-26",
@@ -6492,6 +6515,15 @@
   "last_listed": null,
   "name": "Marriage Story",
   "page_slug": "marriage-story",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-30"
+ },
+ "ET00526787": {
+  "first_seen": "2026-12-30",
+  "last_listed": null,
+  "name": "Mugguru Kothulu",
+  "page_slug": "mugguru-kothulu",
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-30"

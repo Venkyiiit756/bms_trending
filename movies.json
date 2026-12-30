@@ -3509,8 +3509,7 @@
     "csv": "data/ET00413291.csv",
     "headers_csv": "data/ET00413291_headers.csv",
     "every": 21600,
-    "added": "2026-11-28",
-    "paused": true
+    "added": "2026-11-28"
   },
   {
     "key": "et00078437",
@@ -6004,6 +6003,30 @@
     "page_slug": "vidiyum-kaathiru",
     "csv": "data/ET00522343.csv",
     "headers_csv": "data/ET00522343_headers.csv",
+    "every": 3600,
+    "added": "2026-12-30"
+  },
+  {
+    "key": "et00513419",
+    "name": "Super Kaand",
+    "eventcode": "ET00513419",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "super-kaand",
+    "csv": "data/ET00513419.csv",
+    "headers_csv": "data/ET00513419_headers.csv",
+    "every": 3600,
+    "added": "2026-12-30"
+  },
+  {
+    "key": "et00526787",
+    "name": "Mugguru Kothulu",
+    "eventcode": "ET00526787",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "mugguru-kothulu",
+    "csv": "data/ET00526787.csv",
+    "headers_csv": "data/ET00526787_headers.csv",
     "every": 3600,
     "added": "2026-12-30"
   }
