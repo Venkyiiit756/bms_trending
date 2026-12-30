@@ -2,6 +2,20 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-30
+- **Wildwood** (ET00516584): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mysaa** (ET00515083): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **AOT - Aakasamlo Oka Tara** (ET00482388): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Alias Rukmini** (ET00521603): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Train** (ET00522201): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Yadhbhavam Thadhbhavati** (ET00526503): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Mohabbat** (ET00526650): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **The Maze** (ET00526656): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Awarapan 2** (ET00439318): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Bad Hair** (ET00301109): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **VISA: Vintara Saradaga** (ET00526720): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-29
 - added **Monster (2027)** (ET00526754), polled hourly
 - added **Marriage Story** (ET00526772), polled hourly

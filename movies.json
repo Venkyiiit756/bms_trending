@@ -1012,7 +1012,8 @@
     "csv": "data/ET00516584.csv",
     "headers_csv": "data/ET00516584_headers.csv",
     "every": 21600,
-    "added": "2026-10-26"
+    "added": "2026-10-26",
+    "paused": true
   },
   {
     "key": "et00517730",
@@ -1383,7 +1384,7 @@
     "page_slug": "mysaa",
     "csv": "data/ET00515083.csv",
     "headers_csv": "data/ET00515083_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-11-02"
   },
   {
@@ -1897,7 +1898,8 @@
     "csv": "data/ET00482388.csv",
     "headers_csv": "data/ET00482388_headers.csv",
     "every": 21600,
-    "added": "2026-11-13"
+    "added": "2026-11-13",
+    "paused": true
   },
   {
     "key": "et00506939",
@@ -2265,7 +2267,8 @@
     "csv": "data/ET00521603.csv",
     "headers_csv": "data/ET00521603_headers.csv",
     "every": 21600,
-    "added": "2026-11-19"
+    "added": "2026-11-19",
+    "paused": true
   },
   {
     "key": "et00522599",
@@ -4107,7 +4110,8 @@
     "csv": "data/ET00522201.csv",
     "headers_csv": "data/ET00522201_headers.csv",
     "every": 21600,
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "paused": true
   },
   {
     "key": "et00526397",
@@ -4784,7 +4788,8 @@
     "csv": "data/ET00526503.csv",
     "headers_csv": "data/ET00526503_headers.csv",
     "every": 21600,
-    "added": "2026-12-11"
+    "added": "2026-12-11",
+    "paused": true
   },
   {
     "key": "et00526613",
@@ -4906,7 +4911,8 @@
     "csv": "data/ET00526650.csv",
     "headers_csv": "data/ET00526650_headers.csv",
     "every": 21600,
-    "added": "2026-12-14"
+    "added": "2026-12-14",
+    "paused": true
   },
   {
     "key": "et00003004",
@@ -5221,7 +5227,8 @@
     "csv": "data/ET00526656.csv",
     "headers_csv": "data/ET00526656_headers.csv",
     "every": 21600,
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "paused": true
   },
   {
     "key": "et00024245",
@@ -5311,7 +5318,8 @@
     "csv": "data/ET00439318.csv",
     "headers_csv": "data/ET00439318_headers.csv",
     "every": 21600,
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "paused": true
   },
   {
     "key": "et00526677",
@@ -5922,7 +5930,7 @@
     "page_slug": "bad-hair",
     "csv": "data/ET00301109.csv",
     "headers_csv": "data/ET00301109_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-27"
   },
   {
@@ -5946,7 +5954,7 @@
     "page_slug": "visa-vintara-saradaga",
     "csv": "data/ET00526720.csv",
     "headers_csv": "data/ET00526720_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-27"
   },
   {
