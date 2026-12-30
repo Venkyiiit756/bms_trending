@@ -3,6 +3,9 @@
 Written automatically by update_movies.py (daily).
 
 ## 2026-12-30
+- note: still above the 80 requests/hour budget after demotions
+
+## 2026-12-30
 - added **Vidiyum Kaathiru** (ET00522343), polled hourly
 - stopped tracking **Jumanji Open World 3d** (ET00526622): same counters as **Jumanji: Open World**
 - note: still above the 80 requests/hour budget after demotions
