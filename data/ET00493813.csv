@@ -107,3 +107,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-31 00:36:13+05:30,Jumanji: Open World,1_hour,2.53K,2.53K tickets booked in last 1 hour,2026-12-30 23:40:49+05:30,change,2026-12-31 00:36:13+05:30
 2026-12-31 01:33:12+05:30,Jumanji: Open World,1_hour,1.12K,1.12K tickets booked in last 1 hour,2026-12-31 00:36:13+05:30,change,2026-12-31 01:33:12+05:30
 2026-12-31 02:32:08+05:30,Jumanji: Open World,24_hours,56.45K,56.45K tickets booked in last 24 hours,2026-12-31 01:33:12+05:30,change,2026-12-31 02:32:08+05:30
+2026-12-31 03:27:08+05:30,Jumanji: Open World,24_hours,56.67K,56.67K tickets booked in last 24 hours,2026-12-31 02:32:08+05:30,change,2026-12-31 03:27:08+05:30
