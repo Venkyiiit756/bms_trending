@@ -107,7 +107,7 @@
  },
  "ET00003005": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-29",
+  "last_listed": "2026-12-30",
   "name": "Charlie`s Angels",
   "page_slug": "charlies-angels",
   "last_checked": null,
@@ -170,7 +170,7 @@
  },
  "ET00004832": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-30",
   "name": "Robin Hood",
   "page_slug": "robin-hood",
   "last_checked": null,
@@ -217,7 +217,7 @@
  },
  "ET00006471": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-30",
   "name": "Johnny English Reborn",
   "page_slug": "johnny-english-reborn",
   "last_checked": null,
@@ -305,7 +305,7 @@
  },
  "ET00015663": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-30",
   "name": "Jack Ryan: Shadow Recruit",
   "page_slug": "jack-ryan-shadow-recruit",
   "last_checked": null,
@@ -413,7 +413,7 @@
  },
  "ET00040397": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-29",
+  "last_listed": "2026-12-30",
   "name": "Mission: Impossible - Fallout",
   "page_slug": "mission-impossible-fallout",
   "last_checked": null,
@@ -507,7 +507,7 @@
  },
  "ET00078437": {
   "first_seen": "2026-11-29",
-  "last_listed": "2026-12-29",
+  "last_listed": "2026-12-30",
   "name": "Spider-Man: Far From Home",
   "page_slug": "spider-man-far-from-home",
   "last_checked": null,
@@ -849,7 +849,7 @@
  },
  "ET00306953": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-30",
   "name": "The Sum of All Fears",
   "page_slug": "the-sum-of-all-fears",
   "last_checked": null,
@@ -908,7 +908,7 @@
  },
  "ET00309788": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-30",
   "name": "Last Action Hero",
   "page_slug": "last-action-hero",
   "last_checked": null,
@@ -973,7 +973,7 @@
  },
  "ET00311119": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-29",
+  "last_listed": "2026-12-30",
   "name": "The Ghost and the Darkness",
   "page_slug": "the-ghost-and-the-darkness",
   "last_checked": null,
@@ -1021,7 +1021,7 @@
  },
  "ET00311712": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-29",
+  "last_listed": "2026-12-30",
   "name": "Uncharted",
   "page_slug": "uncharted",
   "last_checked": null,
@@ -1068,7 +1068,7 @@
  },
  "ET00312484": {
   "first_seen": "2026-11-28",
-  "last_listed": "2026-12-29",
+  "last_listed": "2026-12-30",
   "name": "The Balkan Line",
   "page_slug": "the-balkan-line",
   "last_checked": null,
@@ -2514,7 +2514,7 @@
  },
  "ET00476556": {
   "first_seen": "2026-11-27",
-  "last_listed": "2026-12-28",
+  "last_listed": "2026-12-30",
   "name": "Turbulence",
   "page_slug": "turbulence",
   "last_checked": null,
@@ -3614,23 +3614,24 @@
  },
  "ET00515083": {
   "first_seen": "2026-11-02",
-  "last_listed": null,
+  "last_listed": "2026-12-30",
   "name": "Mysaa",
   "page_slug": "mysaa",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-28",
+  "upcoming": "2026-12-30",
   "group": "EG00511916",
   "languages": [
    "Telugu",
-   "Tamil",
    "Malayalam",
+   "Tamil",
    "Hindi",
    "Kannada"
   ],
   "release": "Jan 01, 2027",
-  "book": false,
-  "listed_alert": "2026-11-02"
+  "book": true,
+  "listed_alert": "2026-11-02",
+  "book_opened": "2026-12-30"
  },
  "ET00515273": {
   "first_seen": "2026-12-23",
@@ -4529,6 +4530,15 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-10-30"
+ },
+ "ET00522343": {
+  "first_seen": "2026-12-30",
+  "last_listed": null,
+  "name": "Vidiyum Kaathiru",
+  "page_slug": "vidiyum-kaathiru",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2026-12-30"
  },
  "ET00522380": {
   "first_seen": "2026-11-27",

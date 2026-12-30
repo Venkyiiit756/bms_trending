@@ -5943,7 +5943,9 @@
     "csv": "data/ET00526622.csv",
     "headers_csv": "data/ET00526622_headers.csv",
     "every": 3600,
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "dup": true,
+    "paused": true
   },
   {
     "key": "et00526720",
@@ -5992,5 +5994,17 @@
     "headers_csv": "data/ET00526772_headers.csv",
     "every": 3600,
     "added": "2026-12-29"
+  },
+  {
+    "key": "et00522343",
+    "name": "Vidiyum Kaathiru",
+    "eventcode": "ET00522343",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "vidiyum-kaathiru",
+    "csv": "data/ET00522343.csv",
+    "headers_csv": "data/ET00522343_headers.csv",
+    "every": 3600,
+    "added": "2026-12-30"
   }
 ]
