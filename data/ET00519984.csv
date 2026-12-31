@@ -292,3 +292,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 00:26:29+05:30,,error,403,HTTP 403 (failure 1),,error,
 2027-01-01 01:04:14+05:30,,error,200,no trending widget in response (failure 1),,error,
 2027-01-01 02:00:44+05:30,,error,200,no trending widget in response (failure 1),,error,
+2027-01-01 02:55:44+05:30,,error,200,no trending widget in response (failure 1),,error,
