@@ -232,3 +232,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 03:55:33+05:30,Irandu Vaanam,1_hour,1.82K,1.82K tickets booked in last 1 hour,2027-01-01 02:07:29+05:30,change,2027-01-01 03:55:33+05:30
 2027-01-01 04:52:18+05:30,,error,403,HTTP 403 (failure 1),,error,
 2027-01-01 04:56:09+05:30,,error,403,HTTP 403 (failure 1),,error,
+2027-01-01 05:06:13+05:30,Irandu Vaanam,24_hours,485.61K,485.61K tickets booked in last 24 hours,2027-01-01 03:55:33+05:30,change,2027-01-01 05:06:13+05:30
