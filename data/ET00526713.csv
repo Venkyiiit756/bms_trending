@@ -212,3 +212,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 01:14:45+05:30,Rendu Aakashalu,1_hour,1.07K,1.07K tickets booked in last 1 hour,2026-12-31 23:40:21+05:30,change,2027-01-01 01:14:45+05:30
 2027-01-01 02:09:45+05:30,Rendu Aakashalu,24_hours,49.27K,49.27K tickets booked in last 24 hours,2027-01-01 01:14:45+05:30,change,2027-01-01 02:09:45+05:30
 2027-01-01 03:55:48+05:30,,error,403,HTTP 403 (failure 1),,error,
+2027-01-01 04:00:53+05:30,Rendu Aakashalu,24_hours,49.79K,49.79K tickets booked in last 24 hours,2027-01-01 02:09:45+05:30,change,2027-01-01 04:00:53+05:30
