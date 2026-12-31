@@ -116,3 +116,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-31 18:56:03+05:30,Mysaa,24_hours,10.2K,10.2K tickets booked in last 24 hours,2026-12-31 18:01:03+05:30,change,2026-12-31 18:56:03+05:30
 2026-12-31 19:51:04+05:30,Mysaa,24_hours,11K,11K tickets booked in last 24 hours,2026-12-31 18:56:03+05:30,change,2026-12-31 19:51:04+05:30
 2026-12-31 20:48:19+05:30,Mysaa,1_hour,1.1K,1.1K tickets booked in last 1 hour,2026-12-31 19:51:04+05:30,change,2026-12-31 20:48:19+05:30
+2026-12-31 21:43:59+05:30,Mysaa,1_hour,1.1K,1.1K tickets booked in last 1 hour,,heartbeat,
