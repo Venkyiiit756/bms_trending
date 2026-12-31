@@ -61,3 +61,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-30 05:13:16+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-30 06:08:16+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-30 07:03:16+05:30,,error,200,no trending widget in response (failure 1),,error,
+2027-01-01 03:58:18+05:30,VISA: Vintara Saradaga,24_hours,7.07K,7.07K tickets booked in last 24 hours,,start,2027-01-01 03:58:18+05:30

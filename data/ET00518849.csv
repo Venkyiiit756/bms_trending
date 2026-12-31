@@ -229,3 +229,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 02:04:13+05:30,,error,403,HTTP 403 (failure 1),,error,
 2027-01-01 02:07:29+05:30,Irandu Vaanam,1_hour,6.51K,6.51K tickets booked in last 1 hour,2027-01-01 01:08:29+05:30,change,2027-01-01 02:07:29+05:30
 2027-01-01 03:09:43+05:30,,error,429,HTTP 429 (failure 1),,error,
+2027-01-01 03:55:33+05:30,Irandu Vaanam,1_hour,1.82K,1.82K tickets booked in last 1 hour,2027-01-01 02:07:29+05:30,change,2027-01-01 03:55:33+05:30
