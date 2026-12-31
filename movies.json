@@ -3797,7 +3797,8 @@
     "csv": "data/ET00526481.csv",
     "headers_csv": "data/ET00526481_headers.csv",
     "every": 3600,
-    "added": "2026-12-02"
+    "added": "2026-12-02",
+    "paused": true
   },
   {
     "key": "et00507515",
@@ -5788,7 +5789,7 @@
     "page_slug": "premaku-namaskaram",
     "csv": "data/ET00526696.csv",
     "headers_csv": "data/ET00526696_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-25"
   },
   {
