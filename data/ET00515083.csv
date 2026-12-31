@@ -102,3 +102,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-31 06:11:40+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-31 07:06:40+05:30,,error,200,no trending widget in response (failure 1),,error,
 2026-12-31 08:01:40+05:30,Mysaa,24_hours,5.01K,5.01K tickets booked in last 24 hours,,start,2026-12-31 08:01:40+05:30
+2026-12-31 08:56:40+05:30,Mysaa,24_hours,5.27K,5.27K tickets booked in last 24 hours,2026-12-31 08:01:40+05:30,change,2026-12-31 08:56:40+05:30
