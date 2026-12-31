@@ -2581,7 +2581,8 @@
     "csv": "data/ET00452908.csv",
     "headers_csv": "data/ET00452908_headers.csv",
     "every": 21600,
-    "added": "2026-11-24"
+    "added": "2026-11-24",
+    "paused": true
   },
   {
     "key": "et00472260",
@@ -2593,7 +2594,8 @@
     "csv": "data/ET00472260.csv",
     "headers_csv": "data/ET00472260_headers.csv",
     "every": 21600,
-    "added": "2026-11-24"
+    "added": "2026-11-24",
+    "paused": true
   },
   {
     "key": "et00470973",
@@ -5214,7 +5216,8 @@
     "csv": "data/ET00526670.csv",
     "headers_csv": "data/ET00526670_headers.csv",
     "every": 21600,
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "paused": true
   },
   {
     "key": "et00526656",
@@ -6029,5 +6032,41 @@
     "headers_csv": "data/ET00526787_headers.csv",
     "every": 3600,
     "added": "2026-12-30"
+  },
+  {
+    "key": "et00507074",
+    "name": "Arjunan Per Paththu",
+    "eventcode": "ET00507074",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "arjunan-per-paththu",
+    "csv": "data/ET00507074.csv",
+    "headers_csv": "data/ET00507074_headers.csv",
+    "every": 3600,
+    "added": "2026-12-31"
+  },
+  {
+    "key": "et00526688",
+    "name": "Navoria",
+    "eventcode": "ET00526688",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "navoria",
+    "csv": "data/ET00526688.csv",
+    "headers_csv": "data/ET00526688_headers.csv",
+    "every": 3600,
+    "added": "2026-12-31"
+  },
+  {
+    "key": "et00526759",
+    "name": "Manduka",
+    "eventcode": "ET00526759",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "manduka",
+    "csv": "data/ET00526759.csv",
+    "headers_csv": "data/ET00526759_headers.csv",
+    "every": 3600,
+    "added": "2026-12-31"
   }
 ]

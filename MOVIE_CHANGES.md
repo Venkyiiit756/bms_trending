@@ -2,6 +2,15 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2026-12-31
+- added **Arjunan Per Paththu** (ET00507074), polled hourly
+- added **Navoria** (ET00526688), polled hourly
+- added **Manduka** (ET00526759), polled hourly
+- **Gunmaaster G9** (ET00452908): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Vrushakarma** (ET00472260): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- **Tholi Prema Katha** (ET00526670): every 6 h -> paused (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-30
 - added **Super Kaand** (ET00513419), polled hourly
 - added **Mugguru Kothulu** (ET00526787), polled hourly
