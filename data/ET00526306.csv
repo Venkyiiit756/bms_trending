@@ -1212,3 +1212,5 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2026-12-31 13:39:09+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-31 13:44:03+05:30,,error,403,HTTP 403 (failure 1),,error,
 2026-12-31 14:00:39+05:30,Avengers Doomsday Msinfinity Vsn 3d,1_hour,4.32K,4.32K tickets booked in last 1 hour,2026-12-31 12:32:45+05:30,change,2026-12-31 14:00:39+05:30
+2026-12-31 14:55:39+05:30,,error,403,HTTP 403 (failure 1),,error,
+2026-12-31 14:57:39+05:30,Avengers Doomsday Msinfinity Vsn 3d,1_hour,4.43K,4.43K tickets booked in last 1 hour,2026-12-31 14:00:39+05:30,change,2026-12-31 14:57:39+05:30
