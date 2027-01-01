@@ -217,3 +217,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 05:53:02+05:30,Rendu Aakashalu,24_hours,49.96K,49.96K tickets booked in last 24 hours,2027-01-01 04:55:54+05:30,change,2027-01-01 05:53:02+05:30
 2027-01-01 07:01:13+05:30,Rendu Aakashalu,24_hours,49.89K,49.89K tickets booked in last 24 hours,2027-01-01 05:53:02+05:30,change,2027-01-01 07:01:13+05:30
 2027-01-01 07:56:13+05:30,Rendu Aakashalu,24_hours,50.04K,50.04K tickets booked in last 24 hours,2027-01-01 07:01:13+05:30,change,2027-01-01 07:56:13+05:30
+2027-01-01 08:51:13+05:30,Rendu Aakashalu,1_hour,1.38K,1.38K tickets booked in last 1 hour,2027-01-01 07:56:13+05:30,change,2027-01-01 08:51:13+05:30
