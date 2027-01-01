@@ -2,6 +2,22 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2027-01-01
+- added **Kumbha Sambhava** (ET00526457), polled hourly
+- added **Eme Subbamma Idiye Eme Katha** (ET00526466), polled hourly
+- added **Havamaana Varadhi** (ET00526643), polled hourly
+- added **Asareeri** (ET00526652), polled hourly
+- added **Saagaavaram** (ET00526660), polled hourly
+- added **Nadeyuva Doni** (ET00526698), polled hourly
+- added **Kidukkachi Aliyan** (ET00526760), polled hourly
+- added **Hu_Ka_** (ET00526761), polled hourly
+- **Jhimma 3** (ET00501318): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **VISA: Vintara Saradaga** (ET00526720): every 6 h -> hourly (best hourly figure in 24 h: 0.0K)
+- **Hari Hara Putra** (ET00526743): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Monster (2027)** (ET00526754): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Marriage Story** (ET00526772): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2026-12-31
 - note: still above the 80 requests/hour budget after demotions
 

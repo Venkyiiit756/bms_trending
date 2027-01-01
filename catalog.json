@@ -617,7 +617,7 @@
   "page_slug": "golmaal-5",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-30",
+  "upcoming": "2027-01-01",
   "group": "EG00094711",
   "languages": [
    "Hindi"
@@ -998,7 +998,7 @@
   "page_slug": "dragon",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00311151",
   "languages": [
    "Telugu",
@@ -2169,7 +2169,7 @@
   "page_slug": "spirit",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00449868",
   "languages": [
    "Hindi",
@@ -2234,7 +2234,7 @@
   "page_slug": "king",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00453178",
   "languages": [
    "Hindi",
@@ -2441,7 +2441,7 @@
   "page_slug": "varanasi",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00468658",
   "languages": [
    "Telugu"
@@ -2582,7 +2582,7 @@
   "page_slug": "guns-and-gangs",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31"
+  "upcoming": "2027-01-01"
  },
  "ET00480914": {
   "first_seen": "2026-12-01",
@@ -2771,7 +2771,7 @@
   "page_slug": "dune-part-three",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00489079",
   "languages": [
    "English",
@@ -2794,7 +2794,7 @@
   ],
   "release": "May 15, 2026",
   "book": false,
-  "upcoming": "2026-12-31"
+  "upcoming": "2027-01-01"
  },
  "ET00493076": {
   "first_seen": "2026-10-24",
@@ -3436,7 +3436,7 @@
   "page_slug": "werwulf",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31"
+  "upcoming": "2027-01-01"
  },
  "ET00510068": {
   "first_seen": "2026-12-26",
@@ -3562,7 +3562,7 @@
   "page_slug": "kaaka",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31"
+  "upcoming": "2027-01-01"
  },
  "ET00514068": {
   "first_seen": "2026-10-28",
@@ -3643,7 +3643,7 @@
   "page_slug": "mysaa",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00511916",
   "languages": [
    "Telugu",
@@ -3673,7 +3673,7 @@
   "page_slug": "king-100",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00512274",
   "languages": [
    "Telugu"
@@ -3991,7 +3991,7 @@
   "page_slug": "irandu-vaanam",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00515877",
   "languages": [
    "Tamil"
@@ -4160,7 +4160,7 @@
   "page_slug": "january-12-vidudala",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31"
+  "upcoming": "2027-01-01"
  },
  "ET00519986": {
   "first_seen": "2026-11-27",
@@ -5308,7 +5308,7 @@
   "page_slug": "josephine",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-03"
+  "upcoming": "2027-01-01"
  },
  "ET00525702": {
   "first_seen": "2026-11-12",
@@ -5524,7 +5524,7 @@
   "page_slug": "avengers-doomsday-3d",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31"
+  "upcoming": "2027-01-01"
  },
  "ET00526297": {
   "first_seen": "2026-12-11",
@@ -5888,6 +5888,15 @@
   "figure": null,
   "upcoming": "2026-11-26"
  },
+ "ET00526457": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Kumbha Sambhava",
+  "page_slug": "kumbha-sambhava",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
+ },
  "ET00526461": {
   "first_seen": "2026-12-08",
   "last_listed": "2026-12-16",
@@ -5934,6 +5943,15 @@
   "release": "Dec 11, 2026",
   "book": true,
   "book_opened": "2026-12-10"
+ },
+ "ET00526466": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Eme Subbamma Idiye Eme Katha",
+  "page_slug": "eme-subbamma-idiye-eme-katha",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
  },
  "ET00526469": {
   "first_seen": "2026-12-20",
@@ -6063,7 +6081,7 @@
   "page_slug": "ruby",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-17"
+  "upcoming": "2027-01-01"
  },
  "ET00526503": {
   "first_seen": "2026-12-11",
@@ -6139,7 +6157,7 @@
   "page_slug": "idupu-kayitham",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00527627",
   "languages": [
    "Telugu"
@@ -6283,7 +6301,7 @@
   "page_slug": "reality",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00528959",
   "languages": [
    "Telugu"
@@ -6299,7 +6317,16 @@
   "page_slug": "jumanji-open-world-3d",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31"
+  "upcoming": "2027-01-01"
+ },
+ "ET00526643": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Havamaana Varadhi",
+  "page_slug": "havamaana-varadhi",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
  },
  "ET00526650": {
   "first_seen": "2026-12-14",
@@ -6317,6 +6344,15 @@
   "book": true,
   "book_opened": "2026-12-16"
  },
+ "ET00526652": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Asareeri",
+  "page_slug": "asareeri",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
+ },
  "ET00526656": {
   "first_seen": "2026-12-16",
   "last_listed": "2026-12-23",
@@ -6332,6 +6368,15 @@
   "release": "Dec 18, 2026",
   "book": true,
   "book_opened": "2026-12-17"
+ },
+ "ET00526660": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Saagaavaram",
+  "page_slug": "saagaavaram",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
  },
  "ET00526661": {
   "first_seen": "2026-12-15",
@@ -6449,6 +6494,15 @@
   "book": true,
   "book_opened": "2026-12-31"
  },
+ "ET00526698": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Nadeyuva Doni",
+  "page_slug": "nadeyuva-doni",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
+ },
  "ET00526709": {
   "first_seen": "2026-12-20",
   "last_listed": null,
@@ -6465,7 +6519,7 @@
   "page_slug": "rendu-aakashalu",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00531355",
   "languages": [
    "Telugu"
@@ -6499,7 +6553,7 @@
   "page_slug": "visa-vintara-saradaga",
   "last_checked": null,
   "figure": null,
-  "upcoming": "2026-12-31",
+  "upcoming": "2027-01-01",
   "group": "EG00531514",
   "languages": [
    "Telugu"
@@ -6543,6 +6597,24 @@
   "last_checked": null,
   "figure": null,
   "upcoming": "2026-12-31"
+ },
+ "ET00526760": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Kidukkachi Aliyan",
+  "page_slug": "kidukkachi-aliyan",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
+ },
+ "ET00526761": {
+  "first_seen": "2027-01-01",
+  "last_listed": null,
+  "name": "Hu_Ka_",
+  "page_slug": "huka",
+  "last_checked": null,
+  "figure": null,
+  "upcoming": "2027-01-01"
  },
  "ET00526772": {
   "first_seen": "2026-12-29",

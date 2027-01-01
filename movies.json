@@ -5813,7 +5813,7 @@
     "page_slug": "jhimma-3",
     "csv": "data/ET00501318.csv",
     "headers_csv": "data/ET00501318_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-26"
   },
   {
@@ -5959,7 +5959,7 @@
     "page_slug": "visa-vintara-saradaga",
     "csv": "data/ET00526720.csv",
     "headers_csv": "data/ET00526720_headers.csv",
-    "every": 21600,
+    "every": 3600,
     "added": "2026-12-27"
   },
   {
@@ -5971,7 +5971,7 @@
     "page_slug": "hari-hara-putra",
     "csv": "data/ET00526743.csv",
     "headers_csv": "data/ET00526743_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-29"
   },
   {
@@ -5983,7 +5983,7 @@
     "page_slug": "monster-2027",
     "csv": "data/ET00526754.csv",
     "headers_csv": "data/ET00526754_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-29"
   },
   {
@@ -5995,7 +5995,7 @@
     "page_slug": "marriage-story",
     "csv": "data/ET00526772.csv",
     "headers_csv": "data/ET00526772_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-29"
   },
   {
@@ -6069,5 +6069,101 @@
     "headers_csv": "data/ET00526759_headers.csv",
     "every": 3600,
     "added": "2026-12-31"
+  },
+  {
+    "key": "et00526457",
+    "name": "Kumbha Sambhava",
+    "eventcode": "ET00526457",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kumbha-sambhava",
+    "csv": "data/ET00526457.csv",
+    "headers_csv": "data/ET00526457_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
+  },
+  {
+    "key": "et00526466",
+    "name": "Eme Subbamma Idiye Eme Katha",
+    "eventcode": "ET00526466",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "eme-subbamma-idiye-eme-katha",
+    "csv": "data/ET00526466.csv",
+    "headers_csv": "data/ET00526466_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
+  },
+  {
+    "key": "et00526643",
+    "name": "Havamaana Varadhi",
+    "eventcode": "ET00526643",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "havamaana-varadhi",
+    "csv": "data/ET00526643.csv",
+    "headers_csv": "data/ET00526643_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
+  },
+  {
+    "key": "et00526652",
+    "name": "Asareeri",
+    "eventcode": "ET00526652",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "asareeri",
+    "csv": "data/ET00526652.csv",
+    "headers_csv": "data/ET00526652_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
+  },
+  {
+    "key": "et00526660",
+    "name": "Saagaavaram",
+    "eventcode": "ET00526660",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "saagaavaram",
+    "csv": "data/ET00526660.csv",
+    "headers_csv": "data/ET00526660_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
+  },
+  {
+    "key": "et00526698",
+    "name": "Nadeyuva Doni",
+    "eventcode": "ET00526698",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "nadeyuva-doni",
+    "csv": "data/ET00526698.csv",
+    "headers_csv": "data/ET00526698_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
+  },
+  {
+    "key": "et00526760",
+    "name": "Kidukkachi Aliyan",
+    "eventcode": "ET00526760",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kidukkachi-aliyan",
+    "csv": "data/ET00526760.csv",
+    "headers_csv": "data/ET00526760_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
+  },
+  {
+    "key": "et00526761",
+    "name": "Hu_Ka_",
+    "eventcode": "ET00526761",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "huka",
+    "csv": "data/ET00526761.csv",
+    "headers_csv": "data/ET00526761_headers.csv",
+    "every": 3600,
+    "added": "2027-01-01"
   }
 ]
