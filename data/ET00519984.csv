@@ -312,3 +312,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 00:32:55+05:30,,error,403,HTTP 403 (failure 1),,error,
 2027-01-02 00:50:36+05:30,Dada,24_hours,6.43K,6.43K tickets booked in last 24 hours,2027-01-01 23:29:26+05:30,change,2027-01-02 00:50:36+05:30
 2027-01-02 01:45:36+05:30,Dada,24_hours,6.43K,6.43K tickets booked in last 24 hours,,heartbeat,
+2027-01-02 02:41:09+05:30,Dada,24_hours,6.43K,6.43K tickets booked in last 24 hours,,heartbeat,

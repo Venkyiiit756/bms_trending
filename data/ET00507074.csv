@@ -37,3 +37,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 23:51:28+05:30,,error,200,no trending widget in response (failure 1),,error,
 2027-01-02 00:53:06+05:30,,error,200,no trending widget in response (failure 1),,error,
 2027-01-02 01:48:06+05:30,,error,200,no trending widget in response (failure 1),,error,
+2027-01-02 02:43:21+05:30,,error,200,no trending widget in response (failure 1),,error,
