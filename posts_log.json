@@ -4262,5 +4262,19 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2027-01-01 14:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 1–2 PM (Fri 01 Jan)\n\n1. Irandu Vaanam: 32.21K (▲32% vs Thu)\n2. Mysaa: 6.45K\n3. Jhimma 3: 3.94K\n4. Love Bite: 1.64K\n5. Dune: Part Three: 1.42K (▲19% vs Thu)\n\n#IranduVaanam #Mysaa #BoxOffice",
+  "images": [
+   "posts/2027-01-01/1400/1.png",
+   "posts/2027-01-01/1400/2.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (1–2 PM, Fri 01 Jan), with change against the same hour yesterday: Irandu Vaanam 32.21K, ▲32% vs yesterday; Mysaa 6.45K; Jhimma 3 3.94K; Love Bite 1.64K; Dune: Part Three 1.42K, ▲19% vs yesterday",
+   "Line chart of tickets booked in the last hour for Irandu Vaanam through the day, today against yesterday."
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
