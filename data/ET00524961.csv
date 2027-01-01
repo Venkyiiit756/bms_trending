@@ -243,3 +243,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 13:57:33+05:30,Anna From Mexico,24_hours,9.01K,9.01K tickets booked in last 24 hours,2027-01-01 11:37:11+05:30,change,2027-01-01 13:57:33+05:30
 2027-01-01 14:52:33+05:30,Anna From Mexico,24_hours,9.26K,9.26K tickets booked in last 24 hours,2027-01-01 13:57:33+05:30,change,2027-01-01 14:52:33+05:30
 2027-01-01 18:48:31+05:30,Anna From Mexico,24_hours,11.29K,11.29K tickets booked in last 24 hours,2027-01-01 14:52:33+05:30,change,2027-01-01 18:48:31+05:30
+2027-01-01 21:53:11+05:30,,error,403,HTTP 403 (failure 1),,error,
