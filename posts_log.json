@@ -4302,5 +4302,17 @@
   ],
   "status": "kit",
   "tweet": null
+ },
+ {
+  "slot": "2027-01-01 22:00",
+  "text": "🎟️ Tickets booked on BookMyShow, 9–10 PM (Fri 01 Jan)\n\n1. Jhimma 3: 3.31K\n2. Love Bite: 1K\n\n#Jhimma3 #LoveBite #BoxOffice",
+  "images": [
+   "posts/2027-01-01/2200/1.png"
+  ],
+  "alt": [
+   "Table of tickets booked on BookMyShow in the last hour (9–10 PM, Fri 01 Jan), with change against the same hour yesterday: Jhimma 3 3.31K; Love Bite 1K"
+  ],
+  "status": "kit",
+  "tweet": null
  }
 ]
