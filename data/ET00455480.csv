@@ -310,3 +310,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-01 04:06:59+05:30,,error,403,HTTP 403 (failure 1),,error,
 2027-01-01 04:12:00+05:30,King,24_hours,166.57K,166.57K tickets booked in last 24 hours,2027-01-01 03:04:28+05:30,change,2027-01-01 04:12:00+05:30
 2027-01-01 05:45:00+05:30,King,24_hours,166.74K,166.74K tickets booked in last 24 hours,2027-01-01 04:12:00+05:30,change,2027-01-01 05:45:00+05:30
+2027-01-01 06:40:00+05:30,King,24_hours,166.82K,166.82K tickets booked in last 24 hours,2027-01-01 05:45:00+05:30,change,2027-01-01 06:40:00+05:30
