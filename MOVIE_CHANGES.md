@@ -2,6 +2,15 @@
 
 Written automatically by update_movies.py (daily).
 
+## 2027-01-02
+- added **Babylon** (ET00347886), polled hourly
+- added **Khashaba** (ET00505825), polled hourly
+- added **Veera Manikanta** (ET00526745), polled hourly
+- added **Kisi Ko Batana Mat** (ET00526774), polled hourly
+- **Vidiyum Kaathiru** (ET00522343): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Mugguru Kothulu** (ET00526787): hourly -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
 ## 2027-01-01
 - added **Kumbha Sambhava** (ET00526457), polled hourly
 - added **Eme Subbamma Idiye Eme Katha** (ET00526466), polled hourly

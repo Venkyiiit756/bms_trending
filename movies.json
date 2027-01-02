@@ -6007,7 +6007,7 @@
     "page_slug": "vidiyum-kaathiru",
     "csv": "data/ET00522343.csv",
     "headers_csv": "data/ET00522343_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-30"
   },
   {
@@ -6031,7 +6031,7 @@
     "page_slug": "mugguru-kothulu",
     "csv": "data/ET00526787.csv",
     "headers_csv": "data/ET00526787_headers.csv",
-    "every": 3600,
+    "every": 21600,
     "added": "2026-12-30"
   },
   {
@@ -6165,5 +6165,53 @@
     "headers_csv": "data/ET00526761_headers.csv",
     "every": 3600,
     "added": "2027-01-01"
+  },
+  {
+    "key": "et00347886",
+    "name": "Babylon",
+    "eventcode": "ET00347886",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "babylon",
+    "csv": "data/ET00347886.csv",
+    "headers_csv": "data/ET00347886_headers.csv",
+    "every": 3600,
+    "added": "2027-01-02"
+  },
+  {
+    "key": "et00505825",
+    "name": "Khashaba",
+    "eventcode": "ET00505825",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "khashaba",
+    "csv": "data/ET00505825.csv",
+    "headers_csv": "data/ET00505825_headers.csv",
+    "every": 3600,
+    "added": "2027-01-02"
+  },
+  {
+    "key": "et00526745",
+    "name": "Veera Manikanta",
+    "eventcode": "ET00526745",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "veera-manikanta",
+    "csv": "data/ET00526745.csv",
+    "headers_csv": "data/ET00526745_headers.csv",
+    "every": 3600,
+    "added": "2027-01-02"
+  },
+  {
+    "key": "et00526774",
+    "name": "Kisi Ko Batana Mat",
+    "eventcode": "ET00526774",
+    "region_code": "HYD",
+    "region_slug": "hyderabad",
+    "page_slug": "kisi-ko-batana-mat",
+    "csv": "data/ET00526774.csv",
+    "headers_csv": "data/ET00526774_headers.csv",
+    "every": 3600,
+    "added": "2027-01-02"
   }
 ]
