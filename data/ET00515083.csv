@@ -147,3 +147,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 05:46:00+05:30,Mysaa,24_hours,75.65K,75.65K tickets booked in last 24 hours,2027-01-02 04:51:00+05:30,change,2027-01-02 05:46:00+05:30
 2027-01-02 06:41:00+05:30,Mysaa,24_hours,75.49K,75.49K tickets booked in last 24 hours,2027-01-02 05:46:00+05:30,change,2027-01-02 06:41:00+05:30
 2027-01-02 07:38:54+05:30,Mysaa,24_hours,75.07K,75.07K tickets booked in last 24 hours,2027-01-02 06:41:00+05:30,change,2027-01-02 07:38:54+05:30
+2027-01-02 08:33:54+05:30,Mysaa,24_hours,74.22K,74.22K tickets booked in last 24 hours,2027-01-02 07:38:54+05:30,change,2027-01-02 08:33:54+05:30
