@@ -3,6 +3,14 @@
 Written automatically by update_movies.py (daily).
 
 ## 2027-01-02
+- **Bodies Bodies Bodies** (ET00342623): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Until Dawn** (ET00429656): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Out Come the Wolves** (ET00451085): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **The Exorcism** (ET00397455): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- **Bad Boys: Legacy A Retrospective** (ET00405638): paused -> every 6 h (best hourly figure in 24 h: 0.0K)
+- note: still above the 80 requests/hour budget after demotions
+
+## 2027-01-02
 - added **Babylon** (ET00347886), polled hourly
 - added **Khashaba** (ET00505825), polled hourly
 - added **Veera Manikanta** (ET00526745), polled hourly
