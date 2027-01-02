@@ -82,3 +82,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 06:11:19+05:30,Jhimma 3,24_hours,64.32K,64.32K tickets booked in last 24 hours,2027-01-02 05:16:19+05:30,change,2027-01-02 06:11:19+05:30
 2027-01-02 07:06:19+05:30,Jhimma 3,24_hours,64.28K,64.28K tickets booked in last 24 hours,2027-01-02 06:11:19+05:30,change,2027-01-02 07:06:19+05:30
 2027-01-02 08:01:19+05:30,,error,403,HTTP 403 (failure 1),,error,
+2027-01-02 08:12:17+05:30,Jhimma 3,24_hours,64.3K,64.3K tickets booked in last 24 hours,2027-01-02 07:06:19+05:30,change,2027-01-02 08:12:17+05:30
