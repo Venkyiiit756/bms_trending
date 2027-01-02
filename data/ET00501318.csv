@@ -89,3 +89,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 11:53:19+05:30,Jhimma 3,1_hour,4.34K,4.34K tickets booked in last 1 hour,2027-01-02 10:58:18+05:30,change,2027-01-02 11:53:19+05:30
 2027-01-02 12:57:06+05:30,Jhimma 3,1_hour,4.37K,4.37K tickets booked in last 1 hour,2027-01-02 11:53:19+05:30,change,2027-01-02 12:57:06+05:30
 2027-01-02 13:52:06+05:30,Jhimma 3,1_hour,4.27K,4.27K tickets booked in last 1 hour,2027-01-02 12:57:06+05:30,change,2027-01-02 13:52:06+05:30
+2027-01-02 19:09:55+05:30,Jhimma 3,1_hour,3.74K,3.74K tickets booked in last 1 hour,2027-01-02 13:52:06+05:30,change,2027-01-02 19:09:55+05:30
