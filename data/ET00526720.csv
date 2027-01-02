@@ -77,3 +77,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 06:28:21+05:30,VISA: Vintara Saradaga,24_hours,9.94K,9.94K tickets booked in last 24 hours,2027-01-02 05:28:38+05:30,change,2027-01-02 06:28:21+05:30
 2027-01-02 07:36:24+05:30,VISA: Vintara Saradaga,24_hours,10.01K,10.01K tickets booked in last 24 hours,2027-01-02 06:28:21+05:30,change,2027-01-02 07:36:24+05:30
 2027-01-02 08:31:24+05:30,VISA: Vintara Saradaga,24_hours,9.96K,9.96K tickets booked in last 24 hours,2027-01-02 07:36:24+05:30,change,2027-01-02 08:31:24+05:30
+2027-01-02 09:30:04+05:30,VISA: Vintara Saradaga,24_hours,9.8K,9.8K tickets booked in last 24 hours,2027-01-02 08:31:24+05:30,change,2027-01-02 09:30:04+05:30

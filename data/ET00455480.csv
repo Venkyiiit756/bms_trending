@@ -335,3 +335,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 06:40:45+05:30,King,24_hours,214.1K,214.1K tickets booked in last 24 hours,2027-01-02 05:45:45+05:30,change,2027-01-02 06:40:45+05:30
 2027-01-02 07:38:39+05:30,King,24_hours,213.73K,213.73K tickets booked in last 24 hours,2027-01-02 06:40:45+05:30,change,2027-01-02 07:38:39+05:30
 2027-01-02 08:33:39+05:30,King,24_hours,212.81K,212.81K tickets booked in last 24 hours,2027-01-02 07:38:39+05:30,change,2027-01-02 08:33:39+05:30
+2027-01-02 09:31:04+05:30,King,1_hour,2.58K,2.58K tickets booked in last 1 hour,2027-01-02 08:33:39+05:30,change,2027-01-02 09:31:04+05:30
