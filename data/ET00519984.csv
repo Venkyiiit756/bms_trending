@@ -324,3 +324,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 10:30:04+05:30,Dada,24_hours,5.93K,5.93K tickets booked in last 24 hours,2027-01-02 09:32:20+05:30,change,2027-01-02 10:30:04+05:30
 2027-01-02 11:25:34+05:30,,error,403,HTTP 403 (failure 1),,error,
 2027-01-02 11:30:04+05:30,Dada,24_hours,5.5K,5.5K tickets booked in last 24 hours,2027-01-02 10:30:04+05:30,change,2027-01-02 11:30:04+05:30
+2027-01-02 12:32:10+05:30,Dada,24_hours,5.2K,5.2K tickets booked in last 24 hours,2027-01-02 11:30:04+05:30,change,2027-01-02 12:32:10+05:30
