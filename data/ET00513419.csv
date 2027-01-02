@@ -64,3 +64,4 @@ timestamp,movie_name,metric_type,metric_value,raw_text,prev_poll,kind,fresh_at
 2027-01-02 10:24:35+05:30,Super Kaand,24_hours,15.47K,15.47K tickets booked in last 24 hours,,heartbeat,
 2027-01-02 11:19:35+05:30,Super Kaand,24_hours,15.37K,15.37K tickets booked in last 24 hours,2027-01-02 10:24:35+05:30,change,2027-01-02 11:19:35+05:30
 2027-01-02 12:26:18+05:30,Super Kaand,24_hours,13.48K,13.48K tickets booked in last 24 hours,2027-01-02 11:19:35+05:30,change,2027-01-02 12:26:18+05:30
+2027-01-02 13:22:49+05:30,Super Kaand,24_hours,12.45K,12.45K tickets booked in last 24 hours,2027-01-02 12:26:18+05:30,change,2027-01-02 13:22:49+05:30
